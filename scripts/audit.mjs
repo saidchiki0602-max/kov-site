@@ -3,7 +3,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 const dir = process.argv[2] || 'dist';
 const seo = JSON.parse(fs.readFileSync('src/data/seo.json', 'utf8'));
-const walk = (d, base = '') => fs.readdirSync(path.join(d, base), { withFileTypes: true }).flatMap(e => e.isDirectory() ? (e.name === 'audit' ? [] : walk(d, path.join(base, e.name))) : (e.name.endsWith('.html') ? [path.join(base, e.name)] : []));
+const walk = (d, base = '') => fs.readdirSync(path.join(d, base), { withFileTypes: true }).flatMap(e => e.isDirectory() ? (e.name === 'audit' ? [] : walk(d, path.join(base, e.name))) : (e.name.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(e.name) ? [path.join(base, e.name)] : []));
 const files = walk(dir);
 const keyOf = (f) => f.replace(/\\/g, '/').replace(/\/index\.html$/, '').replace(/\.html$/, '') || 'index';
 const errs = [], warns = [], pages = [];
