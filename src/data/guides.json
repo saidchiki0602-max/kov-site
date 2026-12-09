@@ -1,0 +1,90 @@
+[
+ {
+  "slug": "facture-mentions-obligatoires",
+  "title": "Facture d'artisan : les mentions obligatoires",
+  "short": "Mentions de la facture",
+  "teaser": "La liste complète, l'assurance à indiquer, et les quatre nouvelles mentions liées à la facture électronique.",
+  "voisins": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-electronique-obligatoire",
+   "situation-de-travaux"
+  ]
+ },
+ {
+  "slug": "facture-electronique-obligatoire",
+  "title": "Facture électronique obligatoire : le calendrier pour les artisans",
+  "short": "Facture électronique",
+  "teaser": "Recevoir depuis le 1er septembre 2026, émettre au 1er septembre 2027 : ce que ça change pour un artisan.",
+  "voisins": [
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee",
+   "devis-travaux-mentions-obligatoires"
+  ]
+ },
+ {
+  "slug": "retenue-de-garantie",
+  "title": "Retenue de garantie : 5 %, un an, et comment la récupérer",
+  "short": "Retenue de garantie",
+  "teaser": "Elle n'existe que si le contrat la prévoit, elle doit être consignée, et vous pouvez la remplacer par une caution.",
+  "voisins": [
+   "situation-de-travaux",
+   "relance-facture-impayee",
+   "facture-mentions-obligatoires"
+  ]
+ },
+ {
+  "slug": "situation-de-travaux",
+  "title": "Situation de travaux : définition, calcul et exemple",
+  "short": "Situation de travaux",
+  "teaser": "Facturer à l'avancement sans se tromper : la méthode en quatre étapes et un exemple chiffré.",
+  "voisins": [
+   "retenue-de-garantie",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ]
+ },
+ {
+  "slug": "relance-facture-impayee",
+  "title": "Relance de facture impayée : la marche à suivre",
+  "short": "Facture impayée",
+  "teaser": "Relance, mise en demeure, injonction de payer : les étapes, les délais et ce que vous pouvez réclamer.",
+  "voisins": [
+   "modele-lettre-relance-facture-impayee",
+   "modele-mise-en-demeure-facture-impayee",
+   "facture-mentions-obligatoires"
+  ]
+ },
+ {
+  "slug": "devis-travaux-mentions-obligatoires",
+  "title": "Devis de travaux : les mentions obligatoires",
+  "short": "Mentions du devis",
+  "teaser": "Ce qu'un devis de travaux doit contenir, quand il est obligatoire, et ce que risque un devis incomplet.",
+  "voisins": [
+   "facture-mentions-obligatoires",
+   "situation-de-travaux",
+   "facture-electronique-obligatoire"
+  ]
+ },
+ {
+  "slug": "modele-lettre-relance-facture-impayee",
+  "title": "Lettre de relance de facture impayée : modèle gratuit",
+  "short": "Modèle de lettre de relance",
+  "teaser": "Un modèle de lettre de relance à copier, ce qu'il faut y mettre, et quand l'envoyer.",
+  "voisins": [
+   "relance-facture-impayee",
+   "modele-mise-en-demeure-facture-impayee",
+   "facture-mentions-obligatoires"
+  ]
+ },
+ {
+  "slug": "modele-mise-en-demeure-facture-impayee",
+  "title": "Mise en demeure pour facture impayée : modèle gratuit",
+  "short": "Modèle de mise en demeure",
+  "teaser": "Un modèle de mise en demeure de payer à copier, son mode d'envoi et ce qu'elle change.",
+  "voisins": [
+   "relance-facture-impayee",
+   "modele-lettre-relance-facture-impayee",
+   "facture-mentions-obligatoires"
+  ]
+ }
+]

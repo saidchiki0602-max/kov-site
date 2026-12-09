@@ -1,0 +1,33 @@
+---
+import Site from '../layouts/Site.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import { features } from '../data/features';
+import d from '../data/pages/fonctionnalites.json';
+const here = Astro.url.pathname;
+---
+<Site title={d.title} description={d.description} path="/fonctionnalites/">
+  <header class="phero"><div class="wrap">
+    <span class="badge">Fonctionnalités</span>
+    <h1>Un logiciel qui suit l'ordre d'un chantier</h1>
+    <p class="lead">Devis, chantier, acompte, situations, solde, relance : tu saisis une fois, le reste en découle.</p>
+  </div></header>
+  <section class="sec" style="padding-top:12px"><div class="wrap">
+    <h2>Neuf fonctions, un seul logiciel</h2>
+    <div class="cards">{features.map((f) => <a class="card" href={L(`/${f.slug}/`, here)}>{f.option && <span class="etat prep" style="align-self:flex-start">En option</span>}<h3 style={f.option ? undefined : "margin-top:0"}>{f.label}</h3><p>{f.teaser}</p><ul>{f.points.slice(0, 3).map((x) => <li>{x}</li>)}</ul><span class="go">Voir le détail</span></a>)}</div>
+  </div></section>
+  <section class="regle"><div class="wrap"><div class="box">
+    <h2>Rien ne part sans ton OUI.</h2>
+    <p>Kōv prépare le devis, la situation, la relance, la réclamation. Toi, tu valides d'un geste. Aucun document n'est envoyé à ta place.</p>
+  </div></div></section>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Par métier</h2>
+    <div class="cards" style="max-width:420px;margin-inline:auto"><a class="card" href={L('/logiciel-plombier/', here)}><h3 style="margin-top:0">Plombiers et chauffagistes</h3><p>Le devis de salle de bain comme le dépannage, et les achats chez le grossiste.</p><span class="go">Voir la page</span></a></div>
+  </div></section>
+  <section class="conf"><div class="wrap">
+    <div class="c"><b>Pensé pour le téléphone</b><span>Tu l'ouvres dans ton navigateur, sur le chantier ou dans le camion. Les mêmes données sur ordinateur.</span></div>
+    <div class="c"><b>Tes mots, pas ceux d'un comptable</b><span>Devis, acompte, situation, solde : le logiciel parle comme un chantier.</span></div>
+    <div class="c"><b>Une seule saisie</b><span>Ce que tu entres dans le devis sert au chantier, aux factures et à la marge.</span></div>
+  </div></section>
+  <Faq items={d.faq as [string, string][]} title="Questions sur les fonctionnalités" />
+</Site>

@@ -1,0 +1,20 @@
+{
+  "title": "Guides devis et factures pour artisans du bâtiment",
+  "description": "Guides pour les artisans du bâtiment : mentions du devis et de la facture, facture électronique, situation de travaux, retenue de garantie, impayés.",
+  "h1": "Guides pour les artisans du bâtiment : devis, factures, impayés",
+  "lead": "Des réponses courtes aux questions d'administratif qui reviennent sur tous les chantiers, appuyées sur les sources officielles et datées.",
+  "faq": [
+    [
+      "D'où viennent les informations de ces guides ?",
+      "Des sources officielles citées en bas de chaque guide : service-public.gouv.fr, economie.gouv.fr, impots.gouv.fr et la Fédération française du bâtiment. Chaque guide indique sa date de mise à jour."
+    ],
+    [
+      "Ces guides remplacent-ils un expert-comptable ?",
+      "Non. Ils donnent des repères généraux. Pour votre situation, votre expert-comptable, votre assureur ou un avocat restent les bons interlocuteurs."
+    ],
+    [
+      "Faut-il utiliser Kōv pour appliquer ces guides ?",
+      "Non. Tout ce qui est expliqué ici s'applique avec n'importe quel outil, y compris un tableur."
+    ]
+  ]
+}

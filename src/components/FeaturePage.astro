@@ -1,0 +1,53 @@
+---
+// Page d'une fonction : promesse, écran d'exemple, étapes, détail, inclus / à venir, guides liés, questions.
+import Site from '../layouts/Site.astro';
+import Faq from './Faq.astro';
+import { L } from '../lib/links';
+import { SITE } from '../lib/site';
+import guides from '../data/guides.json';
+import { features } from '../data/features';
+interface Props { slug: string }
+const f = features.find((x) => x.slug === Astro.props.slug)!;
+const here = Astro.url.pathname;
+const path = `/${f.slug}/`;
+const lies = f.guides.map((s) => guides.find((g) => g.slug === s)).filter(Boolean) as typeof guides;
+const autres = features.filter((x) => x.slug !== f.slug);
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Accueil", item: SITE + '/' },
+  { "@type": "ListItem", position: 2, name: "Fonctionnalités", item: SITE + '/fonctionnalites/' },
+  { "@type": "ListItem", position: 3, name: f.label, item: SITE + path } ] };
+---
+<Site title={f.title} description={f.description} path={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <header class="phero"><div class="wrap">
+    <div class="crumbs"><a href={L('/', here)}>Accueil</a> › <a href={L('/fonctionnalites/', here)}>Fonctionnalités</a> › {f.label}</div>
+    <span class="badge">{f.label}{f.option ? " · en option" : ""}</span>
+    <h1>{f.h1}</h1>
+    <p class="lead">{f.lead}</p>
+    <div class="cta"><a class="btn p ar" href={L('/pilote/', here)}>Devenir artisan pilote</a><a class="btn s" href={L('/tarifs/', here)}>Voir le tarif</a></div>
+    <p class="rass">Kōv ouvre prochainement · Inscription gratuite, sans engagement</p>
+  </div></header>
+  <section class="frow"><div class="wrap"><div class="row">
+    <div class="txt"><div class="num">Pour toi</div><h3>{f.detailTitle}</h3>
+      <ul>{f.detail.map(([b, s]) => <li><span><b>{b}.</b> {s}</span></li>)}</ul></div>
+    <div class="scr" set:html={f.screen} />
+  </div><p class="note" style="text-align:center">Écran d'exemple, avec des données fictives.</p></div></section>
+  <section class="sec"><div class="wrap">
+    <h2>{f.stepsTitle}</h2>
+    <ol class="steps3">{f.steps.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ol>
+  </div></section>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Ce que fait Kōv, <span class="bleu">point par point.</span></h2>
+    <div class="duo" style="grid-template-columns:minmax(0,1fr);max-width:640px;margin-inline:auto"><div class="card"><ul>{f.points.map((x) => <li class="ok">{x}</li>)}</ul></div></div>
+  </div></section>
+  {lies.length > 0 && <section class="gsec"><div class="wrap">
+    <h2>Les règles à connaître</h2>
+    <p class="intro">Nos guides sur le sujet, appuyés sur les sources officielles.</p>
+    <div class="gl">{lies.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+  </div></section>}
+  {f.faq.length > 0 && <Faq items={f.faq} title={`Questions fréquentes : ${f.label.toLowerCase()}`} />}
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Le reste du logiciel</h2>
+    <div class="cards">{autres.map((x) => <a class="card" href={L(`/${x.slug}/`, here)}><h3 style="margin-top:0">{x.label}</h3><p>{x.teaser}</p><span class="go">Voir le détail</span></a>)}</div>
+  </div></section>
+</Site>

@@ -1,0 +1,50 @@
+{
+  "title": "Questions sur Kōv, logiciel de devis du bâtiment",
+  "description": "Les réponses aux questions sur Kōv, logiciel de devis et factures du bâtiment : prix, essai, téléphone, facturation électronique, IA, données.",
+  "faq": [
+    [
+      "Qu'est-ce que Kōv ?",
+      "Kōv est un logiciel de devis et factures pour les artisans du bâtiment. Il suit toute la chaîne : le devis, le chantier, l'acompte, les situations de travaux, la facture, la marge et la relance des impayés. Il est édité par Kaërt Groupe, en Bretagne."
+    ],
+    [
+      "Combien coûte Kōv ?",
+      "Le tarif sera annoncé à l'ouverture de Kōv. Le standard et la gestion d'équipe seront des options. En attendant, les artisans pilotes l'utilisent avant tout le monde."
+    ],
+    [
+      "Existe-t-il un logiciel de devis gratuit pour le bâtiment ?",
+      "Oui, plusieurs logiciels ont une formule gratuite, souvent limitée en nombre de devis ou en fonctions. Kōv ouvre prochainement : les artisans pilotes l'utilisent en avant-première et nous aident à le régler."
+    ],
+    [
+      "Quel est le meilleur logiciel de devis et factures pour le bâtiment ?",
+      "Ça dépend de ton métier, de ta taille et de ta façon de chiffrer. Obat, Tolteck ou Costructor sont installés depuis des années. Kōv est fait pour toi si tu veux un outil pensé d'abord pour le téléphone, qui prépare le travail et te laisse valider d'un OUI."
+    ],
+    [
+      "Kōv fonctionne-t-il sur téléphone ?",
+      "Oui. C'est une application web conçue d'abord pour le téléphone, utilisable aussi sur ordinateur, sans rien installer depuis une boutique d'applications."
+    ],
+    [
+      "Kōv est-il prêt pour la facturation électronique ?",
+      "Oui. Les petites entreprises devront émettre leurs factures au format électronique à partir du 1er septembre 2027, et toutes doivent déjà pouvoir en recevoir depuis le 1er septembre 2026. Kōv émet et reçoit ces factures en passant par une plateforme agréée partenaire."
+    ],
+    [
+      "Quelle IA pour faire des devis ?",
+      "Dans Kōv, l'IA propose les lignes du devis à partir de ta description du chantier. Les prix viennent de ta bibliothèque de prix, et tu relis tout avant d'envoyer."
+    ],
+    [
+      "Peut-on faire des acomptes et des situations de travaux ?",
+      "Oui. Kōv gère la facture d'acompte, les situations de travaux selon l'avancement, puis le solde, en déduisant ce qui a déjà été facturé."
+    ],
+    [
+      "Que fait Kōv quand une facture n'est pas payée ?",
+      "Il la signale comme en retard, indique depuis combien de jours et prépare un message de relance adapté au niveau de retard. C'est toi qui décides de l'envoyer."
+    ],
+    [
+      "Les factures de Kōv sont-elles conformes ?",
+      "Oui. Les factures de Kōv portent les mentions obligatoires d'une facture de travaux et sont émises au format électronique par une plateforme agréée partenaire."
+    ],
+    [
+      "Qui édite Kōv ?",
+      "Kaërt Groupe, société française installée à Québriac, en Bretagne, fondée par Saïd Chiki, maître d'œuvre bâtiment pendant dix ans."
+    ]
+  ]
+}

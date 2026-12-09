@@ -1,0 +1,62 @@
+---
+// Page « Devenir artisan pilote » : Kōv n'est pas encore ouvert, on recueille les artisans qui l'utiliseront en premier.
+// Envoi dans la table partagée contacts_sites (même contrat que kaertgroupe.com, Claré, Conformité Travaux).
+import Site from '../layouts/Site.astro';
+import { CONTACT } from '../lib/site';
+const FORM_ENDPOINT = 'https://ibwtnvvudnmkiwtavwpe.supabase.co/rest/v1/contacts_sites';
+const FORM_ANON = 'sb_publishable_4zCbtqInjsoQwMMl7KD-Ew_CbyvSYq6';
+---
+<Site title="Devenir artisan pilote Kōv" description="Kōv ouvre prochainement. Les artisans pilotes l'utilisent sur leurs chantiers avant tout le monde. Inscription gratuite, sans engagement." path="/pilote/" final={false} noindex>
+  <header class="phero"><div class="wrap">
+    <span class="badge">Avant l'ouverture</span>
+    <h1>Utilise Kōv avant tout le monde.</h1>
+    <p class="lead">Kōv ouvre prochainement. Les artisans pilotes l'utilisent sur leurs vrais chantiers avant l'ouverture, et nous disent ce qui manque. Ce qu'ils demandent, on le corrige en premier.</p>
+  </div></header>
+  <section class="sec" style="padding-top:8px"><div class="wrap pil">
+    <form id="pilf" novalidate>
+      <label>Ton métier</label>
+      <select name="role"><option>Plombier ou chauffagiste</option><option>Électricien</option><option>Maçon</option><option>Carreleur</option><option>Peintre</option><option>Menuisier</option><option>Couvreur</option><option>Entreprise de rénovation (plusieurs lots)</option><option>Autre métier du bâtiment</option></select>
+      <label>Ton prénom et ton nom</label>
+      <input name="nom" autocomplete="name" required>
+      <label>Téléphone</label>
+      <input name="tel" type="tel" autocomplete="tel" placeholder="06 12 34 56 78">
+      <label>E-mail</label>
+      <input name="contact" type="email" autocomplete="email" placeholder="toi@exemple.fr" required>
+      <label>Ville</label>
+      <input name="ville" placeholder="Rennes, Saint-Malo, Vannes…">
+      <label>Seul ou avec une équipe ?</label>
+      <select name="equipe"><option>Seul</option><option>2 à 5 personnes</option><option>Plus de 5 personnes</option></select>
+      <label>Ce qui te fait perdre le plus de temps aujourd'hui <span class="fac">(facultatif)</span></label>
+      <textarea name="message" rows="3" placeholder="Les devis le soir, les relances, les factures fournisseurs…"></textarea>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <button class="btn p ar" type="submit" style="width:100%;margin-top:18px">Devenir artisan pilote</button>
+      <div class="ok" data-ok hidden>C'est noté. On te rappelle pour en parler.</div>
+      <div class="err" data-err hidden></div>
+      <p class="rgpd">Tes coordonnées servent à te recontacter pour le pilote, à rien d'autre. Suppression sur simple demande à <a href={'mailto:' + CONTACT}>{CONTACT}</a>.</p>
+    </form>
+    <div class="pourq">
+      <h2>Ce que tu y gagnes</h2>
+      <ul>
+        <li><b>Tu l'utilises en premier.</b> Sur tes chantiers, avant l'ouverture.</li>
+        <li><b>Ton avis compte vraiment.</b> Ce qui te manque passe en tête de la liste.</li>
+        <li><b>Une personne de l'équipe te suit.</b> Tu as quelqu'un à appeler, pas un robot.</li>
+        <li><b>Aucun engagement.</b> T'inscrire ne t'oblige à rien.</li>
+      </ul>
+    </div>
+  </div></section>
+  <script is:inline define:vars={{ FORM_ENDPOINT, FORM_ANON, CONTACT }}>
+    const f = document.getElementById('pilf'); const ok = f.querySelector('[data-ok]'); const err = f.querySelector('[data-err]');
+    f.addEventListener('submit', (e) => {
+      e.preventDefault(); err.hidden = true; const fd = new FormData(f); if ((fd.get('website') || '').length) return;
+      const contact = (fd.get('contact') || '').trim(); const nom = (fd.get('nom') || '').trim();
+      if (!nom) { err.textContent = 'Indique ton nom.'; err.hidden = false; return; }
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) { err.textContent = 'Indique une adresse e-mail valide.'; err.hidden = false; return; }
+      const message = ['Tél : ' + (fd.get('tel') || '—'), 'Ville : ' + (fd.get('ville') || '—'), 'Équipe : ' + fd.get('equipe'), (fd.get('message') || '').trim()].filter(Boolean).join(' | ');
+      const payload = { source: 'kov-pilote', role: fd.get('role'), nom, contact, message, page: location.pathname, ua: navigator.userAgent };
+      const btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+      fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: FORM_ANON, Authorization: 'Bearer ' + FORM_ANON, Prefer: 'return=minimal' }, body: JSON.stringify(payload) })
+        .then((r) => { if (!r.ok) throw 0; ok.hidden = false; f.reset(); })
+        .catch(() => { err.textContent = 'Envoi impossible pour le moment. Écris-nous à ' + CONTACT + '.'; err.hidden = false; btn.disabled = false; });
+    });
+  </script>
+</Site>

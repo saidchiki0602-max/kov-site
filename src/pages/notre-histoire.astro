@@ -1,0 +1,28 @@
+---
+import Site from '../layouts/Site.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import d from '../data/pages/notre-histoire.json';
+const here = Astro.url.pathname;
+---
+<Site title={d.title} description={d.description} path="/notre-histoire/">
+  <header class="phero"><div class="wrap">
+    <span class="badge">Notre histoire</span>
+    <h1>Kōv, un logiciel né sur les chantiers</h1>
+    <p class="lead">Kōv est conçu par Saïd Chiki, maître d'œuvre bâtiment pendant dix ans, aujourd'hui fondateur de Kaërt Groupe, en Bretagne.</p>
+  </div></header>
+  <article class="wrap"><div class="prose">
+    <h2 style="margin-top:0">Dix ans de chantiers avant le logiciel</h2>
+    <p>Avant de créer des outils numériques, Saïd Chiki a passé dix ans comme maître d'œuvre bâtiment : conduite d'opération, pilotage de chantiers, coordination des artisans. C'est de là que vient Kōv.</p>
+    <p>Sur un chantier, un artisan est jugé sur son travail. Mais son entreprise tient aussi à ce qui se passe après : le devis envoyé à temps, la situation facturée au bon moment, la facture relancée. Ce travail-là se fait le soir, et il prend sur le reste.</p>
+    <h2>Pourquoi un logiciel de plus</h2>
+    <p>Il existe déjà de bons logiciels de devis et factures pour le bâtiment. Kōv fait un pari précis : tout doit pouvoir se faire depuis un téléphone, dans l'ordre d'un chantier, sans recopier deux fois la même ligne.</p>
+    <p>La règle est simple : une fonction n'entre dans Kōv que si elle fait gagner du temps ou de l'argent à l'artisan sur son chantier. Et rien ne part sans son accord : Kōv prépare, l'artisan dit OUI.</p>
+    <h2>Où en est Kōv</h2>
+    <p>La chaîne complète est en service, du <a href={L('/logiciel-devis-batiment/', here)}>devis</a> à la <a href={L('/logiciel-facturation-batiment/', here)}>facture payée</a>, avec le suivi des <a href={L('/relance-factures-impayees/', here)}>impayés</a>, le <a href={L('/controle-factures-fournisseurs/', here)}>contrôle des factures fournisseurs</a> et la <a href={L('/rentabilite-chantier/', here)}>marge</a> de chaque chantier.</p>
+    <div class="cta-g"><div><h3>Tu es artisan du bâtiment ?</h3><p>Kōv ouvre prochainement. Deviens artisan pilote et utilise-le en premier.</p></div><a class="btn" href={L('/pilote/', here)}>Devenir artisan pilote</a></div>
+    <h2>Qui édite Kōv</h2>
+    <p>Kōv est édité par Kaërt Groupe, société française installée à Québriac, en Ille-et-Vilaine. Kaërt Groupe développe plusieurs outils pour les métiers du bâtiment.</p>
+  </div></article>
+  <Faq items={d.faq as [string, string][]} title="En bref" />
+</Site>

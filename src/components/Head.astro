@@ -1,0 +1,33 @@
+---
+import { SITE } from '../lib/site';
+interface Props { title: string; description: string; path?: string; noindex?: boolean; }
+const { title, description, path = '/', noindex = false } = Astro.props;
+const url = SITE + path;
+---
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={url}>
+<meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kōv">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={url}>
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content={SITE + '/og.png'}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kōv, l'assistant des artisans du bâtiment.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content={SITE + '/og.png'}>
+<meta name="theme-color" content="#F4F7FA">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org", "@type": "Organization", "name": "Kōv", "alternateName": "Kov", "url": SITE, "logo": SITE + "/icon-512.png",
+  "description": "Kōv est le logiciel de devis et factures des artisans du bâtiment : devis, chantier, acomptes, situations de travaux, factures, marge et relances, sur téléphone.",
+  "parentOrganization": { "@type": "Organization", "name": "Kaërt Groupe", "url": "https://kaertgroupe.com", "address": { "@type": "PostalAddress", "addressRegion": "Bretagne", "addressCountry": "FR" } },
+  "areaServed": "FR"
+})} />

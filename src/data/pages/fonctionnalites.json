@@ -1,0 +1,30 @@
+{
+  "title": "Logiciel pour artisan du bâtiment : ce que fait Kōv",
+  "description": "Ce que fait Kōv, logiciel pour artisan du bâtiment : devis, factures, situations, impayés, contrôle fournisseur, marge, dossier chantier, équipe.",
+  "faq": [
+    [
+      "Quel est le meilleur logiciel pour les artisans ?",
+      "Celui que tu utiliseras vraiment tous les jours. Regarde trois choses : est-ce qu'il marche bien sur téléphone, est-ce qu'il connaît les règles du bâtiment (acomptes, situations, retenue de garantie), et est-ce qu'il t'évite de ressaisir les mêmes informations. Kōv est construit sur ces trois points."
+    ],
+    [
+      "Peut-on faire une situation de travaux avec Kōv ?",
+      "Oui. Tu indiques l'avancement du chantier, Kōv calcule le montant à facturer et déduit ce qui a déjà été facturé, acompte compris."
+    ],
+    [
+      "Kōv calcule-t-il la rentabilité d'un chantier ?",
+      "Oui. Tu rattaches tes coûts de matériaux et de main-d'œuvre à chaque chantier, et Kōv affiche la marge hors taxes par rapport au devis accepté, en pourcentage et en euros."
+    ],
+    [
+      "Kōv remplace-t-il mon expert-comptable ?",
+      "Non. Kōv prépare tes devis et tes factures et te montre ce qui reste à encaisser. La comptabilité, les déclarations et le conseil restent le travail de ton expert-comptable."
+    ],
+    [
+      "Peut-on commander ses matériaux depuis Kōv ?",
+      "Oui. Tu prépares la commande par chantier, à partir du devis, chez le fournisseur de ton choix. À la livraison puis à la facture, Kōv compare les trois documents ligne par ligne."
+    ],
+    [
+      "Mes données sont-elles récupérables ?",
+      "Oui. Tes données restent les tiennes : tu peux en demander l'export ou la suppression à tout moment, en nous écrivant."
+    ]
+  ]
+}

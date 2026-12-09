@@ -1,0 +1,65 @@
+---
+// Gabarit unique du site : menu en pastille, contenu, appel à l'action final, pied de page en colonnes.
+import '@fontsource/manrope/500.css';
+import '@fontsource/manrope/600.css';
+import '@fontsource/manrope/700.css';
+import '@fontsource/manrope/800.css';
+import '@fontsource/inter-tight/700.css';
+import '@fontsource/inter-tight/800.css';
+import '../styles/site.css';
+import Head from '../components/Head.astro';
+import { L } from '../lib/links';
+import { CONTACT } from '../lib/site';
+import guides from '../data/guides.json';
+import { features } from '../data/features';
+interface Props { title: string; description: string; path?: string; noindex?: boolean; theme?: string; final?: boolean; finalTitle?: string; finalText?: string }
+const { title, description, path = '/', noindex = false, theme, final = true, finalTitle = 'Utilise Kōv avant tout le monde.', finalText = "Kōv ouvre prochainement. Deviens artisan pilote : tu l'essaies sur tes chantiers en premier, et tu nous dis ce qui manque." } = Astro.props;
+const here = Astro.url.pathname;
+const items: [string, string][] = [['/fonctionnalites/', 'Fonctionnalités'], ['/tarifs/', 'Tarifs'], ['/guides/', 'Guides'], ['/notre-histoire/', 'Notre histoire']];
+const norm = here.replace(/\.html$/, '/');
+const cur = (p: string) => (norm.startsWith(p) || (p === '/fonctionnalites/' && features.some((f) => norm.startsWith('/' + f.slug)))) ? 'page' : undefined;
+const essai = L('/pilote/', here);
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <Head title={title} description={description} path={path} noindex={noindex} />
+  <slot name="head" />
+</head>
+<body class={theme}>
+<div class="bientot"><div class="wrap"><b>Kōv ouvre prochainement.</b> <span>Les artisans pilotes l'utilisent en premier.</span> <a href={essai}>Devenir pilote →</a></div></div>
+<nav aria-label="Principale"><div class="wrap">
+  <div class="pill">
+    <a class="logo" href={L('/', here)} aria-label="Kōv — accueil">Kōv<i></i></a>
+    <ul>{items.map(([p, t]) => <li><a href={L(p, here)} aria-current={cur(p)}>{t}</a></li>)}</ul>
+    <a class="btn p ar" href={essai}>Devenir artisan pilote</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<div class="mob" id="mob" hidden>
+  {items.map(([p, t]) => <a href={L(p, here)}>{t}</a>)}
+  <a href={L('/questions/', here)}>Questions</a>
+  <a class="btn p ar" href={essai}>Devenir artisan pilote</a>
+</div></nav>
+<slot />
+{final && <section class="final"><div class="wrap"><div class="box">
+  <h2>{finalTitle}</h2>
+  <p>{finalText}</p>
+  <a class="btn w ar" href={essai}>Devenir artisan pilote</a>
+  <p style="font-size:.95rem;margin-top:14px;color:#E6EFF6">Kōv ouvre prochainement. Les artisans pilotes l'utilisent en premier.</p>
+</div></div></section>}
+<footer>
+  <div class="wrap cols">
+    <div><a class="logo" href={L('/', here)} style="color:var(--ink)">Kōv<i></i></a><p style="margin-top:10px;max-width:30ch">Le logiciel de devis et factures des artisans du bâtiment. Un produit <a href="https://kaertgroupe.com/">Kaërt Groupe</a>, Bretagne.</p></div>
+    <div><h4>Le logiciel</h4><ul>{features.map((f) => <li><a href={L(`/${f.slug}/`, here)}>{f.menu}</a></li>)}<li><a href={L('/logiciel-plombier/', here)}>Pour les plombiers</a></li><li><a href={L('/tarifs/', here)}>Tarifs</a></li><li><a href={essai}>Devenir pilote</a></li></ul></div>
+    <div><h4>Guides</h4><ul>{guides.map((g) => <li><a href={L(`/guides/${g.slug}/`, here)}>{g.short}</a></li>)}</ul></div>
+    <div><h4>Kōv</h4><ul><li><a href={L('/notre-histoire/', here)}>Notre histoire</a></li><li><a href={L('/questions/', here)}>Questions</a></li><li><a href={'mailto:' + CONTACT}>Nous écrire</a></li></ul></div>
+  </div>
+  <div class="wrap"><div class="bas"><span>© Kaërt Groupe · Québriac, Ille-et-Vilaine</span><span><a href={L('/mentions-legales/', here)}>Mentions légales</a> · <a href={L('/confidentialite/', here)}>Confidentialité</a></span></div></div>
+</footer>
+<script>
+  const b = document.querySelector('.burger') as HTMLButtonElement | null; const m = document.getElementById('mob');
+  b?.addEventListener('click', () => { const open = m!.hidden; m!.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
+</script>
+</body>
+</html>

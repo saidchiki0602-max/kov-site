@@ -1,0 +1,49 @@
+---
+// Page d'un métier : promesse, devis type, trois situations du métier, fonctions utiles, limites dites, questions, guides.
+import Site from '../layouts/Site.astro';
+import Faq from './Faq.astro';
+import { L } from '../lib/links';
+import { SITE } from '../lib/site';
+import guides from '../data/guides.json';
+import { metiers } from '../data/metiers';
+interface Props { slug: string }
+const m = metiers.find((x) => x.slug === Astro.props.slug)!;
+const here = Astro.url.pathname;
+const path = `/${m.slug}/`;
+const lies = m.guides.map((s) => guides.find((g) => g.slug === s)).filter(Boolean) as typeof guides;
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Accueil", item: SITE + '/' },
+  { "@type": "ListItem", position: 2, name: m.label, item: SITE + path } ] };
+---
+<Site title={m.title} description={m.description} path={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <header class="phero"><div class="wrap">
+    <div class="crumbs"><a href={L('/', here)}>Accueil</a> › {m.label}</div>
+    <span class="badge">{m.label}</span>
+    <h1>{m.h1}</h1>
+    <p class="lead">{m.lead}</p>
+    <div class="cta"><a class="btn p ar" href={L('/pilote/', here)}>Devenir artisan pilote</a><a class="btn s" href={L('/tarifs/', here)}>Voir le tarif</a></div>
+    <p class="rass">Kōv ouvre prochainement · Inscription gratuite, sans engagement</p>
+  </div></header>
+  <section class="frow"><div class="wrap"><div class="row">
+    <div class="txt"><div class="num">Un devis de plomberie dans Kōv</div><h3>Chiffré chez le client, envoyé avant de repartir.</h3>
+      <p>Tes ouvrages et tes prix sont dans ta bibliothèque. Tu décris le chantier, les lignes se remplissent, tu ajustes les quantités et tu envoies.</p>
+      <ul><li>Fournitures et main-d'œuvre sur des lignes séparées</li><li>Prix repris de ta bibliothèque, jamais inventés</li><li>Devis accepté transformé en chantier</li></ul></div>
+    <div class="scr" set:html={m.screen} />
+  </div><p class="note" style="text-align:center">Écran d'exemple, avec des données fictives.</p></div></section>
+  <section class="sec"><div class="wrap">
+    <h2>Un logiciel de plomberie pour le chantier comme pour le dépannage</h2>
+    <ol class="steps3">{m.jour.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ol>
+  </div></section>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Ce qui sert le plus à un plombier</h2>
+    <div class="cards">{m.besoins.map(([slug, t, p]) => <a class="card" href={L(`/${slug}/`, here)}><h3 style="margin-top:0">{t}</h3><p>{p}</p><span class="go">Voir le détail</span></a>)}</div>
+  </div></section>
+  <section class="conf" style="grid-template-columns:1fr"><div class="wrap" style="display:block"><div class="c" style="max-width:760px;margin-inline:auto"><b>Ce que Kōv ne fait pas</b><span>{m.limites}</span></div></div></section>
+  <section class="gsec"><div class="wrap">
+    <h2>Les règles à connaître</h2>
+    <p class="intro">Nos guides, appuyés sur les sources officielles.</p>
+    <div class="gl">{lies.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+  </div></section>
+  <Faq items={m.faq} title="Questions de plombiers" />
+</Site>

@@ -1,0 +1,38 @@
+# Kōv
+> Kōv est un logiciel de devis et factures pour les artisans du bâtiment (plombier, électricien, maçon, peintre, menuisier, couvreur…), conçu d'abord pour le téléphone. Il suit la chaîne d'un chantier : devis, chantier, acompte, situations de travaux, facture, relance des impayés. Kōv ouvre prochainement ; tarif annoncé à l'ouverture ; des artisans pilotes l'utilisent avant l'ouverture. Édité par Kaërt Groupe (Québriac, Bretagne, France), fondé par Saïd Chiki, maître d'œuvre bâtiment pendant dix ans.
+- Site : https://kovapp.fr · Éditeur : https://kaertgroupe.com
+
+## État du produit (9 décembre 2026)
+- Pas encore ouvert au public : ouverture prochaine, tarif annoncé à l'ouverture. Inscription des artisans pilotes sur https://kovapp.fr/pilote/.
+- Fonctions prévues à l'ouverture : devis (bibliothèque de prix, aide à la rédaction par l'IA), chantiers, factures d'acompte, situations de travaux, solde, factures PDF avec les mentions obligatoires, suivi des impayés avec message de relance préparé, marge par chantier, fiches clients.
+- Facture électronique : émise et reçue via une plateforme agréée partenaire. Kōv n'est pas lui-même une plateforme agréée.
+- Aussi dans Kōv : contrôle des factures fournisseurs (commande, livraison, facture), dossier chantier, connexions mail et comptable, relation client (relance des devis, points d'avancement, avis Google). En option : standard et réponses aux clients, gestion d'équipe.
+- L'IA propose les lignes du devis ; les prix viennent de la bibliothèque de l'artisan ; rien n'est envoyé sans sa validation.
+
+## Pages
+- https://kovapp.fr/fonctionnalites/ : ce que fait Kōv, module par module, avec l'état de chaque fonction.
+- https://kovapp.fr/logiciel-devis-batiment/ : le devis sur téléphone, bibliothèque de prix, aide de l'IA.
+- https://kovapp.fr/logiciel-facturation-batiment/ : logiciel de facturation bâtiment, acompte, situations de travaux, solde.
+- https://kovapp.fr/relance-factures-impayees/ : factures en retard et relances préparées.
+- https://kovapp.fr/rentabilite-chantier/ : marge par chantier.
+- https://kovapp.fr/controle-factures-fournisseurs/ : commande, bon de livraison et facture comparés.
+- https://kovapp.fr/dossier-chantier/ : documents rangés par chantier.
+- https://kovapp.fr/relation-client-artisan/ : relation client : relance des devis, points d'avancement au client, demande d'avis Google, anciens clients.
+- https://kovapp.fr/standard-artisan/ : réponse aux demandes clients (option).
+- https://kovapp.fr/logiciel-planning-chantier/ : logiciel de planning de chantier, pointage des heures (option).
+- https://kovapp.fr/connexions/ : mail, fournisseurs, comptable, facture électronique.
+- https://kovapp.fr/logiciel-plombier/ : Kōv pour les plombiers et chauffagistes.
+- https://kovapp.fr/tarifs/ : tarif (annoncé à l'ouverture) et déroulement du pilote.
+- https://kovapp.fr/notre-histoire/ : qui est derrière Kōv.
+- https://kovapp.fr/questions/ : questions fréquentes.
+- https://kovapp.fr/guides/ : guides pour artisans du bâtiment.
+
+## Guides (sources officielles citées, mis à jour le 8 décembre 2026)
+- https://kovapp.fr/guides/facture-mentions-obligatoires/ : mentions obligatoires d'une facture d'artisan, assurance, quatre nouvelles mentions de la facture électronique.
+- https://kovapp.fr/guides/facture-electronique-obligatoire/ : calendrier (réception au 1er septembre 2026, émission au 1er septembre 2027 pour PME, TPE et micro-entreprises), plateforme agréée.
+- https://kovapp.fr/guides/retenue-de-garantie/ : plafond de 5 %, consignation, caution, libération un an après la réception.
+- https://kovapp.fr/guides/situation-de-travaux/ : définition, calcul à l'avancement, exemple chiffré.
+- https://kovapp.fr/guides/relance-facture-impayee/ : relance, mise en demeure, injonction de payer, pénalités, indemnité de 40 €, prescription.
+- https://kovapp.fr/guides/devis-travaux-mentions-obligatoires/ : mentions obligatoires du devis de travaux, sanctions.
+- https://kovapp.fr/guides/modele-lettre-relance-facture-impayee/ : modèle gratuit de lettre de relance de facture impayée.
+- https://kovapp.fr/guides/modele-mise-en-demeure-facture-impayee/ : modèle gratuit de mise en demeure de payer, envoi en recommandé.

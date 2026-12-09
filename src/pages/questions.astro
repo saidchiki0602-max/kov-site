@@ -1,0 +1,15 @@
+---
+import Site from '../layouts/Site.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import d from '../data/pages/questions.json';
+const here = Astro.url.pathname;
+---
+<Site title={d.title} description={d.description} path="/questions/">
+  <header class="phero"><div class="wrap">
+    <span class="badge">Questions</span>
+    <h1>Les questions qu'on nous pose sur Kōv</h1>
+    <p class="lead">Les réponses courtes aux questions qu'un artisan se pose avant d'essayer un logiciel de devis et factures. Pour le détail, vois les <a href={L('/fonctionnalites/', here)}>fonctionnalités</a> et le <a href={L('/tarifs/', here)}>tarif</a>.</p>
+  </div></header>
+  <Faq items={d.faq as [string, string][]} title="Questions fréquentes" />
+</Site>

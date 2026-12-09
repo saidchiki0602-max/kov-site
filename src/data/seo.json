@@ -1,0 +1,768 @@
+{
+ "_note": "Étude de pertinence par page : requête visée, variantes, intention, pourquoi, et QUESTIONS RELEVÉES avec leur source. Règle de l'usine : chaque question de FAQ vient d'une source relevée (S = suggestion Google, Q = « Autres questions posées », IA = réponse d'une IA). Relevés et volumes du 8 déc. 2026 (planificateur de mots-clés Google, France).",
+ "index": {
+  "requete": "logiciel devis facture bâtiment",
+  "variantes": [
+   "logiciel de devis",
+   "artisan du bâtiment",
+   "situations",
+   "acompte",
+   "relance",
+   "téléphone",
+   "tarif"
+  ],
+  "intention": "Un artisan qui cherche un outil pour faire ses devis et ses factures. Intention commerciale : comparer, puis essayer.",
+  "pourquoi": "« logiciel devis facture bâtiment », « logiciel devis bâtiment », « logiciel devis artisan », « logiciel artisan », « logiciel bâtiment » : 100 à 1 000 recherches par mois chacun, concurrence élevée (enchères de 9 à 44 € le clic). Première page tenue par Obat, Tolteck, Costructor, Sage, Batiprix et des comparatifs. La page d'accueil vise la requête la plus précise ; le classement viendra surtout des guides.",
+  "questions": [
+   [
+    "Quel est le meilleur logiciel de devis et factures pour le bâtiment ?",
+    "Q : « Quel est le meilleur logiciel facture devis bâtiment ? »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis gratuit pour le bâtiment ?",
+    "S : « logiciel devis batiment gratuit » ; Q : « Quel est le meilleur logiciel gratuit pour faire des devis dans le bâtiment ? »"
+   ],
+   [
+    "Kōv est-il prêt pour la facturation électronique ?",
+    "S : « logiciel facturation électronique artisan », « facturation électronique 2026 artisan »"
+   ],
+   [
+    "Quelle IA pour faire des devis dans le bâtiment ?",
+    "S : « logiciel devis batiment ia » ; Q : « Quelle IA pour faire des devis ? »"
+   ],
+   [
+    "Kōv fonctionne-t-il sur téléphone ?",
+    "S : « application devis artisan » ; Q : « Quelle application est utile pour les artisans travaux ? »"
+   ],
+   [
+    "Pour quels métiers du bâtiment Kōv est-il fait ?",
+    "S : « logiciel devis plombier », « logiciel devis électricien », « logiciel devis peintre », « logiciel devis maçonnerie »"
+   ],
+   [
+    "Combien coûte Kōv ?",
+    "S : « logiciel devis facture bâtiment prix »"
+   ]
+  ]
+ },
+ "fonctionnalites": {
+  "requete": "logiciel artisan bâtiment",
+  "variantes": [
+   "logiciel pour artisan",
+   "devis",
+   "situation de travaux",
+   "impayés",
+   "chantier",
+   "facture électronique"
+  ],
+  "intention": "Un artisan qui veut savoir précisément ce que fait le logiciel avant de l'essayer.",
+  "pourquoi": "« logiciel artisan » et « logiciel bâtiment » : 100 à 1 000 recherches par mois chacun. Page descriptive, module par module, avec l'état réel de chaque fonction.",
+  "questions": [
+   [
+    "Quel est le meilleur logiciel pour les artisans ?",
+    "Q : « Quel est le meilleur logiciel pour les artisans ? »"
+   ],
+   [
+    "Peut-on faire une situation de travaux avec Kōv ?",
+    "S : « situation de travaux facture », « comment faire une facture situation de travaux »"
+   ],
+   [
+    "Kōv calcule-t-il la rentabilité d'un chantier ?",
+    "S : « logiciel rentabilite chantier » ; Q : « Comment calculer la marge d'un chantier ? »"
+   ],
+   [
+    "Kōv remplace-t-il mon expert-comptable ?",
+    "S : « logiciel comptabilité artisan gratuit »"
+   ],
+   [
+    "Peut-on commander ses matériaux depuis Kōv ?",
+    "IA : question « logiciel artisan qui vérifie les factures fournisseurs par rapport aux commandes »"
+   ],
+   [
+    "Mes données sont-elles récupérables ?",
+    "Objection d'achat, non relevée"
+   ]
+  ]
+ },
+ "questions": {
+  "requete": "logiciel devis bâtiment",
+  "variantes": [
+   "logiciel de devis et factures",
+   "gratuit",
+   "téléphone",
+   "facturation électronique",
+   "IA",
+   "acomptes",
+   "impayés"
+  ],
+  "intention": "Un artisan qui vérifie des points précis avant de s'inscrire.",
+  "pourquoi": "« logiciel devis bâtiment » : 100 à 1 000 recherches par mois, en forte hausse sur trois mois. Page de questions courtes, reprise par les IA.",
+  "questions": [
+   [
+    "Qu'est-ce que Kōv ?",
+    "Question de marque"
+   ],
+   [
+    "Combien coûte Kōv ?",
+    "S : « logiciel devis facture bâtiment prix »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis gratuit pour le bâtiment ?",
+    "S : « logiciel devis batiment gratuit »"
+   ],
+   [
+    "Quel est le meilleur logiciel de devis et factures pour le bâtiment ?",
+    "Q : « Quel est le meilleur logiciel facture devis bâtiment ? »"
+   ],
+   [
+    "Kōv fonctionne-t-il sur téléphone ?",
+    "S : « application devis artisan »"
+   ],
+   [
+    "Kōv est-il prêt pour la facturation électronique ?",
+    "S : « logiciel facturation électronique artisan »"
+   ],
+   [
+    "Quelle IA pour faire des devis ?",
+    "Q : « Quelle IA pour faire des devis ? »"
+   ],
+   [
+    "Peut-on faire des acomptes et des situations de travaux ?",
+    "S : « situation de travaux facture »"
+   ],
+   [
+    "Que fait Kōv quand une facture n'est pas payée ?",
+    "S : « relance facture impayée » (100 à 1 000 recherches par mois)"
+   ],
+   [
+    "Les factures de Kōv sont-elles conformes ?",
+    "S : « facture artisan mentions obligatoires »"
+   ],
+   [
+    "Qui édite Kōv ?",
+    "Question de marque"
+   ]
+  ]
+ },
+ "notre-histoire": {
+  "requete": "Kōv logiciel",
+  "variantes": [
+   "maître d'œuvre",
+   "Kaërt Groupe",
+   "Bretagne",
+   "artisans"
+  ],
+  "intention": "Quelqu'un qui veut savoir qui est derrière le logiciel avant de lui confier ses devis.",
+  "pourquoi": "Page de confiance, non destinée à se classer sur une requête générique.",
+  "questions": [
+   [
+    "Qui est derrière Kōv ?",
+    "Question de marque"
+   ],
+   [
+    "Où est basé Kōv ?",
+    "Question de marque"
+   ],
+   [
+    "Où en est Kōv aujourd'hui ?",
+    "Question de marque"
+   ]
+  ]
+ },
+ "guides": {
+  "requete": "guides artisans devis factures",
+  "variantes": [
+   "mentions obligatoires",
+   "facture électronique",
+   "situation de travaux",
+   "retenue de garantie",
+   "impayés"
+  ],
+  "intention": "Un artisan qui cherche une réponse fiable à une question d'administratif.",
+  "pourquoi": "Sommaire des guides. Les guides visent des requêtes à volume, peu concurrentielles (enchères de 0,07 à 0,84 € le clic) : c'est par eux que le site peut se classer.",
+  "questions": [
+   [
+    "D'où viennent les informations de ces guides ?",
+    "Question de confiance"
+   ],
+   [
+    "Ces guides remplacent-ils un expert-comptable ?",
+    "Question de confiance"
+   ],
+   [
+    "Faut-il utiliser Kōv pour appliquer ces guides ?",
+    "Question de confiance"
+   ]
+  ]
+ },
+ "guides/facture-mentions-obligatoires": {
+  "requete": "facture mentions obligatoires",
+  "variantes": [
+   "mentions obligatoires d'une facture",
+   "facture d'artisan",
+   "assurance décennale",
+   "facture électronique",
+   "numéro de TVA"
+  ],
+  "intention": "Vérifier qu'une facture est complète avant de l'envoyer.",
+  "pourquoi": "1 000 à 10 000 recherches par mois, concurrence faible. Première page : service-public, economie.gouv, Bpifrance. Angle artisan du bâtiment.",
+  "questions": [
+   [
+    "Quelles sont les mentions obligatoires sur une facture en 2026 ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Est-il obligatoire d'indiquer l'assurance décennale sur les factures ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Quelles sont les 4 nouvelles mentions obligatoires pour la facturation électronique ?",
+    "Q, mot pour mot (vue sur deux recherches)"
+   ],
+   [
+    "Faut-il indiquer le numéro de TVA du client sur la facture ?",
+    "Q : « Quels sont les éléments obligatoires d'une facture ? »"
+   ],
+   [
+    "Que faut-il écrire sur la facture quand on ne facture pas la TVA ?",
+    "S : « facture artisan mentions obligatoires »"
+   ]
+  ]
+ },
+ "guides/facture-electronique-obligatoire": {
+  "requete": "facture électronique obligatoire",
+  "variantes": [
+   "facturation électronique",
+   "artisans",
+   "1er septembre 2027",
+   "plateforme agréée",
+   "micro-entreprises"
+  ],
+  "intention": "Savoir si et quand l'obligation s'applique à soi.",
+  "pourquoi": "1 000 à 10 000 recherches par mois ; « facturation électronique artisan » : 100 à 1 000. Première page : economie.gouv, impots.gouv, urssaf. Angle artisan.",
+  "questions": [
+   [
+    "Qui est obligé de facturer en électronique en 2026 ?",
+    "Q : « Qui est obligé de facturer électronique en 2026 ? »"
+   ],
+   [
+    "La facturation électronique est-elle obligatoire pour les auto-entrepreneurs ?",
+    "Q : « Est-ce que la facturation électronique est obligatoire pour les auto-entrepreneurs ? »"
+   ],
+   [
+    "Faut-il choisir une plateforme agréée ?",
+    "S : « logiciel facturation électronique artisan »"
+   ],
+   [
+    "Un artisan peut-il émettre des factures électroniques avant 2027 ?",
+    "S : « facturation électronique 2026 artisan »"
+   ],
+   [
+    "Qui n'est pas concerné par la facturation électronique ?",
+    "Q, mot pour mot (vue sur deux recherches)"
+   ]
+  ]
+ },
+ "guides/retenue-de-garantie": {
+  "requete": "retenue de garantie",
+  "variantes": [
+   "5 %",
+   "caution",
+   "réception",
+   "marché de travaux",
+   "consignée"
+  ],
+  "intention": "Comprendre ce que le client a le droit de retenir et quand il doit payer.",
+  "pourquoi": "1 000 à 10 000 recherches par mois, en forte hausse, concurrence faible. Première page : sites juridiques et marchés publics. Angle artisan, marché privé.",
+  "questions": [
+   [
+    "La retenue de garantie est-elle obligatoire ?",
+    "Q : « Est-ce que la retenue de garantie est obligatoire ? »"
+   ],
+   [
+    "Quel est le montant de la retenue de garantie ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Quand la retenue de garantie de 5 % doit-elle être payée ?",
+    "Q : « Quand payer les 5 % de retenue de garantie ? »"
+   ],
+   [
+    "Comment éviter la retenue de garantie ?",
+    "Q : « Comment libérer la retenue de garantie ? »"
+   ],
+   [
+    "Le client peut-il garder l'argent de la retenue chez lui ?",
+    "Q : « Comment libérer la retenue de garantie ? »"
+   ]
+  ]
+ },
+ "guides/situation-de-travaux": {
+  "requete": "situation de travaux",
+  "variantes": [
+   "facture de situation",
+   "avancement",
+   "acompte",
+   "exemple",
+   "retenue de garantie"
+  ],
+  "intention": "Savoir faire une situation de travaux sans se tromper dans le calcul.",
+  "pourquoi": "100 à 1 000 recherches par mois, en forte hausse, concurrence faible. Première page : EBP, Obat, Sage. Suggestions : « exemple », « définition », « facture », « modèle ».",
+  "questions": [
+   [
+    "C'est quoi une situation de travaux ?",
+    "Q et S, mot pour mot"
+   ],
+   [
+    "Quelle est la différence entre une facture et une situation de travaux ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Comment faire une situation de travaux ?",
+    "Q et S : « comment faire une situation de travaux »"
+   ],
+   [
+    "Pouvez-vous donner un exemple de situation de travaux ?",
+    "Q et S : « situation de travaux exemple »"
+   ],
+   [
+    "Une situation de travaux doit-elle comporter les mentions d'une facture ?",
+    "S : « situation de travaux facture »"
+   ]
+  ]
+ },
+ "guides/relance-facture-impayee": {
+  "requete": "relance facture impayée",
+  "variantes": [
+   "mise en demeure",
+   "injonction de payer",
+   "pénalités de retard",
+   "40 €",
+   "artisan"
+  ],
+  "intention": "Se faire payer une facture en retard, sans savoir par où commencer.",
+  "pourquoi": "100 à 1 000 recherches par mois, concurrence faible. Première page : sites de logiciels et service-public.",
+  "questions": [
+   [
+    "Quel est le délai pour relancer une facture impayée ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Combien de temps un artisan a-t-il pour réclamer une facture ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Peut-on réclamer l'indemnité de 40 € à un particulier ?",
+    "Source officielle : question non relevée"
+   ],
+   [
+    "Faut-il une mise en demeure avant d'aller au tribunal ?",
+    "Première page : « relance, mise en demeure »"
+   ],
+   [
+    "Qu'est-ce que la procédure simplifiée de recouvrement ?",
+    "Source officielle : question non relevée"
+   ]
+  ]
+ },
+ "guides/devis-travaux-mentions-obligatoires": {
+  "requete": "devis travaux mentions obligatoires",
+  "variantes": [
+   "devis de travaux",
+   "bâtiment",
+   "assurance décennale",
+   "bon pour accord",
+   "acompte"
+  ],
+  "intention": "Vérifier qu'un devis contient tout ce que la loi demande.",
+  "pourquoi": "Suggestion Google « devis travaux mentions obligatoires » ; le planificateur ne donne pas de volume. Première page : economie.gouv, Bpifrance, service-public, Capeb, Obat.",
+  "questions": [
+   [
+    "Quelles informations un devis de travaux doit-il contenir pour être valable ?",
+    "Q : « Quelles informations un devis doit-il contenir pour être valable ? »"
+   ],
+   [
+    "Le devis est-il obligatoire pour des travaux ?",
+    "Première page : « Devis obligatoire : activités concernées »"
+   ],
+   [
+    "Un devis de travaux peut-il être payant ?",
+    "Source officielle : question non relevée"
+   ],
+   [
+    "Faut-il indiquer l'assurance décennale sur le devis ?",
+    "Q : « Est-il obligatoire d'indiquer l'assurance décennale sur les factures ? »"
+   ],
+   [
+    "Que risque un artisan avec un devis incomplet ?",
+    "Source officielle : question non relevée"
+   ]
+  ]
+ },
+ "logiciel-devis-batiment": {
+  "requete": "logiciel devis bâtiment",
+  "variantes": [
+   "devis",
+   "bibliothèque de prix",
+   "IA",
+   "téléphone",
+   "chantier"
+  ],
+  "intention": "Un artisan qui cherche un outil pour faire ses devis de travaux.",
+  "pourquoi": "Keyword Planner (France, déc. 2026) : « logiciel devis bâtiment » et « logiciel devis artisan », 100 à 1 000 recherches par mois chacun.",
+  "questions": [
+   [
+    "Existe-t-il un logiciel de devis bâtiment avec bibliothèque de prix ?",
+    "S : « logiciel devis bâtiment avec bibliothèque »"
+   ],
+   [
+    "Peut-on faire un devis bâtiment avec l'IA ?",
+    "S : « logiciel devis batiment ia »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis bâtiment gratuit ?",
+    "S : « logiciel devis batiment gratuit »"
+   ]
+  ]
+ },
+ "relance-factures-impayees": {
+  "requete": "relance facture impayée",
+  "variantes": [
+   "relance",
+   "impayés",
+   "retard",
+   "mise en demeure",
+   "facture"
+  ],
+  "intention": "Un artisan qui a des factures en retard et veut un moyen simple de relancer.",
+  "pourquoi": "Keyword Planner : « relance facture impayée », 100 à 1 000 recherches par mois. Questions reprises du guide sur le même sujet.",
+  "questions": [
+   [
+    "Quel est le délai pour relancer une facture impayée ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Combien de temps un artisan a-t-il pour réclamer une facture ?",
+    "Q, mot pour mot"
+   ],
+   [
+    "Peut-on réclamer l'indemnité de 40 € à un particulier ?",
+    "Source officielle : question non relevée"
+   ]
+  ]
+ },
+ "rentabilite-chantier": {
+  "requete": "logiciel rentabilité chantier",
+  "variantes": [
+   "marge",
+   "rentabilité",
+   "chantier",
+   "coûts",
+   "main-d'œuvre"
+  ],
+  "intention": "Un artisan qui veut savoir ce que ses chantiers lui rapportent vraiment.",
+  "pourquoi": "Suggestion Google « logiciel rentabilite chantier ». Volume non mesuré : à vérifier dans Keyword Planner.",
+  "questions": [
+   [
+    "Existe-t-il un logiciel pour suivre la rentabilité d'un chantier ?",
+    "S : « logiciel rentabilite chantier »"
+   ]
+  ]
+ },
+ "tarifs": {
+  "requete": "prix logiciel devis bâtiment",
+  "variantes": [
+   "tarif",
+   "59 €",
+   "essai gratuit",
+   "sans engagement",
+   "devis"
+  ],
+  "intention": "Un artisan qui compare les prix avant d'essayer.",
+  "pourquoi": "Suggestions Google « logiciel devis facture bâtiment prix » et « logiciel devis batiment gratuit ».",
+  "questions": [
+   [
+    "Combien coûte Kōv ?",
+    "S : « logiciel devis facture bâtiment prix »"
+   ],
+   [
+    "Quel est le prix d'un logiciel de devis et factures pour le bâtiment ?",
+    "S : « logiciel devis facture bâtiment prix »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis gratuit pour le bâtiment ?",
+    "S : « logiciel devis batiment gratuit »"
+   ],
+   [
+    "Puis-je arrêter quand je veux ?",
+    "Objection d'achat, non relevée dans les recherches"
+   ],
+   [
+    "Que se passe-t-il à la fin des 14 jours ?",
+    "Objection d'achat, non relevée dans les recherches"
+   ]
+  ]
+ },
+ "controle-factures-fournisseurs": {
+  "requete": "contrôle facture fournisseur",
+  "variantes": [
+   "bon de livraison",
+   "rapprochement",
+   "réclamation",
+   "commande",
+   "avoir"
+  ],
+  "intention": "Un artisan qui soupçonne des erreurs sur ses factures de grossiste.",
+  "pourquoi": "Keyword Planner : « contrôle facture fournisseur » 10–100 par mois. Page d'argument, pas de trafic à attendre.",
+  "questions": [
+   [
+    "Comment contrôler une facture fournisseur ?",
+    "S : « controle facture fournisseur »"
+   ],
+   [
+    "Qu'est-ce que le rapprochement entre bon de livraison et facture ?",
+    "S : « rapprochement bon de livraison facture »"
+   ],
+   [
+    "Que faire en cas d'erreur sur une facture fournisseur ?",
+    "S : « erreur facture fournisseur »"
+   ]
+  ]
+ },
+ "dossier-chantier": {
+  "requete": "dossier chantier",
+  "variantes": [
+   "documents de chantier",
+   "attestation de vigilance",
+   "dossier des ouvrages exécutés",
+   "arborescence"
+  ],
+  "intention": "Un artisan qui ne retrouve plus ses pièces.",
+  "pourquoi": "Keyword Planner : « dossier chantier », « dossier des ouvrages exécutés », « attestation de vigilance sous-traitant » : 10–100 chacun.",
+  "questions": [
+   [
+    "Quelle arborescence pour un dossier chantier ?",
+    "S : « arborescence dossier chantier »"
+   ],
+   [
+    "Faut-il demander l'attestation de vigilance à un sous-traitant ?",
+    "S : « attestation de vigilance urssaf sous traitant » · source : service-public F31422"
+   ],
+   [
+    "Que contient un dossier des ouvrages exécutés ?",
+    "S : « dossier des ouvrages exécutés contenu »"
+   ]
+  ]
+ },
+ "standard-artisan": {
+  "requete": "assistant téléphonique IA artisan",
+  "variantes": [
+   "secrétariat téléphonique",
+   "standard",
+   "rendez-vous",
+   "assistant"
+  ],
+  "intention": "Un artisan qui rate des appels sur chantier.",
+  "pourquoi": "Aucun volume mesurable (Keyword Planner : « — » sur les trois variantes). Page d'option.",
+  "questions": [
+   [
+    "Un assistant téléphonique IA peut-il répondre aux clients d'un artisan ?",
+    "S : « assistant téléphonique ia »"
+   ],
+   [
+    "Quelle différence avec un secrétariat téléphonique ?",
+    "S : « secrétaire téléphonique ia »"
+   ]
+  ]
+ },
+ "connexions": {
+  "requete": "logiciel bâtiment comptabilité",
+  "variantes": [
+   "expert-comptable",
+   "boîte mail",
+   "facture électronique",
+   "plateforme agréée",
+   "export"
+  ],
+  "intention": "Un artisan qui veut savoir si Kōv s'entend avec son comptable.",
+  "pourquoi": "Aucun volume mesurable. Page de réassurance.",
+  "questions": [
+   [
+    "Kōv remplace-t-il un logiciel de comptabilité bâtiment ?",
+    "S : « logiciel comptabilité bâtiment »"
+   ],
+   [
+    "Kōv est-il une plateforme agréée pour la facture électronique ?",
+    "Objection d'achat"
+   ]
+  ]
+ },
+ "logiciel-facturation-batiment": {
+  "requete": "logiciel facturation bâtiment",
+  "variantes": [
+   "facture situation de travaux",
+   "facture d'acompte",
+   "solde",
+   "logiciel situation de travaux",
+   "facturation"
+  ],
+  "intention": "Un artisan qui facture à l'avancement et veut arrêter de calculer à la main.",
+  "pourquoi": "Keyword Planner (France, nov. 2025 – oct. 2026) : « logiciel facturation bâtiment » 100–1 000 par mois, enchères 5,88 à 17,42 € ; « facture situation de travaux » et « facture acompte travaux » 10–100.",
+  "questions": [
+   [
+    "Quel logiciel de facturation pour une entreprise du bâtiment ?",
+    "KP : « logiciel facturation bâtiment » 100–1 000"
+   ],
+   [
+    "C'est quoi une situation de travaux ?",
+    "S : « c est quoi une situation de travaux »"
+   ],
+   [
+    "Comment faire une facture de situation de travaux ?",
+    "S : « comment faire une facture situation de travaux »"
+   ],
+   [
+    "Kōv est-il prêt pour la facturation électronique ?",
+    "S : « comment faire les situation de travaux pour la facturation electronique »"
+   ]
+  ]
+ },
+ "logiciel-planning-chantier": {
+  "requete": "logiciel planning chantier",
+  "variantes": [
+   "planning de chantier",
+   "pointage chantier",
+   "équipe",
+   "sous-traitants",
+   "application pointage chantier"
+  ],
+  "intention": "Un artisan avec des salariés qui veut organiser ses chantiers et savoir ce que coûte sa main-d'œuvre.",
+  "pourquoi": "Keyword Planner : « logiciel planning chantier » 100–1 000 par mois (+900 % sur trois mois), enchères 5,49 à 11,99 € ; « planning chantier » 100–1 000 ; « pointage chantier » 10–100.",
+  "questions": [
+   [
+    "Comment faire un planning de chantier ?",
+    "S : « comment faire un planning chantier »"
+   ],
+   [
+    "Existe-t-il un logiciel de planning de chantier gratuit ?",
+    "S : « logiciel de planning de chantier btp gratuit »"
+   ],
+   [
+    "Peut-on pointer les heures de chantier sur téléphone ?",
+    "S : « application pointage chantier »"
+   ]
+  ]
+ },
+ "logiciel-plombier": {
+  "requete": "logiciel plombier",
+  "variantes": [
+   "logiciel devis plombier",
+   "logiciel facturation plombier",
+   "plomberie",
+   "chauffagiste",
+   "dépannage"
+  ],
+  "intention": "Un plombier ou chauffagiste qui cherche un outil de devis et factures.",
+  "pourquoi": "Keyword Planner : « logiciel plombier » 100–1 000 par mois, enchères 2,68 à 7,68 € ; « logiciel devis plombier » 10–100.",
+  "questions": [
+   [
+    "Quel logiciel de devis pour un plombier ?",
+    "S : « logiciel devis plombier »"
+   ],
+   [
+    "Existe-t-il un logiciel de facturation pour plombier ?",
+    "S : « logiciel facturation plombier »"
+   ],
+   [
+    "Kōv convient-il à un plombier chauffagiste ?",
+    "S : « logiciel intervention plombier chauffagiste »"
+   ],
+   [
+    "Y a-t-il un logiciel gratuit pour plombier ?",
+    "S : « logiciel plomberie 3d gratuit » (variante gratuite)"
+   ]
+  ]
+ },
+ "guides/modele-lettre-relance-facture-impayee": {
+  "requete": "lettre relance facture impayée",
+  "variantes": [
+   "modèle",
+   "mail relance facture",
+   "seconde relance",
+   "lettre de relance"
+  ],
+  "intention": "Quelqu'un qui veut un texte à copier tout de suite.",
+  "pourquoi": "Keyword Planner : « lettre relance facture impayée » 100–1 000 par mois (+900 % sur trois mois), concurrence faible.",
+  "questions": [
+   [
+    "Comment relancer une facture impayée par mail ?",
+    "S : « comment relancer une facture impayée par mail »"
+   ],
+   [
+    "Faut-il envoyer une lettre de relance avant une mise en demeure ?",
+    "S : « relance facture impayée avant mise en demeure »"
+   ],
+   [
+    "Combien de lettres de relance faut-il envoyer ?",
+    "Question courante, non relevée"
+   ]
+  ]
+ },
+ "guides/modele-mise-en-demeure-facture-impayee": {
+  "requete": "mise en demeure facture impayée",
+  "variantes": [
+   "modèle",
+   "lettre recommandée",
+   "délai",
+   "mise en demeure de payer"
+  ],
+  "intention": "Quelqu'un dont les relances n'ont rien donné.",
+  "pourquoi": "Keyword Planner : « mise en demeure facture impayée » 100–1 000 par mois, concurrence faible.",
+  "questions": [
+   [
+    "La mise en demeure pour facture impayée est-elle obligatoire ?",
+    "source : service-public F38586"
+   ],
+   [
+    "Comment envoyer une mise en demeure de payer ?",
+    "S : « lettre mise en demeure facture impayée »"
+   ],
+   [
+    "Quel délai laisser dans une mise en demeure de facture impayée ?",
+    "S : « délai mise en demeure facture impayée »"
+   ],
+   [
+    "Peut-on envoyer une mise en demeure par mail ?",
+    "S : « mail mise en demeure facture impayée »"
+   ]
+  ]
+ },
+ "relation-client-artisan": {
+  "requete": "relance devis artisan",
+  "variantes": [
+   "logiciel relance devis",
+   "demander avis google client",
+   "relation client",
+   "suivi client"
+  ],
+  "intention": "Un artisan dont les devis restent sans réponse et qui veut des clients mieux suivis et des avis.",
+  "pourquoi": "Suggestions Google présentes pour « relance devis artisan », « logiciel relance devis » et « demander avis google client » (9 déc. 2026) ; « logiciel relation client artisan » et « crm artisan » : aucune suggestion. Volume Keyword Planner à mesurer.",
+  "questions": [
+   [
+    "Comment relancer un devis sans réponse ?",
+    "S : « relance devis artisan »"
+   ],
+   [
+    "Comment demander un avis Google à un client ?",
+    "S : « demander avis google client »"
+   ],
+   [
+    "Faut-il donner des nouvelles du chantier au client ?",
+    "Objection terrain"
+   ],
+   [
+    "Un logiciel de relation client, c'est utile pour un artisan seul ?",
+    "Objection d'achat"
+   ]
+  ]
+ }
+}

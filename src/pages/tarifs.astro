@@ -1,0 +1,41 @@
+---
+import Site from '../layouts/Site.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import { SITE } from '../lib/site';
+import d from '../data/pages/tarifs.json';
+const here = Astro.url.pathname;
+const essai = L('/pilote/', here);
+const app = { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Kōv", applicationCategory: "BusinessApplication", operatingSystem: "Web", url: SITE };
+---
+<Site title={d.title} description={d.description} path="/tarifs/" >
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(app)} />
+  <header class="phero"><div class="wrap">
+    <span class="badge">Tarifs</span>
+    <h1>Un seul prix. <span class="bleu">Annoncé à l'ouverture.</span></h1>
+    <p class="lead">Le prix du logiciel de devis bâtiment Kōv tiendra en une ligne : un seul abonnement, pas de formule à choisir. Il sera annoncé à l'ouverture. En attendant, les artisans pilotes l'utilisent en premier.</p>
+  </div></header>
+  <section class="tarifs" style="padding-top:8px"><div class="wrap">
+    <div class="plans" style="margin-top:8px">
+      <div class="plan"><h3>Ce qui est inclus</h3><p class="pour">Du devis à la facture payée, et le contrôle de tes achats.</p><ul><li>Devis illimités, avec ta bibliothèque de prix</li><li>Acompte, situations de travaux, solde</li><li>Facture électronique</li><li>Impayés et relances</li><li>Contrôle des factures fournisseurs</li><li>Marge par chantier</li><li>Dossier chantier</li><li>Connexions mail et comptable</ul></div>
+      <div class="plan reco"><span class="rec">Kōv</span><div class="bigp">Bientôt</div><p class="pour">Tarif annoncé à l'ouverture.</p><ul><li>Les artisans pilotes l'utilisent en premier</li><li>Inscription gratuite, sans engagement</li><li>Tes données exportables sur demande</li><li>Une personne de l'équipe te répond</li></ul><a class="btn p ar" href={essai}>Devenir artisan pilote</a></div>
+      <div class="plan"><h3>Les options</h3><p class="pour">Tu les actives quand tu en as besoin.</p><ul><li class="plus">Standard et réponses aux clients</li><li class="plus">Équipe : salariés, sous-traitants, planning</li></ul></div>
+    </div>
+    <p class="fin">Les options seront proposées à part : tu ne paieras que ce que tu actives.</p>
+  </div></section>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Comment se passe le pilote</h2>
+    <ol class="steps3">
+      <li><b>Tu t'inscris</b><span>Ton métier, ta ville, un moyen de te joindre. Rien d'autre.</span></li>
+      <li><b>On t'appelle</b><span>Pour voir comment tu travailles et ce qui te fait perdre le plus de temps.</span></li>
+      <li><b>Tu l'utilises en premier</b><span>Sur tes vrais chantiers, avant l'ouverture. Tu nous dis ce qui manque.</span></li>
+    </ol>
+  </div></section>
+  <section class="conf"><div class="wrap">
+    <div class="c"><b>Sans engagement</b><span>T'inscrire comme pilote ne t'engage à rien.</span></div>
+    <div class="c"><b>Fait avec des artisans</b><span>Les pilotes disent ce qui manque, on le corrige avant l'ouverture.</span></div>
+    <div class="c"><b>Tes données t'appartiennent</b><span>Tu peux en demander l'export ou la suppression à tout moment.</span></div>
+    <div class="c"><b>Un humain au bout du fil</b><span>Tu écris, une personne de l'équipe qui fait le logiciel te répond.</span></div>
+  </div></section>
+  <Faq items={d.faq as [string, string][]} title="Questions sur le tarif" />
+</Site>

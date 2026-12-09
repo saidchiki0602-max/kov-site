@@ -1,0 +1,23 @@
+---
+import Site from '../layouts/Site.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import { SITE } from '../lib/site';
+import guides from '../data/guides.json';
+import d from '../data/pages/guides.json';
+const here = Astro.url.pathname;
+const list = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: guides.map((g, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/guides/${g.slug}/`, name: g.title })) };
+---
+<Site title={d.title} description={d.description} path="/guides/">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(list)} />
+  <header class="phero"><div class="wrap">
+    <span class="badge">Guides</span>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+  </div></header>
+  <section class="gsec" style="padding-top:0"><div class="wrap">
+    <div class="gl" style="margin-top:8px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+    <p class="intro" style="margin-top:32px;font-size:1rem;max-width:70ch">Ces guides pour artisans couvrent le devis, les factures et les impayés : six sujets, chacun avec ses sources officielles et sa date de mise à jour. Ils s'appliquent quel que soit votre outil, y compris un tableur. Les règles du bâtiment changent régulièrement : la facture électronique en est l'exemple le plus récent, avec une première échéance au 1er septembre 2026 et une seconde au 1er septembre 2027. Quand un texte évolue, le guide concerné est mis à jour et sa date change.</p>
+  </div></section>
+  <Faq items={d.faq as [string, string][]} title="À propos de ces guides" />
+</Site>

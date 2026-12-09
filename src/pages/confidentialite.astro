@@ -1,0 +1,18 @@
+---
+import Site from '../layouts/Site.astro';
+import { CONTACT } from '../lib/site';
+---
+<Site final={false} title="Confidentialité — Kōv" description="Politique de confidentialité du site Kōv : aucune donnée collectée par le site, traitement des demandes de participation au pilote, vos droits." path="/confidentialite/" noindex>
+  <main class="wrap legal">
+    <h1>Confidentialité</h1>
+    <h2>Ce site ne dépose aucun traceur</h2>
+    <p>Ce site ne dépose pas de cookie, n'utilise pas d'outil de mesure d'audience et ne contient aucun formulaire. Les polices sont servies depuis le site lui-même.</p>
+    <h2>Quand vous nous écrivez</h2>
+    <p>Quand vous nous écrivez, nous recevons votre adresse e-mail et les informations que vous choisissez de donner (métier, ville, téléphone). Elles servent uniquement à vous répondre et à organiser le pilote. Elles ne sont ni vendues ni transmises à des tiers.</p>
+    <p>Responsable du traitement : Kaërt Groupe, 13 rue de la Basse Ville, 35190 Québriac.</p>
+    <h2>Vos droits</h2>
+    <p>Vous pouvez demander l'accès à vos données, leur rectification ou leur suppression en écrivant à <a href={'mailto:' + CONTACT}>{CONTACT}</a>. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+    <h2>Application Kōv</h2>
+    <p>L'application Kōv a ses propres conditions, communiquées à l'ouverture du compte.</p>
+  </main>
+</Site>

@@ -1,0 +1,9 @@
+---
+// Accueil : refonte du 9 déc. 2026 (piste A en mode clair, piste B en mode sombre).
+import Site from '../layouts/Site.astro';
+import HomeV2 from '../components/HomeV2.astro';
+import d from '../data/pages/index.json';
+---
+<Site title={d.title} description={d.description} path="/">
+  <HomeV2 />
+</Site>

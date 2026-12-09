@@ -1,0 +1,21 @@
+{
+  "name": "kov-site",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/typo-fr.mjs dist",
+    "preview": "PUBLIC_PREVIEW=1 astro build --outDir dist-preview && node scripts/preview-links.mjs dist-preview && node scripts/typo-fr.mjs dist-preview",
+    "audit": "node scripts/audit.mjs dist",
+    "audit:preview": "node scripts/audit.mjs dist-preview",
+    "check": "npm run build && npm run audit"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/inter-tight": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "@fontsource/playfair-display": "^5.3.1",
+    "astro": "^5.0.0"
+  }
+}

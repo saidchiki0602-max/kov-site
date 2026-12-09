@@ -1,0 +1,153 @@
+---
+// Accueil (9 déc. 2026) : design du 2 novembre, avec téléphone animé, vidéo de démo,
+// 4 fonctions phares en grand et le reste en grille compacte.
+import '../styles/home2.css';
+import Faq from './Faq.astro';
+import { L } from '../lib/links';
+import guides from '../data/guides.json';
+import d from '../data/pages/index.json';
+import { features } from '../data/features';
+const here = Astro.url.pathname;
+const pilote = L('/pilote/', here);
+const f = (s: string) => features.find((x) => x.slug === s)!;
+const gain: Record<string, string> = {
+  'logiciel-devis-batiment': 'Signe plus de chantiers : ton devis part avant de quitter le client.',
+  'logiciel-facturation-batiment': 'Fais-toi payer à chaque étape, sans rien oublier ni ressaisir.',
+  'controle-factures-fournisseurs': "Arrête de payer ce que tu n'as pas reçu.",
+  'relation-client-artisan': 'Des clients rassurés, qui signent, paient et te recommandent.',
+};
+const phares = ['logiciel-devis-batiment', 'logiciel-facturation-batiment', 'controle-factures-fournisseurs', 'relation-client-artisan'].map(f);
+const ic: Record<string, string> = {
+  'relance-factures-impayees': '<path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="8.5"/>',
+  'rentabilite-chantier': '<path d="M4 19h16"/><path d="M6 16l4-5 3 3 5-7"/>',
+  'dossier-chantier': '<path d="M3.5 7.5h6l2 2h9v9.5h-17z"/>',
+  'standard-artisan': '<path d="M6 4h3l1.5 4-2 1.5a10 10 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/>',
+  'logiciel-planning-chantier': '<rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/>',
+  'connexions': '<path d="M9 15l6-6"/><path d="M10.5 6.5l1.5-1.5a4 4 0 0 1 6 6l-1.5 1.5M13.5 17.5l-1.5 1.5a4 4 0 0 1-6-6l1.5-1.5"/>',
+};
+const aussi = ['relance-factures-impayees', 'rentabilite-chantier', 'dossier-chantier', 'connexions', 'standard-artisan', 'logiciel-planning-chantier'].map(f);
+const svg = (p: string) => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+---
+<section class="h2o"><div class="wrap g">
+  <div class="tx">
+    <span class="lbl">L'assistant des artisans du bâtiment</span>
+    <h1>Le logiciel de devis et factures du bâtiment qui te rend <em>tes soirées.</em></h1>
+    <p class="lead">Tes devis, tes factures et tes relances se font pendant que tu es sur le chantier. Tu signes plus vite, tu es payé plus vite, et tu arrêtes de payer ce que tu n'as pas reçu. Toi, tu dis juste OUI.</p>
+    <div class="cta"><a class="btn p ar" href={pilote}>Devenir artisan pilote</a><a class="btn s" href="#demo">Voir la démo</a></div>
+    <p class="rass">Kōv ouvre prochainement · Inscription gratuite, sans engagement</p>
+  </div>
+  <div class="tel" aria-label="Exemple animé : un devis se remplit puis part après un OUI">
+    <span class="cote" aria-hidden="true"><i></i>12,00 m²<i></i></span>
+    <div class="phone"><div class="enc"></div><div class="ecr">
+      <div class="top"><b>DEV-025</b><span>M. Le Gall · Cuisine</span></div>
+      <div class="l l1"><span>Dépose carrelage</span><b>216,00 €</b></div>
+      <div class="l l2"><span>Fourniture 60×60</span><b>422,40 €</b></div>
+      <div class="l l3"><span>Pose carrelage</span><b>660,00 €</b></div>
+      <div class="l l4"><span>Plinthes</span><b>168,00 €</b></div>
+      <div class="tt"><span>Total HT</span><b>1 466,40 €</b></div>
+      <div class="go">OUI, envoyer</div>
+      <div class="ok">✓ Devis envoyé à M. Le Gall</div>
+    </div></div>
+    <div class="notif n1"><b>Facture CEDEO</b><span>186,40 € facturés en trop</span><em class="ko">Réclamation prête</em></div>
+    <div class="notif n2"><b>Facture Rousseau · 420 €</b><span>30 jours de retard</span><em class="ok">Relance prête</em></div>
+    <div class="notif n3"><b>SCI Les Lilas</b><span>Situation n° 1 · 50 %</span><em class="b">2 400 € HT à facturer</em></div>
+    <p class="ex">Exemple · données fictives</p>
+  </div>
+</div></section>
+
+<section class="gains band-w"><div class="wrap">
+  <span class="lbl">Ce que ça change pour toi</span>
+  <h2>Moins de paperasse le soir. <em>Plus d'argent à la fin du mois.</em></h2>
+  <div class="rv g4">
+    <div><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></i><b>Tes soirées te reviennent</b><p>Le devis se fait chez le client, la facture part depuis le chantier. Le soir, il n'y a plus rien qui t'attend sur la table de la cuisine.</p></div>
+    <div><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/><path d="M14 20h6"/></svg></i><b>Tu signes plus de chantiers</b><p>Ton devis part le jour de la visite, souvent avant celui du concurrent. S'il dort, Kōv te prépare la relance.</p></div>
+    <div><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5A7 7 0 1 0 17 17.5"/><path d="M4 10.5h9M4 13.5h9"/></svg></i><b>Tu es payé plus vite</b><p>Chaque facture en retard remonte toute seule, avec le message de relance au bon ton. Tu n'as plus à y penser, ni à te forcer.</p></div>
+    <div><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/><path d="M8.5 11h5"/></svg></i><b>L'argent qui fuyait revient</b><p>La livraison incomplète facturée en entier, l'avenant oublié, la situation pas envoyée : Kōv les repère avant que tu paies ou que tu perdes.</p></div>
+  </div>
+</div></section>
+
+<section class="ph4" id="fonctions"><div class="wrap">
+  <span class="lbl">Comment</span>
+  <h2>Tout ce qu'un artisan fait le soir, <em>Kōv le fait dans la journée.</em></h2>
+  {phares.map((x, i) => <div class="rv row2">
+    <div class="txt"><span class="n">0{i + 1} · {x.label}</span><h3>{gain[x.slug]}</h3><p>{x.lead}</p><ul>{x.points.slice(0, 3).map((y) => <li>{y}</li>)}</ul><a class="more" href={L(`/${x.slug}/`, here)}>Voir le détail</a></div>
+    <div class="scr" set:html={x.screen} />
+  </div>)}
+  <h3 class="et">Et aussi</h3>
+  <div class="rv aussi">{aussi.map((x) => <a href={L(`/${x.slug}/`, here)}><i set:html={svg(ic[x.slug])} /><b>{x.label}{x.option && <small>option</small>}</b><span>{x.teaser}</span></a>)}</div>
+</div></section>
+
+<section class="vid band-b" id="demo"><div class="wrap">
+  <span class="lbl">La démo</span>
+  <h2 style="margin:14px 0 26px">Kōv en 40 secondes.</h2>
+  <video class="rv film" src={L('/video/kov-demo.mp4', here).replace(/\.html$/, '')} poster={L('/video/kov-demo.jpg', here).replace(/\.html$/, '')} controls muted playsinline preload="none" aria-label="Démo de Kōv : devis, contrôle fournisseur, situation de travaux, relance client, sans son"></video>
+  <p class="ex2">Exemple avec des données fictives · sans son</p>
+</div></section>
+
+<section class="oui2"><div class="wrap"><div class="box">
+  <h2>Rien ne part sans ton OUI.</h2>
+  <p>Kōv prépare. Toi, tu valides d'un geste. Un devis, une relance, une réclamation : rien n'est envoyé à ta place.</p>
+  <ul>
+    <li><b>OUI</b><span>Relance M. Rousseau · 30 jours de retard</span></li>
+    <li><b>OUI</b><span>Situation n° 1 · SCI Les Lilas · 2 400 € HT</span></li>
+    <li><b>OUI</b><span>Réclamation CEDEO · 186,40 €</span></li>
+    <li><b>OUI</b><span>Avis Google demandé · chantier Bernard réceptionné</span></li>
+  </ul>
+</div></div></section>
+
+<section class="avap band-w" id="jour"><div class="wrap">
+  <span class="lbl">Ta semaine</span>
+  <h2>Avant Kōv, et avec.</h2>
+  <div class="rv cols">
+    <div class="av"><h3>Avant</h3><ul>
+      <li>Les devis tapés le soir, après le chantier</li>
+      <li>Le devis envoyé trois jours après la visite</li>
+      <li>Les situations calculées à la main, l'acompte parfois oublié</li>
+      <li>Les factures fournisseurs payées sans être vérifiées</li>
+      <li>Les relances qu'on repousse parce qu'on n'aime pas ça</li>
+      <li>La marge du chantier découverte chez le comptable</li>
+    </ul></div>
+    <div class="ap"><h3>Avec Kōv</h3><ul>
+      <li>Le devis fait chez le client, envoyé avant de repartir</li>
+      <li>La relance prête s'il reste sans réponse</li>
+      <li>Acompte, situations et solde calculés depuis le devis</li>
+      <li>Chaque facture fournisseur comparée à la commande et à la livraison</li>
+      <li>Les relances prêtes, tu dis OUI à la pause</li>
+      <li>Ta marge suivie pendant le chantier, quand tu peux encore agir</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="prix"><div class="wrap"><div class="rv bd">
+  <div><span class="lbl">Tarif</span><h2>Un seul prix, annoncé à l'ouverture.</h2><p>Devis, factures, impayés, contrôle fournisseur, marge, dossier chantier : tout dans le même abonnement. Le standard et l'équipe s'ajouteront en options.</p></div>
+  <div class="pz"><b>Bientôt</b><span>Les artisans pilotes l'utilisent avant l'ouverture</span><a class="btn p ar" href={pilote}>Devenir artisan pilote</a><a class="more" href={L('/tarifs/', here)}>Le tarif en détail</a></div>
+</div></div></section>
+
+<section class="conf" id="confiance"><div class="wrap">
+  <div class="c"><b>Fait par un gars du bâtiment</b><span>Dix ans de maîtrise d'œuvre avant Kōv : conduite d'opération et pilotage de chantiers.</span></div>
+  <div class="c"><b>Pensé pour le téléphone</b><span>Tu l'ouvres dans ton navigateur, sur le chantier ou dans le camion.</span></div>
+  <div class="c"><b>Un humain au bout du fil</b><span>Tu écris, une personne de l'équipe qui fait le logiciel te répond.</span></div>
+  <div class="c"><b>Tes données t'appartiennent</b><span>Tu peux en demander l'export ou la suppression à tout moment.</span></div>
+</div></section>
+
+<section class="gsec"><div class="wrap">
+  <span class="lbl">Guides</span>
+  <h2>Les questions de paperasse qui reviennent sur tous les chantiers.</h2>
+  <div class="gl">{guides.slice(0, 6).map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+  <a class="more" href={L('/guides/', here)}>Tous les guides</a>
+</div></section>
+
+<Faq items={d.faq as [string, string][]} title="Les questions qu'on nous pose sur Kōv" />
+
+<script>
+  document.documentElement.classList.add('js');
+  const reduit = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const compte = (el) => {
+    const m = el.textContent.match(/([\d\s]+),(\d{2})/); if (!m || reduit) return;
+    const fin = parseFloat(m[1].replace(/\s/g, '') + '.' + m[2]); const t0 = performance.now(); const suf = el.textContent.slice(el.textContent.indexOf(m[0]) + m[0].length);
+    const pas = (t) => { const k = Math.min(1, (t - t0) / 900); el.textContent = (fin * (1 - Math.pow(1 - k, 3))).toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + suf; if (k < 1) requestAnimationFrame(pas); };
+    requestAnimationFrame(pas);
+  };
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) return; e.target.classList.add('vu'); e.target.querySelectorAll('.scr .tot b').forEach(compte); io.unobserve(e.target); }), { threshold: 0.15 }) : null;
+  document.querySelectorAll('.rv').forEach((el) => io ? io.observe(el) : el.classList.add('vu'));
+</script>
