@@ -1,4 +1,5 @@
 ---
+import BarreMobile from '../components/BarreMobile.astro';
 // Gabarit unique du site : menu en pastille, contenu, appel à l'action final, pied de page en colonnes.
 import '@fontsource/manrope/500.css';
 import '@fontsource/manrope/600.css';
@@ -61,5 +62,6 @@ const essai = L('/pilote/', here);
   const b = document.querySelector('.burger') as HTMLButtonElement | null; const m = document.getElementById('mob');
   b?.addEventListener('click', () => { const open = m!.hidden; m!.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
 </script>
+<BarreMobile />
 </body>
 </html>

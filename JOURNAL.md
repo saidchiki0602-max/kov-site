@@ -1,6 +1,7 @@
 # Journal des modifications — kovapp.fr
 
 ## 15/12/2026
+- Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Devenir artisan pilote »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Barre masquée sur la page pilote elle-même.
 - Référencement : 4 descriptions ramenées sous 155 caractères (devis bâtiment, rentabilité, contrôle des factures, plombier) pour que Google ne les coupe plus.
 - H1 des pages Tarifs et Connexions : le mot-clé de la page est maintenant dans le H1.
 - Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne (avant : simple avertissement au-delà de 160).
