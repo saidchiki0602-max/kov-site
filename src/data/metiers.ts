@@ -4,7 +4,7 @@ export const metiers: Metier[] = [
   {
     slug: 'logiciel-plombier', label: 'Plombiers et chauffagistes',
     title: 'Logiciel plombier : devis, factures et chantiers — Kōv',
-    description: "Logiciel pour plombier et chauffagiste : devis de salle de bain ou de dépannage sur téléphone, factures, achats chez le grossiste contrôlés. Ouverture prochaine.",
+    description: "Logiciel plombier et chauffagiste : devis de salle de bain ou dépannage sur téléphone, factures, achats chez le grossiste contrôlés. Ouverture prochaine.",
     h1: 'Le logiciel du plombier qui chiffre sur place et facture sans ressaisir',
     lead: "Tu rentres le soir sans paperasse, et tu ne paies plus au grossiste ce qu'il ne t'a pas livré. Salle de bain complète le lundi, fuite sous un évier le mardi : le devis se fait chez le client, la facture part depuis le camion.",
     screen: `<div class="hd"><span>DEV-031 · Mme Lefèvre</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Dépose baignoire et évacuation</td><td>1</td><td>180 €</td><td>180,00 €</td></tr><tr><td>Receveur 90×120 extra-plat</td><td>1</td><td>320 €</td><td>320,00 €</td></tr><tr><td>Mitigeur thermostatique</td><td>1</td><td>145 €</td><td>145,00 €</td></tr><tr><td>Pose, raccordements, essais</td><td>7 h</td><td>52 €</td><td>364,00 €</td></tr></tbody></table><div class="tot"><span>Total HT</span><b class="n">1 009,00 €</b></div><div class="oui"><button class="y" type="button">OUI, envoyer</button><button type="button">Modifier</button></div>`,

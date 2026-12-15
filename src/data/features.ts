@@ -7,7 +7,7 @@ export const features: Feature[] = [
   {
     slug: 'logiciel-devis-batiment', home: "Le devis sur le chantier, avec tes prix.", menu: 'Devis', label: 'Devis',
     title: 'Logiciel de devis bâtiment sur téléphone — Kōv',
-    description: "Fais tes devis de travaux sur le chantier, avec ta bibliothèque de prix et l'aide de l'IA pour rédiger. Le devis accepté devient un chantier. Ouverture prochaine.",
+    description: "Fais tes devis de travaux sur le chantier, avec ta bibliothèque de prix et l'IA pour rédiger. Le devis accepté devient un chantier. Ouverture prochaine.",
     h1: 'Le logiciel de devis bâtiment qui tient dans ta poche',
     lead: 'Ton devis part avant que tu quittes le client, avec tes prix : tu signes plus de chantiers et tu ne passes plus tes soirées à chiffrer. L\'IA rédige les lignes, tu relis, tu envoies. Accepté, il devient un chantier sans rien ressaisir.',
     teaser: "Le devis fait sur le chantier, avec tes prix et l'aide de l'IA.",
@@ -71,7 +71,7 @@ export const features: Feature[] = [
   {
     slug: 'rentabilite-chantier', home: "Ta vraie marge, pendant le chantier. Pas six mois après.", menu: 'Rentabilité', label: 'Rentabilité',
     title: 'Logiciel de rentabilité de chantier pour artisans — Kōv',
-    description: "Suis la marge de chaque chantier pendant les travaux : coûts de matériaux et de main-d'œuvre rattachés au chantier, marge hors taxes affichée. Ouverture prochaine.",
+    description: "Suis la marge de chaque chantier pendant les travaux : matériaux et main-d'œuvre rattachés au chantier, marge hors taxes affichée. Ouverture prochaine.",
     h1: 'Ta vraie marge, pendant le chantier. Pas six mois après.',
     lead: 'Tu sais si tu gagnes de l\'argent sur un chantier pendant qu\'il est encore temps d\'agir, pas six mois après chez le comptable. Tes coûts sont rattachés au chantier, ta marge hors taxes s\'affiche au fil des travaux.',
     teaser: 'La marge de chaque chantier, suivie pendant les travaux.',
@@ -90,7 +90,7 @@ export const features: Feature[] = [
   {
     slug: 'controle-factures-fournisseurs', home: "Il compare commande, livraison et facture. Ligne par ligne.", menu: 'Contrôle fournisseur', label: 'Contrôle fournisseur',
     title: 'Contrôle des factures fournisseurs du bâtiment — Kōv',
-    description: "Kōv compare la commande, le bon de livraison et la facture de tes fournisseurs, ligne par ligne, et prépare la réclamation en cas d'écart. Ouverture prochaine.",
+    description: "Kōv compare la commande, le bon de livraison et la facture de tes fournisseurs, ligne par ligne, et prépare la réclamation. Ouverture prochaine.",
     h1: 'Commande, livraison, facture : Kōv compare tout, ligne par ligne',
     lead: "Tu arrêtes de payer ce que tu n'as pas reçu. Le carrelage facturé mais jamais livré, le mitigeur au mauvais prix : le contrôle des factures fournisseurs repère l'écart, prépare la réclamation et te la soumet. Toi, tu dis OUI.",
     teaser: 'Commande, bon de livraison et facture comparés ligne par ligne.',
@@ -187,7 +187,7 @@ export const features: Feature[] = [
     slug: 'connexions', home: "Branché sur ce que tu utilises déjà.", menu: 'Connexions', label: 'Connexions',
     title: 'Connexions : mail, fournisseurs, comptable — Kōv',
     description: "Kōv se branche sur ta boîte mail, tes fournisseurs, ton expert-comptable et une plateforme agréée pour la facture électronique. Ouverture prochaine.",
-    h1: 'Kōv se branche sur ce que tu utilises déjà',
+    h1: 'Connexions : Kōv se branche sur ce que tu utilises déjà',
     lead: 'Tu arrêtes le copier-coller et les cartons de factures pour le comptable. Ta boîte mail, tes fournisseurs, ton expert-comptable, la facture électronique : Kōv récupère ce qui arrive et envoie ce qui doit partir.',
     teaser: 'Boîte mail, fournisseurs, comptable et facture électronique reliés.',
     screen: `<div class="hd"><span>Connexions</span><small>exemple</small></div>${li('✉️', 'Boîte mail', 'factures et demandes récupérées', 'Reliée', 'ok')}${li('📦', 'Fournisseurs', 'commandes et factures', 'Reliés', 'ok')}${li('🧮', 'Expert-comptable', 'export des ventes et des achats', 'Actif', 'ok')}${li('🧾', 'Facture électronique', 'plateforme agréée partenaire', 'Reliée', 'ok')}`,
