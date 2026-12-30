@@ -1,5 +1,8 @@
 # Journal des modifications — kovapp.fr
 
+## 30/12/2026 (branche menu-depliant, pas en ligne)
+- Menu dépliant : Fonctionnalités (3 groupes, 14 liens), Métiers (8 métiers, 2 situations), Comparatifs (6). Survol ou clavier sur ordinateur, volets sur téléphone. Guides et Tarifs restent des liens simples. Aucune adresse modifiée.
+
 ## 30/12/2026 (branche refonte-59-pages, pas en ligne)
 - 15 pages ajoutées avec les composants et le design actuels : 4 fonctions (facture électronique, commande fournisseur, équipe et pointage, dictée vocale), 7 métiers (électricien, chauffagiste, menuisier, peintre, maçon, couvreur, carreleur), 4 guides (facture d'acompte, faire un devis, autoliquidation de TVA, modèle de devis Excel).
 - Aucune adresse existante modifiée. Nouvelles pages déclarées dans seo.json, sitemap.xml et llms.txt.

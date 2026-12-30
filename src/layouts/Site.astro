@@ -13,12 +13,28 @@ import { L } from '../lib/links';
 import { CONTACT } from '../lib/site';
 import guides from '../data/guides.json';
 import { features } from '../data/features';
+import { metiers } from '../data/metiers';
+import comparatifs from '../data/comparatifs.json';
 interface Props { title: string; description: string; path?: string; noindex?: boolean; theme?: string; final?: boolean; finalTitle?: string; finalText?: string }
 const { title, description, path = '/', noindex = false, theme, final = true, finalTitle = 'Utilise Kōv avant tout le monde.', finalText = "Kōv ouvre prochainement. Deviens artisan pilote : tu l'essaies sur tes chantiers en premier, et tu nous dis ce qui manque." } = Astro.props;
 const here = Astro.url.pathname;
 const items: [string, string][] = [['/fonctionnalites/', 'Fonctionnalités'], ['/metiers/', 'Métiers'], ['/comparatif/', 'Comparatifs'], ['/guides/', 'Guides'], ['/tarifs/', 'Tarifs']];
+// Menu dépliant : chaque famille montre ses sous-pages, rangées par groupe.
+const fm = (s: string): [string, string] => ['/' + s + '/', features.find((f) => f.slug === s)!.menu];
+const menu: { href: string; titre: string; tout?: string; groupes?: { nom: string; liens: [string, string][] }[] }[] = [
+  { href: '/fonctionnalites/', titre: 'Fonctionnalités', tout: 'Toutes les fonctionnalités', groupes: [
+    { nom: 'Devis et factures', liens: ['logiciel-devis-batiment', 'logiciel-facturation-batiment', 'logiciel-facturation-electronique-batiment', 'relance-factures-impayees', 'devis-vocal'].map(fm) },
+    { nom: 'Achats et chantier', liens: ['bon-de-commande-fournisseur', 'controle-factures-fournisseurs', 'rentabilite-chantier', 'logiciel-planning-chantier', 'equipe-chantier', 'dossier-chantier'].map(fm) },
+    { nom: 'Clients et connexions', liens: ['relation-client-artisan', 'standard-artisan', 'connexions'].map(fm) } ] },
+  { href: '/metiers/', titre: 'Métiers', tout: 'Tous les métiers', groupes: [
+    { nom: 'Ton métier', liens: metiers.filter((m) => !m.situation).map((m) => ['/' + m.slug + '/', m.label] as [string, string]) },
+    { nom: 'Ta situation', liens: metiers.filter((m) => m.situation).map((m) => ['/' + m.slug + '/', m.label] as [string, string]) } ] },
+  { href: '/comparatif/', titre: 'Comparatifs', tout: 'Tous les comparatifs', groupes: [
+    { nom: 'Kōv comparé à', liens: comparatifs.map((c) => ['/comparatif/' + c.slug + '/', c.court] as [string, string]) } ] },
+  { href: '/guides/', titre: 'Guides' },
+  { href: '/tarifs/', titre: 'Tarifs' } ];
 const norm = here.replace(/\.html$/, '/');
-const cur = (p: string) => (norm.startsWith(p) || (p === '/fonctionnalites/' && features.some((f) => norm.startsWith('/' + f.slug)))) ? 'page' : undefined;
+const cur = (p: string) => (norm.startsWith(p) || menu.some((m) => m.href === p && (m.groupes || []).some((g) => g.liens.some(([u]) => norm.startsWith(u))))) ? 'page' : undefined;
 const essai = L('/pilote/', here);
 ---
 <!doctype html>
@@ -32,13 +48,17 @@ const essai = L('/pilote/', here);
 <nav aria-label="Principale"><div class="wrap">
   <div class="pill">
     <a class="logo" href={L('/', here)} aria-label="Kōv — accueil">Kōv<i></i></a>
-    <ul>{items.map(([p, t]) => <li><a href={L(p, here)} aria-current={cur(p)}>{t}</a></li>)}</ul>
+    <ul>{menu.map((m) => <li class={m.groupes ? 'dep' : undefined}><a href={L(m.href, here)} aria-current={cur(m.href)} aria-haspopup={m.groupes ? 'true' : undefined}>{m.titre}</a>
+      {m.groupes && <div class="sous"><div class="scols">{m.groupes.map((g) => <div><span class="gn">{g.nom}</span>{g.liens.map(([u, t]) => <a href={L(u, here)}>{t}</a>)}</div>)}</div><a class="tout" href={L(m.href, here)}>{m.tout} →</a></div>}
+    </li>)}</ul>
     <a class="btn p ar" href={essai}>Devenir artisan pilote</a>
     <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
   </div>
 </div>
 <div class="mob" id="mob" hidden>
-  {items.map(([p, t]) => <a href={L(p, here)}>{t}</a>)}
+  {menu.map((m) => m.groupes
+    ? <div class="vol"><button type="button" class="volb" aria-expanded="false">{m.titre}</button><div class="volc" hidden>{m.groupes.map((g) => <div class="grp"><span class="gn">{g.nom}</span>{g.liens.map(([u, t]) => <a href={L(u, here)}>{t}</a>)}</div>)}<a class="tout" href={L(m.href, here)}>{m.tout} →</a></div></div>
+    : <a href={L(m.href, here)}>{m.titre}</a>)}
   <a href={L('/questions/', here)}>Questions</a>
   <a class="btn p ar" href={essai}>Devenir artisan pilote</a>
 </div></nav>
@@ -61,6 +81,7 @@ const essai = L('/pilote/', here);
 <script>
   const b = document.querySelector('.burger') as HTMLButtonElement | null; const m = document.getElementById('mob');
   b?.addEventListener('click', () => { const open = m!.hidden; m!.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
+  document.querySelectorAll<HTMLButtonElement>('.volb').forEach((v) => v.addEventListener('click', () => { const c = v.nextElementSibling as HTMLElement; const o = c.hidden; document.querySelectorAll<HTMLElement>('.volc').forEach((x) => { x.hidden = true; x.previousElementSibling!.setAttribute('aria-expanded', 'false'); }); c.hidden = !o; v.setAttribute('aria-expanded', String(o)); }));
 </script>
 <BarreMobile />
 </body>
