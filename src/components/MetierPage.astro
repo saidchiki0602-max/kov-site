@@ -26,24 +26,24 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
     <p class="rass">Kōv ouvre prochainement · Inscription gratuite, sans engagement</p>
   </div></header>
   <section class="frow"><div class="wrap"><div class="row">
-    <div class="txt"><div class="num">Un devis de plomberie dans Kōv</div><h3>Chiffré chez le client, envoyé avant de repartir.</h3>
+    <div class="txt"><div class="num">{m.numDevis ?? 'Un devis de plomberie dans Kōv'}</div><h3>Chiffré chez le client, envoyé avant de repartir.</h3>
       <p>Tes ouvrages et tes prix sont dans ta bibliothèque. Tu décris le chantier, les lignes se remplissent, tu ajustes les quantités et tu envoies.</p>
       <ul><li>Fournitures et main-d'œuvre sur des lignes séparées</li><li>Prix repris de ta bibliothèque, jamais inventés</li><li>Devis accepté transformé en chantier</li></ul></div>
     <div class="scr" set:html={m.screen} />
   </div><p class="note" style="text-align:center">Écran d'exemple, avec des données fictives.</p></div></section>
   <section class="sec"><div class="wrap">
-    <h2>Un logiciel de plomberie pour le chantier comme pour le dépannage</h2>
+    <h2>{m.h2jour ?? 'Un logiciel de plomberie pour le chantier comme pour le dépannage'}</h2>
     <ol class="steps3">{m.jour.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ol>
   </div></section>
   <section class="sec" style="padding-top:8px"><div class="wrap">
-    <h2>Ce qui sert le plus à un plombier</h2>
+    <h2>{m.h2besoins ?? 'Ce qui sert le plus à un plombier'}</h2>
     <div class="cards">{m.besoins.map(([slug, t, p]) => <a class="card" href={L(`/${slug}/`, here)}><h3 style="margin-top:0">{t}</h3><p>{p}</p><span class="go">Voir le détail</span></a>)}</div>
   </div></section>
-  <section class="conf" style="grid-template-columns:1fr"><div class="wrap" style="display:block"><div class="c" style="max-width:760px;margin-inline:auto"><b>Ce que Kōv ne fait pas</b><span>{m.limites}</span></div></div></section>
+  {m.limites && <section class="conf" style="grid-template-columns:1fr"><div class="wrap" style="display:block"><div class="c" style="max-width:760px;margin-inline:auto"><b>Ce que Kōv ne fait pas</b><span>{m.limites}</span></div></div></section>}
   <section class="gsec"><div class="wrap">
     <h2>Les règles à connaître</h2>
     <p class="intro">Nos guides, appuyés sur les sources officielles.</p>
     <div class="gl">{lies.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
   </div></section>
-  <Faq items={m.faq} title="Questions de plombiers" />
+  <Faq items={m.faq} title={m.h2faq ?? 'Questions de plombiers'} />
 </Site>

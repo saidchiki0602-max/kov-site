@@ -1,5 +1,12 @@
 # Journal des modifications — kovapp.fr
 
+## 30/12/2026 (branche refonte-59-pages, pas en ligne)
+- 15 pages ajoutées avec les composants et le design actuels : 4 fonctions (facture électronique, commande fournisseur, équipe et pointage, dictée vocale), 7 métiers (électricien, chauffagiste, menuisier, peintre, maçon, couvreur, carreleur), 4 guides (facture d'acompte, faire un devis, autoliquidation de TVA, modèle de devis Excel).
+- Aucune adresse existante modifiée. Nouvelles pages déclarées dans seo.json, sitemap.xml et llms.txt.
+- Page métier : les titres propres au plombier deviennent réglables par métier ; le bloc « Ce que Kōv ne fait pas » ne s'affiche que s'il est rempli.
+- Page pilote : le formulaire débordait sur téléphone (426 px sur un écran de 390), corrigé.
+- Sommaire des fonctionnalités : « Treize fonctions, un seul logiciel ».
+
 ## 15/12/2026
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Devenir artisan pilote »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Barre masquée sur la page pilote elle-même.
 - Référencement : 4 descriptions ramenées sous 155 caractères (devis bâtiment, rentabilité, contrôle des factures, plombier) pour que Google ne les coupe plus.

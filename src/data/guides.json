@@ -86,5 +86,49 @@
    "modele-lettre-relance-facture-impayee",
    "facture-mentions-obligatoires"
   ]
+ },
+ {
+  "slug": "facture-acompte",
+  "title": "Facture d'acompte : mentions, TVA et exemple chiffré",
+  "short": "Facture d'acompte",
+  "teaser": "Quand elle est obligatoire, ce qu'elle doit contenir, la TVA, et un exemple chiffré sur un chantier.",
+  "voisins": [
+   "situation-de-travaux",
+   "facture-mentions-obligatoires",
+   "retenue-de-garantie"
+  ]
+ },
+ {
+  "slug": "comment-faire-un-devis",
+  "title": "Comment faire un devis de travaux : les six étapes",
+  "short": "Faire un devis de travaux",
+  "teaser": "De la visite à l'envoi : les six étapes d'un devis de travaux qui se signe.",
+  "voisins": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-acompte",
+   "situation-de-travaux"
+  ]
+ },
+ {
+  "slug": "autoliquidation-tva-sous-traitance",
+  "title": "Autoliquidation TVA sous-traitance : la règle du bâtiment",
+  "short": "Autoliquidation de TVA",
+  "teaser": "Sous-traitance dans le bâtiment : qui facture sans TVA, quelle mention écrire, et qui la déclare.",
+  "voisins": [
+   "facture-mentions-obligatoires",
+   "situation-de-travaux",
+   "retenue-de-garantie"
+  ]
+ },
+ {
+  "slug": "modele-devis-excel",
+  "title": "Modèle devis Excel gratuit pour artisan du bâtiment",
+  "short": "Modèle de devis Excel",
+  "teaser": "Un modèle de devis à remplir, avec les totaux qui se calculent, et ses limites.",
+  "voisins": [
+   "comment-faire-un-devis",
+   "devis-travaux-mentions-obligatoires",
+   "facture-acompte"
+  ]
  }
 ]

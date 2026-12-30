@@ -1,3 +1,4 @@
+import neuves from './features-nouvelles.json';
 // Les quatre fonctions vendues : une page chacune, visée sur une vraie requête (voir seo.json).
 export interface Feature { slug: string; menu: string; label: string; title: string; description: string; h1: string; lead: string; screen: string; stepsTitle: string; steps: [string, string][]; detailTitle: string; detail: [string, string][]; points: string[]; avenir: string[]; guides: string[]; faq: [string, string][]; teaser: string; option?: boolean; home: string }
 
@@ -202,4 +203,5 @@ export const features: Feature[] = [
     ],
   },
 ];
+features.push(...(neuves as unknown as Feature[]));
 features.forEach((f) => { f.points = [...f.points, ...f.avenir]; f.avenir = []; });

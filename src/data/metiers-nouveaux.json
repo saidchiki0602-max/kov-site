@@ -1,0 +1,445 @@
+[
+ {
+  "slug": "logiciel-devis-electricien",
+  "label": "Électriciens",
+  "title": "Logiciel devis électricien : chiffre poste par poste — Kōv",
+  "description": "Logiciel de devis électricien : tableau, prises, mise aux normes chiffrés poste par poste avec tes prix, depuis le chantier.",
+  "h1": "Logiciel de devis électricien",
+  "lead": "Un logiciel de devis électricien qui chiffre poste par poste avec tes prix : le client reçoit un devis clair le jour de la visite.",
+  "screen": "<div class=\"hd\"><span>DEV-044 · M. Garnier</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Tableau 3 rangées, pose et raccordement</td><td>1</td><td>620 €</td><td>620,00 €</td></tr><tr><td>Prise de courant 16 A</td><td>14</td><td>48 €</td><td>672,00 €</td></tr><tr><td>Point lumineux simple allumage</td><td>8</td><td>62 €</td><td>496,00 €</td></tr><tr><td>Mise à la terre et liaison équipotentielle</td><td>1</td><td>340 €</td><td>340,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">2 128,00 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "La rénovation complète",
+    "Tes postes sont en bibliothèque : tu saisis les quantités, le total suit."
+   ],
+   [
+    "La mise aux normes",
+    "Chaque poste est détaillé sur le devis. Tu peux joindre la fiche technique du matériel."
+   ],
+   [
+    "Le chantier à plusieurs lots",
+    "Acompte à la commande, situation à l'avancement, solde à la réception."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes postes en bibliothèque",
+    "Prise, point lumineux, tableau : ton prix, ton unité."
+   ],
+   [
+    "logiciel-facturation-batiment",
+    "Tes chantiers à l'avancement",
+    "Tu sais ce qui est déjà facturé sur chaque chantier."
+   ],
+   [
+    "controle-factures-fournisseurs",
+    "Ton matériel commandé",
+    "La commande part du devis, la facture du grossiste est contrôlée."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Quel logiciel de devis pour un électricien ?",
+    "Un logiciel qui garde tes postes et tes prix, calcule le total quand tu changes une quantité et envoie le devis depuis le chantier."
+   ],
+   [
+    "Peut-on chiffrer au point ou au poste ?",
+    "Oui. Tu crées tes ouvrages comme tu les vends : au point, au poste, au mètre ou au forfait."
+   ],
+   [
+    "Kōv fait-il les schémas électriques ?",
+    "Non. Kōv fait les devis, les factures et le suivi des chantiers. Pas les schémas ni les notes de calcul."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ],
+  "numDevis": "Un devis de électricien dans Kōv",
+  "h2jour": "Trois situations de électricien",
+  "h2besoins": "Ce qui sert le plus à un électricien",
+  "h2faq": "Questions de électriciens"
+ },
+ {
+  "slug": "logiciel-chauffagiste",
+  "label": "Chauffagistes",
+  "title": "Logiciel chauffagiste : devis de chaudière et de pompe — Kōv",
+  "description": "Logiciel chauffagiste : devis de chaudière ou de pompe à chaleur avec tes prix, acompte à la commande, facture du fournisseur contrôlée.",
+  "h1": "Logiciel chauffagiste",
+  "lead": "Un logiciel chauffagiste pour envoyer un devis complet le jour de la visite, et encaisser l'acompte avant de commander le matériel.",
+  "screen": "<div class=\"hd\"><span>DEV-052 · M. Bernard</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Dépose de l'ancienne chaudière</td><td>1</td><td>280 €</td><td>280,00 €</td></tr><tr><td>Chaudière gaz à condensation 25 kW</td><td>1</td><td>2 450 €</td><td>2 450,00 €</td></tr><tr><td>Raccordements, fumisterie, vannes</td><td>1</td><td>640 €</td><td>640,00 €</td></tr><tr><td>Mise en service et réglages</td><td>1</td><td>190 €</td><td>190,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">3 560,00 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "Le remplacement de chaudière",
+    "Ton devis type est prêt : tu ajustes le modèle et la puissance, il part sur place."
+   ],
+   [
+    "Le matériel cher",
+    "L'acompte est facturé dès l'accord du client. Tu vois quand il est payé."
+   ],
+   [
+    "La facture du fournisseur",
+    "La facture est comparée à ta commande. L'écart ressort, la réclamation est prête."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes installations en cours",
+    "De la visite à la mise en service."
+   ],
+   [
+    "rentabilite-chantier",
+    "Ta marge par installation",
+    "Le prix du matériel pèse lourd : tu la vois tout de suite."
+   ],
+   [
+    "logiciel-facturation-batiment",
+    "Tes acomptes",
+    "Ce qui est encaissé avant de commander."
+   ]
+  ],
+  "limites": "Kōv ne gère pas les contrats d'entretien annuels ni les attestations d'entretien. Pour ça, garde un outil d'intervention.",
+  "faq": [
+   [
+    "Quel logiciel pour un chauffagiste ?",
+    "Un logiciel qui chiffre vite une installation, facture l'acompte avant la commande du matériel et contrôle la facture du fournisseur."
+   ],
+   [
+    "Peut-on facturer un acompte avant de commander ?",
+    "Oui. La facture d'acompte se crée depuis le devis accepté, au pourcentage que tu choisis."
+   ],
+   [
+    "Kōv gère-t-il les contrats d'entretien ?",
+    "Non. Kōv fait les devis, les factures, les relances et le contrôle des achats."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ],
+  "numDevis": "Un devis de chauffagiste dans Kōv",
+  "h2jour": "Trois situations de chauffagiste",
+  "h2besoins": "Ce qui sert le plus à un chauffagiste",
+  "h2faq": "Questions de chauffagistes"
+ },
+ {
+  "slug": "logiciel-devis-menuisier",
+  "label": "Menuisiers",
+  "title": "Logiciel devis menuisier : pose et sur-mesure chiffrés — Kōv",
+  "description": "Logiciel de devis menuisier : fenêtres, portes et agencement sur mesure chiffrés avec tes prix, acompte à la commande.",
+  "h1": "Logiciel de devis menuisier",
+  "lead": "Un logiciel de devis menuisier pour chiffrer la fourniture et la pose en une visite, et encaisser l'acompte avant de lancer la fabrication.",
+  "screen": "<div class=\"hd\"><span>DEV-061 · Mme Morel</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Dépose de 4 fenêtres</td><td>4</td><td>45 €</td><td>180,00 €</td></tr><tr><td>Fenêtre PVC 2 vantaux 125×135</td><td>4</td><td>410 €</td><td>1 640,00 €</td></tr><tr><td>Pose en rénovation, habillages</td><td>4</td><td>160 €</td><td>640,00 €</td></tr><tr><td>Évacuation des anciennes menuiseries</td><td>1</td><td>90 €</td><td>90,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">2 550,00 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "Le remplacement de fenêtres",
+    "Tu saisis les dimensions chez le client, le devis reprend tes prix de fourniture et de pose."
+   ],
+   [
+    "Le sur-mesure",
+    "L'acompte est facturé à la commande. Tu vois quand il est payé avant de commander."
+   ],
+   [
+    "La pose en plusieurs fois",
+    "Situation après la livraison, solde après la pose."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes devis de menuiserie",
+    "Fourniture et pose sur des lignes séparées."
+   ],
+   [
+    "bon-de-commande-fournisseur",
+    "Tes commandes au fabricant",
+    "Les dimensions du devis deviennent la commande."
+   ],
+   [
+    "logiciel-facturation-batiment",
+    "Tes acomptes",
+    "Rien n'est fabriqué sans acompte."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Quel logiciel de devis pour un menuisier ?",
+    "Un logiciel qui sépare fourniture et pose, garde tes prix et facture l'acompte avant la fabrication."
+   ],
+   [
+    "Peut-on chiffrer du sur-mesure ?",
+    "Oui. Tu ajoutes une ligne libre avec ta description et ton prix, à côté des ouvrages de ta bibliothèque."
+   ],
+   [
+    "Kōv fait-il les plans ou le débit ?",
+    "Non. Kōv fait les devis, les commandes, les factures et le suivi. Pas les plans ni l'optimisation de débit."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ],
+  "numDevis": "Un devis de menuisier dans Kōv",
+  "h2jour": "Trois situations de menuisier",
+  "h2besoins": "Ce qui sert le plus à un menuisier",
+  "h2faq": "Questions de menuisiers"
+ },
+ {
+  "slug": "logiciel-peintre-batiment",
+  "label": "Peintres",
+  "title": "Logiciel peintre en bâtiment : ton devis au m² — Kōv",
+  "description": "Logiciel pour peintre en bâtiment : devis au mètre carré avec préparation, couches et finitions, envoyé depuis le chantier.",
+  "h1": "Logiciel peintre en bâtiment",
+  "lead": "Un logiciel pour peintre en bâtiment qui chiffre au mètre carré, préparation comprise : ton devis part le jour de la visite, pas le dimanche.",
+  "screen": "<div class=\"hd\"><span>DEV-072 · M. Rousseau</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Protection des sols et du mobilier</td><td>1</td><td>120 €</td><td>120,00 €</td></tr><tr><td>Préparation des murs, rebouchage, ponçage</td><td>86 m²</td><td>9 €</td><td>774,00 €</td></tr><tr><td>Peinture murs, 2 couches</td><td>86 m²</td><td>14 €</td><td>1 204,00 €</td></tr><tr><td>Peinture plafonds, 2 couches</td><td>38 m²</td><td>16 €</td><td>608,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">2 706,00 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "L'appartement à repeindre",
+    "Tu saisis les surfaces pièce par pièce chez le client. Le total suit."
+   ],
+   [
+    "La préparation",
+    "Préparation, couches et finitions sont des lignes à part, à ton prix."
+   ],
+   [
+    "Le client qui tarde à payer",
+    "La relance est écrite au bon ton. Tu dis OUI."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes ouvrages au m²",
+    "Chaque prestation à ton prix."
+   ],
+   [
+    "relation-client-artisan",
+    "Tes devis en attente",
+    "Ceux qui restent sans réponse remontent."
+   ],
+   [
+    "relance-factures-impayees",
+    "Tes factures",
+    "Acompte, puis solde à la fin du chantier."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Quel logiciel pour un peintre en bâtiment ?",
+    "Un logiciel qui chiffre au mètre carré, garde tes prix par prestation et envoie le devis depuis le chantier."
+   ],
+   [
+    "Peut-on chiffrer pièce par pièce ?",
+    "Oui. Tu ajoutes les lignes de chaque pièce, avec leur surface. Le total se met à jour."
+   ],
+   [
+    "Kōv calcule-t-il les surfaces à partir d'un plan ?",
+    "Non. Tu saisis tes surfaces. Kōv calcule les prix, la TVA et les totaux."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ],
+  "numDevis": "Un devis de peintre dans Kōv",
+  "h2jour": "Trois situations de peintre",
+  "h2besoins": "Ce qui sert le plus à un peintre",
+  "h2faq": "Questions de peintres"
+ },
+ {
+  "slug": "logiciel-devis-maconnerie",
+  "label": "Maçons",
+  "title": "Logiciel devis maçonnerie : facture à l'avancement — Kōv",
+  "description": "Logiciel de devis maçonnerie : gros œuvre chiffré au mètre cube et au mètre carré, situations de travaux à l'avancement, retenue de garantie suivie.",
+  "h1": "Logiciel de devis maçonnerie",
+  "lead": "Un logiciel de devis maçonnerie qui te fait payer à l'avancement : chaque situation de travaux se calcule depuis le devis, sans tableau à refaire.",
+  "screen": "<div class=\"hd\"><span>DEV-083 · SCI Les Lilas</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Terrassement et fouilles en rigole</td><td>18 m³</td><td>42 €</td><td>756,00 €</td></tr><tr><td>Fondations en béton armé</td><td>9 m³</td><td>310 €</td><td>2 790,00 €</td></tr><tr><td>Élévation en parpaings de 20</td><td>64 m²</td><td>68 €</td><td>4 352,00 €</td></tr><tr><td>Dalle béton de 12 cm</td><td>48 m²</td><td>54 €</td><td>2 592,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">10 490,00 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "Le chantier qui dure",
+    "Acompte à la commande, puis une situation à chaque étape. Tu es payé pendant le chantier."
+   ],
+   [
+    "La situation de travaux",
+    "Tu indiques l'avancement de chaque poste. Le déjà facturé est déduit tout seul."
+   ],
+   [
+    "La retenue de garantie",
+    "Elle est notée sur le chantier, avec sa date de libération."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-facturation-batiment",
+    "L'avancement par poste",
+    "Tu saisis un pourcentage, Kōv calcule la situation."
+   ],
+   [
+    "rentabilite-chantier",
+    "Tes heures et ton béton",
+    "Les coûts du chantier entrent dans la marge."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Quel logiciel de devis pour un maçon ?",
+    "Un logiciel qui chiffre au mètre cube et au mètre carré, et qui calcule les situations de travaux depuis le devis."
+   ],
+   [
+    "Comment facturer à l'avancement ?",
+    "Tu indiques l'avancement de chaque poste. Kōv calcule la situation et déduit ce qui est déjà facturé. Le détail est dans le guide sur la situation de travaux."
+   ],
+   [
+    "Kōv suit-il la retenue de garantie ?",
+    "Oui, elle est notée sur le chantier. Les règles sont dans le guide sur la retenue de garantie."
+   ]
+  ],
+  "guides": [
+   "situation-de-travaux",
+   "retenue-de-garantie",
+   "devis-travaux-mentions-obligatoires"
+  ],
+  "numDevis": "Un devis de maçon dans Kōv",
+  "h2jour": "Trois situations de maçon",
+  "h2besoins": "Ce qui sert le plus à un maçon",
+  "h2faq": "Questions de maçons"
+ },
+ {
+  "slug": "logiciel-couvreur",
+  "label": "Couvreurs",
+  "title": "Logiciel couvreur : devis de toiture au m² et au mètre — Kōv",
+  "description": "Logiciel couvreur : devis de toiture au mètre carré et au mètre linéaire avec tes prix, acompte avant la commande, factures suivies.",
+  "h1": "Logiciel couvreur",
+  "lead": "Un logiciel couvreur pour envoyer le devis de toiture le jour de la visite, et encaisser l'acompte avant de commander les matériaux.",
+  "screen": "<div class=\"hd\"><span>DEV-091 · M. Garnier</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Échafaudage et protections</td><td>1</td><td>680 €</td><td>680,00 €</td></tr><tr><td>Dépose de la couverture existante</td><td>92 m²</td><td>18 €</td><td>1 656,00 €</td></tr><tr><td>Couverture en ardoise naturelle</td><td>92 m²</td><td>96 €</td><td>8 832,00 €</td></tr><tr><td>Zinguerie : gouttières et descentes</td><td>34 ml</td><td>58 €</td><td>1 972,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">13 140,00 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "La réfection de toiture",
+    "Tes prix au mètre carré et au mètre sont en bibliothèque. Le devis part depuis le chantier."
+   ],
+   [
+    "Les matériaux à avancer",
+    "L'acompte est facturé à la signature. La commande part quand il est payé."
+   ],
+   [
+    "L'urgence après une tempête",
+    "Devis court et facture faits sur place, depuis le téléphone."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes ouvrages de couverture",
+    "Au mètre carré, au mètre linéaire, au forfait."
+   ],
+   [
+    "logiciel-facturation-batiment",
+    "Tes chantiers et leurs acomptes",
+    "Tu vois ce qui est encaissé avant de monter."
+   ],
+   [
+    "rentabilite-chantier",
+    "Ta marge par toiture",
+    "Matériaux, échafaudage, heures : le vrai coût."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Quel logiciel pour un couvreur ?",
+    "Un logiciel qui chiffre au mètre carré et au mètre linéaire, facture l'acompte avant la commande et suit la marge du chantier."
+   ],
+   [
+    "Peut-on faire un devis depuis le chantier ?",
+    "Oui. Kōv marche sur téléphone : tu saisis ton métré et le devis part."
+   ],
+   [
+    "Kōv calcule-t-il le métré de la toiture ?",
+    "Non. Tu saisis tes surfaces et tes longueurs. Kōv calcule les prix et les totaux."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ],
+  "numDevis": "Un devis de couvreur dans Kōv",
+  "h2jour": "Trois situations de couvreur",
+  "h2besoins": "Ce qui sert le plus à un couvreur",
+  "h2faq": "Questions de couvreurs"
+ },
+ {
+  "slug": "logiciel-carreleur",
+  "label": "Carreleurs",
+  "title": "Logiciel carreleur : devis au m², fourniture et pose — Kōv",
+  "description": "Logiciel carreleur : devis au mètre carré avec dépose, fourniture, pose et plinthes, envoyé depuis le chantier.",
+  "h1": "Logiciel carreleur",
+  "lead": "Un logiciel carreleur qui chiffre la dépose, la fourniture et la pose au mètre carré : ton devis part depuis le chantier, avec tes prix.",
+  "screen": "<div class=\"hd\"><span>DEV-025 · M. Le Gall</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Dépose de l'ancien carrelage</td><td>12 m²</td><td>18 €</td><td>216,00 €</td></tr><tr><td>Fourniture carrelage 60×60</td><td>13,2 m²</td><td>32 €</td><td>422,40 €</td></tr><tr><td>Pose carrelage 60×60</td><td>12 m²</td><td>55 €</td><td>660,00 €</td></tr><tr><td>Plinthes</td><td>14 ml</td><td>12 €</td><td>168,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">1 466,40 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "La cuisine ou la salle de bains",
+    "Surfaces saisies chez le client, prix de ta bibliothèque : le devis part sur place."
+   ],
+   [
+    "La fourniture",
+    "La quantité fournie est une ligne à part. La facture du fournisseur est comparée à la livraison."
+   ],
+   [
+    "Le client qui choisit son carrelage",
+    "Tu changes le prix d'une ligne, le total se recalcule."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes ouvrages de carrelage",
+    "Dépose, pose, plinthes : ton prix au mètre."
+   ],
+   [
+    "bon-de-commande-fournisseur",
+    "Ta commande de carrelage",
+    "Les quantités viennent du devis."
+   ],
+   [
+    "controle-factures-fournisseurs",
+    "Le contrôle de la livraison",
+    "Ce qui est facturé sans être livré ressort."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Quel logiciel pour un carreleur ?",
+    "Un logiciel qui chiffre au mètre carré, sépare fourniture et pose, et envoie le devis depuis le chantier."
+   ],
+   [
+    "Peut-on compter la chute dans la fourniture ?",
+    "Oui. La fourniture est une ligne à part : tu y mets la surface commandée, chute comprise."
+   ],
+   [
+    "Kōv fait-il le calepinage ?",
+    "Non. Kōv fait les devis, les commandes, les factures et le contrôle des livraisons."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-mentions-obligatoires",
+   "relance-facture-impayee"
+  ],
+  "numDevis": "Un devis de carreleur dans Kōv",
+  "h2jour": "Trois situations de carreleur",
+  "h2besoins": "Ce qui sert le plus à un carreleur",
+  "h2faq": "Questions de carreleurs"
+ }
+]

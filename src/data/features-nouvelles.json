@@ -1,0 +1,279 @@
+[
+ {
+  "slug": "logiciel-facturation-electronique-batiment",
+  "menu": "Facture électronique",
+  "label": "Facture électronique",
+  "title": "Logiciel facturation électronique : prêt pour 2027 — Kōv",
+  "description": "Logiciel de facturation électronique pour artisans du bâtiment : tes factures partent au bon format par une plateforme agréée partenaire.",
+  "h1": "Logiciel de facturation électronique",
+  "lead": "Un logiciel de facturation électronique fait pour l'artisan du bâtiment : tu fais ta facture comme d'habitude, elle part au bon format. Rien à apprendre.",
+  "teaser": "En règle pour septembre 2027, sans rien apprendre.",
+  "screen": "<div class=\"hd\"><span>Factures électroniques</span><small>exemple</small></div><div class=\"li\"><div><b>FAC-2027-031 · M. Le Gall</b><span>1 613,04 € TTC · transmise le 12 mars</span></div><span class=\"st ok\">Reçue</span></div><div class=\"li\"><div><b>FAC-2027-030 · Mme Morel</b><span>963,60 € TTC · transmise le 9 mars</span></div><span class=\"st ok\">Payée</span></div><div class=\"li\"><div><b>FAC-2027-029 · SCI Les Lilas</b><span>2 640,00 € TTC · à envoyer</span></div><span class=\"st b\">Ton OUI</span></div><div class=\"li\"><div><b>CEDEO · F-4471</b><span>facture reçue de ton fournisseur</span></div><span class=\"st b\">À contrôler</span></div>",
+  "stepsTitle": "La facture électronique en trois gestes",
+  "steps": [
+   [
+    "Tu fais ta facture",
+    "Depuis le devis accepté, comme n'importe quelle facture. Les nouvelles mentions sont déjà dessus."
+   ],
+   [
+    "Tu dis OUI",
+    "Kōv la transmet par une plateforme agréée partenaire. Tu n'as rien à déposer toi-même."
+   ],
+   [
+    "Tu suis son trajet",
+    "Transmise, reçue, payée : l'état de la facture s'affiche. Les factures de tes fournisseurs arrivent au même endroit."
+   ]
+  ],
+  "detailTitle": "Ce que tu y gagnes",
+  "detail": [
+   [
+    "Tu es en règle sans y penser",
+    "Les nouvelles mentions et le bon format sont déjà là. Tu fais ta facture comme avant."
+   ],
+   [
+    "Pas de supplément",
+    "La facture électronique est comprise dans les trois formules."
+   ],
+   [
+    "Tu sais où en est ta facture",
+    "Transmise, reçue, payée : tu le vois, tu ne rappelles plus le client pour savoir."
+   ]
+  ],
+  "points": [
+   "Factures émises au format électronique",
+   "Transmission par une plateforme agréée partenaire",
+   "Réception des factures de tes fournisseurs",
+   "Suivi : transmise, reçue, payée",
+   "Mentions manquantes signalées avant envoi"
+  ],
+  "avenir": [],
+  "guides": [
+   "facture-electronique-obligatoire",
+   "facture-mentions-obligatoires"
+  ],
+  "faq": [
+   [
+    "Quand la facture électronique devient-elle obligatoire pour un artisan ?",
+    "Tu dois pouvoir en recevoir depuis le 1er septembre 2026. Tu devras en émettre à partir du 1er septembre 2027. Le détail est dans le guide sur la facture électronique."
+   ],
+   [
+    "Kōv est-il une plateforme agréée ?",
+    "Non. Kōv émet et reçoit les factures électroniques en passant par une plateforme agréée partenaire."
+   ],
+   [
+    "La facture électronique coûte-t-elle plus cher ?",
+    "Non. Elle est comprise dans les trois formules, dès 29 € HT par mois."
+   ],
+   [
+    "Un PDF envoyé par mail, est-ce une facture électronique ?",
+    "Non. Une facture électronique est un fichier de données, transmis par une plateforme agréée. Un PDF seul ne suffira plus entre professionnels."
+   ]
+  ]
+ },
+ {
+  "slug": "bon-de-commande-fournisseur",
+  "menu": "Commande fournisseur",
+  "label": "Commande fournisseur",
+  "title": "Bon de commande fournisseur : fait depuis le devis — Kōv",
+  "description": "Bon de commande fournisseur pour artisans du bâtiment : la commande se prépare depuis le devis accepté, chantier par chantier, et part après ton OUI.",
+  "h1": "Bon de commande fournisseur",
+  "lead": "Un bon de commande fournisseur qui se remplit tout seul : les fournitures du devis accepté deviennent ta commande, rangée dans le bon chantier.",
+  "teaser": "La commande part du devis, chantier par chantier.",
+  "screen": "<div class=\"hd\"><span>Bon de commande BC-0112 · CEDEO</span><small>exemple</small></div><table><thead><tr><th>Article</th><th>Quantité</th><th>Prix HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Carrelage 60×60</td><td>14 m²</td><td>32 €</td><td>448,00 €</td></tr><tr><td>Colle flex C2</td><td>6 sacs</td><td>14 €</td><td>84,00 €</td></tr><tr><td>Plinthes assorties</td><td>14 ml</td><td>4 €</td><td>56,00 €</td></tr><tr><td>Croisillons 2 mm</td><td>1 boîte</td><td>24,40 €</td><td>24,40 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">612,40 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, commander</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "stepsTitle": "Du devis au bon de commande fournisseur",
+  "steps": [
+   [
+    "Le devis est accepté",
+    "Ses fournitures sont déjà listées, avec les quantités."
+   ],
+   [
+    "Tu vérifies la commande",
+    "Tu ajustes les quantités, tu choisis le fournisseur. Les prix négociés sont les tiens."
+   ],
+   [
+    "Tu dis OUI",
+    "Le bon de commande part. À la livraison, il sert de référence pour contrôler la facture."
+   ]
+  ],
+  "detailTitle": "Ce que tu y gagnes",
+  "detail": [
+   [
+    "Plus rien à recopier",
+    "Les fournitures du devis deviennent la commande. Tu ne ressaisis ni référence ni quantité."
+   ],
+   [
+    "Une preuve de ce que tu as commandé",
+    "Le bon de commande fixe les quantités et les prix convenus. Il sert à contrôler la facture."
+   ],
+   [
+    "Chaque achat dans son chantier",
+    "Tu sais ce que chaque chantier a coûté en matériaux."
+   ]
+  ],
+  "points": [
+   "Commande préparée depuis le devis accepté",
+   "Rangée par chantier",
+   "Envoi au fournisseur après ton OUI",
+   "Suivi : commandée, livrée, facturée",
+   "Sert de référence au contrôle de la facture"
+  ],
+  "avenir": [],
+  "guides": [],
+  "faq": [
+   [
+    "Un bon de commande fournisseur est-il obligatoire ?",
+    "Non, mais c'est lui qui prouve ce que tu as commandé, à quel prix. Sans lui, contester une facture devient difficile."
+   ],
+   [
+    "Que doit contenir un bon de commande ?",
+    "Ton entreprise et celle du fournisseur, la date, les références, les quantités, les prix convenus et le lieu de livraison. Kōv y ajoute le chantier."
+   ],
+   [
+    "Kōv envoie-t-il la commande au fournisseur ?",
+    "Oui, par mail, après ton OUI. Rien ne part sans que tu l'aies relu."
+   ],
+   [
+    "Faut-il un modèle de bon de commande Excel ?",
+    "Plus besoin : la commande se remplit depuis le devis accepté, sans rien recopier."
+   ]
+  ]
+ },
+ {
+  "slug": "equipe-chantier",
+  "menu": "Équipe et sous-traitants",
+  "label": "Équipe et sous-traitants",
+  "title": "Pointage chantier : les heures comptées par chantier — Kōv",
+  "description": "Pointage de chantier pour artisans : chaque salarié pointe ses heures sur son téléphone, par chantier. Le coût entre dans ta marge, sans feuille papier.",
+  "h1": "Pointage de chantier",
+  "lead": "Un pointage de chantier qui te dit ce que chaque chantier coûte en heures. Ton équipe pointe sur son téléphone, tu ne recopies plus les feuilles du vendredi.",
+  "teaser": "Les heures de chacun, comptées par chantier.",
+  "screen": "<div class=\"hd\"><span>Semaine du 14 décembre</span><small>exemple</small></div><div class=\"li\"><div><b>Karim · SDB Bernard</b><span>lundi à mercredi · 21 h pointées</span></div><span class=\"st ok\">Validé</span></div><div class=\"li\"><div><b>Léo · Cuisine Le Gall</b><span>jeudi et vendredi · 14 h pointées</span></div><span class=\"st b\">À valider</span></div><div class=\"li\"><div><b>Élec Ouest · SCI Les Lilas</b><span>sous-traitant · mardi</span></div><span class=\"st ok\">Attestation à jour</span></div><div class=\"li\"><div><b>Coût de main-d'œuvre de la semaine</b><span>35 h au coût chargé</span></div><span class=\"st b\">1 420 €</span></div>",
+  "stepsTitle": "Le pointage de chantier en trois gestes",
+  "steps": [
+   [
+    "Tu crées les fiches",
+    "Salariés et sous-traitants, avec leur coût horaire chargé."
+   ],
+   [
+    "Chacun pointe ses heures",
+    "Sur son téléphone, sur le chantier du jour. Tu peux aussi pointer pour ton équipe."
+   ],
+   [
+    "Le coût entre dans la marge",
+    "Les heures sont valorisées et rattachées au chantier. Tu vois ce qu'il te coûte vraiment."
+   ]
+  ],
+  "detailTitle": "Ce que tu y gagnes",
+  "detail": [
+   [
+    "Plus de feuilles à recopier",
+    "Chacun pointe sur son téléphone. Le vendredi, les heures sont déjà comptées."
+   ],
+   [
+    "Le vrai coût de ta main-d'œuvre",
+    "Les heures sont valorisées au coût chargé et rattachées au chantier."
+   ],
+   [
+    "Tes sous-traitants en règle",
+    "Tu es prévenu avant qu'une attestation expire."
+   ]
+  ],
+  "points": [
+   "Fiches salariés et sous-traitants",
+   "Pointage des heures par chantier, sur téléphone",
+   "Validation par toi",
+   "Coût chargé reversé dans la marge",
+   "Attestations des sous-traitants surveillées"
+  ],
+  "avenir": [],
+  "guides": [],
+  "faq": [
+   [
+    "Peut-on pointer les heures de chantier sur téléphone ?",
+    "Oui. Chaque salarié pointe sur son téléphone, sur le chantier du jour. Tu valides ensuite."
+   ],
+   [
+    "Le pointage de chantier est-il obligatoire ?",
+    "Tu dois pouvoir justifier la durée de travail de tes salariés. Un pointage par chantier te sert aussi à connaître ton vrai coût."
+   ],
+   [
+    "Kōv fait-il les fiches de paie ?",
+    "Non. Kōv compte les heures et leur coût par chantier. La paie reste chez ton comptable ou ton logiciel de paie."
+   ],
+   [
+    "Combien de personnes dans la formule Équipe ?",
+    "5 utilisateurs sont compris. Au-delà, c'est 15 € HT par personne et par mois."
+   ]
+  ]
+ },
+ {
+  "slug": "devis-vocal",
+  "menu": "Dictée vocale et WhatsApp",
+  "label": "Dictée vocale et WhatsApp",
+  "title": "Devis vocal : dicte ton devis depuis le camion — Kōv",
+  "description": "Devis vocal pour artisans du bâtiment : tu décris le chantier à voix haute ou sur WhatsApp, Kōv rédige les lignes avec tes prix. Tu relis et tu envoies.",
+  "h1": "Devis vocal",
+  "lead": "Le devis vocal qui te fait gagner ta soirée : tu décris le chantier à voix haute, dans le camion, et le devis est rédigé avec tes prix.",
+  "teaser": "Tu parles, le devis est rédigé avec tes prix.",
+  "screen": "<div class=\"hd\"><span>Devis dicté · M. Le Gall</span><small>exemple</small></div><div class=\"bub cl\">Cuisine de M. Le Gall : dépose de douze mètres carrés de carrelage, pose de soixante par soixante, et quatorze mètres de plinthes.</div><div class=\"bub ia\">J'ai préparé 4 lignes avec tes prix, pour 1 466,40 € HT. Le carrelage, c'est toi qui le fournis ?</div><div class=\"bub cl\">Oui, compte 13,2 m² avec la chute.</div><div class=\"li\"><div><b>Devis DEV-025 prêt</b><span>4 lignes · 1 466,40 € HT</span></div><span class=\"st b\">Ton OUI</span></div>",
+  "stepsTitle": "Faire un devis vocal en trois gestes",
+  "steps": [
+   [
+    "Tu décris le chantier",
+    "À voix haute dans Kōv, ou par un message vocal sur WhatsApp. Comme tu le dirais à un collègue."
+   ],
+   [
+    "Kōv rédige les lignes",
+    "Les ouvrages viennent de ta bibliothèque, avec tes prix. Ce qu'il n'a pas compris, il te le demande."
+   ],
+   [
+    "Tu relis et tu dis OUI",
+    "Rien ne part sans toi. Le devis est envoyé au client depuis le chantier."
+   ]
+  ],
+  "detailTitle": "Ce que tu y gagnes",
+  "detail": [
+   [
+    "Ta soirée",
+    "Le devis est rédigé pendant que tu roules vers le chantier suivant."
+   ],
+   [
+    "Un devis envoyé le jour même",
+    "Le client le reçoit pendant qu'il a encore le projet en tête."
+   ],
+   [
+    "Tes prix, pas ceux de la machine",
+    "Les lignes viennent de ta bibliothèque. Rien n'est inventé."
+   ]
+  ],
+  "points": [
+   "Dictée à la voix dans Kōv",
+   "Message vocal ou écrit sur WhatsApp",
+   "Lignes rédigées avec tes prix",
+   "Points flous marqués « à préciser »",
+   "Envoi après ton OUI"
+  ],
+  "avenir": [],
+  "guides": [
+   "comment-faire-un-devis"
+  ],
+  "faq": [
+   [
+    "Peut-on dicter un devis à la voix ?",
+    "Oui. Tu décris le chantier, Kōv rédige les lignes avec les prix de ta bibliothèque. Tu relis toujours avant d'envoyer."
+   ],
+   [
+    "Le devis vocal marche-t-il avec WhatsApp ?",
+    "Oui. Tu envoies un message vocal ou écrit, et le devis est préparé dans Kōv."
+   ],
+   [
+    "Et si Kōv comprend mal ?",
+    "Il ne devine pas : ce qui est flou est marqué « à préciser ». Et rien ne part sans ton OUI."
+   ],
+   [
+    "Les prix sont-ils inventés par l'IA ?",
+    "Non. Les prix viennent de ta bibliothèque. Un ouvrage absent est signalé, tu saisis son prix."
+   ]
+  ]
+ }
+]

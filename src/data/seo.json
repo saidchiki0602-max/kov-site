@@ -764,5 +764,110 @@
     "Objection d'achat"
    ]
   ]
+ },
+ "logiciel-facturation-electronique-batiment": {
+  "requete": "logiciel facturation électronique",
+  "variantes": [],
+  "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
+  "pourquoi": "« logiciel facturation électronique » : 1 000 à 10 000 recherches par mois, tous secteurs (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "bon-de-commande-fournisseur": {
+  "requete": "bon de commande fournisseur",
+  "variantes": [],
+  "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
+  "pourquoi": "« bon de commande fournisseur » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "equipe-chantier": {
+  "requete": "pointage chantier",
+  "variantes": [],
+  "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
+  "pourquoi": "« pointage chantier » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "devis-vocal": {
+  "requete": "devis vocal",
+  "variantes": [],
+  "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
+  "pourquoi": "« devis vocal » : 10 à 100 recherches par mois, en hausse (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-devis-electricien": {
+  "requete": "logiciel devis électricien",
+  "variantes": [],
+  "intention": "Un électricien qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel devis électricien » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-chauffagiste": {
+  "requete": "logiciel chauffagiste",
+  "variantes": [],
+  "intention": "Un chauffagiste qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel chauffagiste » : 100 à 1 000, en hausse (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-devis-menuisier": {
+  "requete": "logiciel devis menuisier",
+  "variantes": [],
+  "intention": "Un menuisier qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel devis menuisier » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-peintre-batiment": {
+  "requete": "logiciel peintre en bâtiment",
+  "variantes": [],
+  "intention": "Un peintre qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel peintre en bâtiment » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-devis-maconnerie": {
+  "requete": "logiciel devis maçonnerie",
+  "variantes": [],
+  "intention": "Un maçon qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel devis maçonnerie » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-couvreur": {
+  "requete": "logiciel couvreur",
+  "variantes": [],
+  "intention": "Un couvreur qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel couvreur » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "logiciel-carreleur": {
+  "requete": "logiciel carreleur",
+  "variantes": [],
+  "intention": "Un carreleur qui cherche un logiciel fait pour son métier.",
+  "pourquoi": "« logiciel carreleur » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "guides/facture-acompte": {
+  "requete": "facture d'acompte",
+  "variantes": [],
+  "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
+  "pourquoi": "« facture d'acompte » : 1 000 à 10 000 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "guides/comment-faire-un-devis": {
+  "requete": "comment faire un devis",
+  "variantes": [],
+  "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
+  "pourquoi": "« comment faire un devis » : 1 000 à 10 000, en baisse (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "guides/autoliquidation-tva-sous-traitance": {
+  "requete": "autoliquidation tva sous-traitance",
+  "variantes": [],
+  "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
+  "pourquoi": "« autoliquidation tva sous-traitance » : 100 à 1 000 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "guides/modele-devis-excel": {
+  "requete": "modèle devis excel",
+  "variantes": [],
+  "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
+  "pourquoi": "« modèle devis excel » : 100 à 1 000 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
  }
 }

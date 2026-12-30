@@ -13,7 +13,7 @@ const here = Astro.url.pathname;
     <p class="lead">Devis, chantier, acompte, situations, solde, relance : tu saisis une fois, le reste en découle.</p>
   </div></header>
   <section class="sec" style="padding-top:12px"><div class="wrap">
-    <h2>Neuf fonctions, un seul logiciel</h2>
+    <h2>Treize fonctions, un seul logiciel</h2>
     <div class="cards">{features.map((f) => <a class="card" href={L(`/${f.slug}/`, here)}>{f.option && <span class="etat prep" style="align-self:flex-start">En option</span>}<h3 style={f.option ? undefined : "margin-top:0"}>{f.label}</h3><p>{f.teaser}</p><ul>{f.points.slice(0, 3).map((x) => <li>{x}</li>)}</ul><span class="go">Voir le détail</span></a>)}</div>
   </div></section>
   <section class="regle"><div class="wrap"><div class="box">

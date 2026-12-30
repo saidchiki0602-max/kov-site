@@ -22,6 +22,21 @@
 - https://kovapp.fr/logiciel-planning-chantier/ : logiciel de planning de chantier, pointage des heures (option).
 - https://kovapp.fr/connexions/ : mail, fournisseurs, comptable, facture électronique.
 - https://kovapp.fr/logiciel-plombier/ : Kōv pour les plombiers et chauffagistes.
+- https://kovapp.fr/logiciel-facturation-electronique-batiment/ : facture électronique.
+- https://kovapp.fr/bon-de-commande-fournisseur/ : commande fournisseur.
+- https://kovapp.fr/equipe-chantier/ : équipe et sous-traitants.
+- https://kovapp.fr/devis-vocal/ : dictée vocale et whatsapp.
+- https://kovapp.fr/logiciel-devis-electricien/ : Kōv pour les électriciens.
+- https://kovapp.fr/logiciel-chauffagiste/ : Kōv pour les chauffagistes.
+- https://kovapp.fr/logiciel-devis-menuisier/ : Kōv pour les menuisiers.
+- https://kovapp.fr/logiciel-peintre-batiment/ : Kōv pour les peintres.
+- https://kovapp.fr/logiciel-devis-maconnerie/ : Kōv pour les maçons.
+- https://kovapp.fr/logiciel-couvreur/ : Kōv pour les couvreurs.
+- https://kovapp.fr/logiciel-carreleur/ : Kōv pour les carreleurs.
+- https://kovapp.fr/guides/facture-acompte/ : guide : facture d'acompte.
+- https://kovapp.fr/guides/comment-faire-un-devis/ : guide : faire un devis de travaux.
+- https://kovapp.fr/guides/autoliquidation-tva-sous-traitance/ : guide : autoliquidation de tva.
+- https://kovapp.fr/guides/modele-devis-excel/ : guide : modèle de devis excel.
 - https://kovapp.fr/tarifs/ : tarif (annoncé à l'ouverture) et déroulement du pilote.
 - https://kovapp.fr/notre-histoire/ : qui est derrière Kōv.
 - https://kovapp.fr/questions/ : questions fréquentes.
