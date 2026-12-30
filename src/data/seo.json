@@ -1,5 +1,5 @@
 {
- "_note": "Étude de pertinence par page : requête visée, variantes, intention, pourquoi, et QUESTIONS RELEVÉES avec leur source. Règle de l'usine : chaque question de FAQ vient d'une source relevée (S = suggestion Google, Q = « Autres questions posées », IA = réponse d'une IA). Relevés et volumes du 8 déc. 2026 (planificateur de mots-clés Google, France).",
+ "_note": "Étude de pertinence par page : requête visée, variantes, intention, pourquoi, et QUESTIONS RELEVÉES avec leur source. Règle de l'usine : chaque question de FAQ vient d'une source relevée (S = suggestion Google, Q = « Autres questions posées », IA = réponse d'une IA). Relevés et volumes du 8 déc. 2026 (planificateur de mots-clés Google, France). Pages ajoutées le 30 déc. 2026 : suggestions Google relevées le 30 déc. 2026 par l'outil de lecture de pages (certaines réponses sont des copies d'octobre et novembre 2026) ; volumes du planificateur de mots-clés du 30 déc. 2026.",
  "index": {
   "requete": "logiciel devis facture bâtiment",
   "variantes": [
@@ -554,7 +554,7 @@
   ]
  },
  "standard-artisan": {
-  "requete": "assistant téléphonique IA artisan",
+  "requete": "standard téléphonique IA artisan",
   "variantes": [
    "secrétariat téléphonique",
    "standard",
@@ -562,7 +562,7 @@
    "assistant"
   ],
   "intention": "Un artisan qui rate des appels sur chantier.",
-  "pourquoi": "Aucun volume mesurable (Keyword Planner : « — » sur les trois variantes). Page d'option.",
+  "pourquoi": "Aucun volume mesurable (Keyword Planner : « — » sur les trois variantes). Page d'option. Requête alignée le 30 déc. 2026 sur la suggestion Google « standard telephonique ia artisan ».",
   "questions": [
    [
     "Un assistant téléphonique IA peut-il répondre aux clients d'un artisan ?",
@@ -770,154 +770,452 @@
   "variantes": [],
   "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
   "pourquoi": "« logiciel facturation électronique » : 1 000 à 10 000 recherches par mois, tous secteurs (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Existe-t-il un logiciel de facturation électronique gratuit ?",
+    "S : « logiciel facturation électronique gratuit »"
+   ],
+   [
+    "Kōv est-il un logiciel de facturation électronique agréé ?",
+    "S : « logiciel facturation électronique agréé »"
+   ],
+   [
+    "Un auto-entrepreneur a-t-il besoin d'un logiciel de facturation électronique ?",
+    "S : « logiciel facturation électronique auto-entrepreneur »"
+   ]
+  ]
  },
  "bon-de-commande-fournisseur": {
   "requete": "bon de commande fournisseur",
   "variantes": [],
   "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
   "pourquoi": "« bon de commande fournisseur » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "À quoi ressemble un bon de commande fournisseur, par exemple ?",
+    "S : « bon de commande fournisseur exemple »"
+   ],
+   [
+    "Faut-il un bon de commande fournisseur sur Excel ?",
+    "S : « bon de commande fournisseur excel »"
+   ],
+   [
+    "Kōv envoie-t-il le bon de commande au grossiste ?",
+    "S : « bon de commande grossiste »"
+   ]
+  ]
  },
  "equipe-chantier": {
   "requete": "pointage chantier",
   "variantes": [],
   "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
   "pourquoi": "« pointage chantier » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Existe-t-il une application de pointage chantier ?",
+    "S : « application pointage chantier »"
+   ],
+   [
+    "Peut-on faire le pointage chantier sur Excel ?",
+    "S : « pointage chantier excel »"
+   ],
+   [
+    "Faut-il une fiche de pointage chantier papier ?",
+    "S : « fiche pointage chantier »"
+   ],
+   [
+    "Kōv est-il un logiciel de pointage chantier ou de paie ?",
+    "S : « logiciel pointage chantier »"
+   ]
+  ]
  },
  "devis-vocal": {
   "requete": "devis vocal",
   "variantes": [],
   "intention": "Un artisan qui cherche cette fonction précise avant de choisir son logiciel.",
   "pourquoi": "« devis vocal » : 10 à 100 recherches par mois, en hausse (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Peut-on faire un devis vocal ?",
+    "S : « devis vocal »"
+   ],
+   [
+    "Le devis vocal par IA invente-t-il les prix ?",
+    "S : « devis vocal ia »"
+   ],
+   [
+    "Et si Kōv comprend mal ce que je dicte ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "logiciel-devis-electricien": {
   "requete": "logiciel devis électricien",
   "variantes": [],
   "intention": "Un électricien qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel devis électricien » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel de devis pour un électricien ?",
+    "S : « logiciel devis electricien »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis électricité gratuit ?",
+    "S : « logiciel devis électricité gratuit »"
+   ],
+   [
+    "Kōv fait-il le devis et la facture de l'électricien ?",
+    "S : « logiciel devis facture electricien »"
+   ]
+  ]
  },
  "logiciel-chauffagiste": {
   "requete": "logiciel chauffagiste",
   "variantes": [],
   "intention": "Un chauffagiste qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel chauffagiste » : 100 à 1 000, en hausse (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel pour un plombier chauffagiste ?",
+    "S : « logiciel plombier chauffagiste »"
+   ],
+   [
+    "Existe-t-il un logiciel de facturation pour chauffagiste ?",
+    "S : « logiciel facturation chauffagiste »"
+   ],
+   [
+    "Kōv est-il un logiciel de gestion des contrats d'entretien ?",
+    "S : « logiciel gestion chauffagiste »"
+   ]
+  ]
  },
  "logiciel-devis-menuisier": {
   "requete": "logiciel devis menuisier",
   "variantes": [],
   "intention": "Un menuisier qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel devis menuisier » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel de devis pour la menuiserie ?",
+    "S : « logiciel devis menuiserie »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis menuiserie gratuit ?",
+    "S : « logiciel devis menuiserie gratuit »"
+   ],
+   [
+    "Peut-on chiffrer des menuiseries PVC ou aluminium ?",
+    "S : « logiciel devis menuiserie pvc »"
+   ]
+  ]
  },
  "logiciel-peintre-batiment": {
   "requete": "logiciel peintre en bâtiment",
   "variantes": [],
   "intention": "Un peintre qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel peintre en bâtiment » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel pour un peintre en bâtiment ?",
+    "S : « logiciel peintre en batiment »"
+   ],
+   [
+    "Quel logiciel de devis pour un peintre en bâtiment ?",
+    "S : « logiciel devis peintre en batiment »"
+   ],
+   [
+    "Kōv calcule-t-il les surfaces à partir d'un plan ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "logiciel-devis-maconnerie": {
   "requete": "logiciel devis maçonnerie",
   "variantes": [],
   "intention": "Un maçon qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel devis maçonnerie » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel de devis pour la maçonnerie ?",
+    "S : « logiciel devis maçonnerie »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis maçonnerie gratuit ?",
+    "S : « logiciel devis maçonnerie » (variantes « gratuit »)"
+   ],
+   [
+    "Comment facturer un chantier de maçonnerie à l'avancement ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "logiciel-couvreur": {
   "requete": "logiciel couvreur",
   "variantes": [],
   "intention": "Un couvreur qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel couvreur » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel est le meilleur logiciel pour un couvreur ?",
+    "S : « meilleur logiciel couvreur »"
+   ],
+   [
+    "Quel logiciel de devis pour un couvreur ?",
+    "S : « logiciel devis couvreur »"
+   ],
+   [
+    "Existe-t-il un logiciel de facturation pour couvreur ?",
+    "S : « logiciel facturation couvreur »"
+   ]
+  ]
  },
  "logiciel-carreleur": {
   "requete": "logiciel carreleur",
   "variantes": [],
   "intention": "Un carreleur qui cherche un logiciel fait pour son métier.",
   "pourquoi": "« logiciel carreleur » : 10 à 100 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel de devis pour un carreleur ?",
+    "S : « logiciel devis carreleur »"
+   ],
+   [
+    "Kōv est-il un logiciel de carrelage 3D ?",
+    "S : « logiciel carrelage 3d »"
+   ],
+   [
+    "Existe-t-il un logiciel de carrelage gratuit ?",
+    "S : « logiciel carrelage gratuit »"
+   ]
+  ]
  },
  "guides/facture-acompte": {
   "requete": "facture d'acompte",
   "variantes": [],
   "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
   "pourquoi": "« facture d'acompte » : 1 000 à 10 000 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "La facture d'acompte est-elle obligatoire ?",
+    "S : « facture d'acompte obligatoire »"
+   ],
+   [
+    "Faut-il mettre la TVA sur une facture d'acompte ?",
+    "S : « facture d'acompte tva »"
+   ],
+   [
+    "Une facture d'acompte, c'est quoi ?",
+    "S : « facture d'acompte c'est quoi »"
+   ],
+   [
+    "Comment relier la facture d'acompte et la facture de solde ?",
+    "S : « facture d'acompte et facture de solde »"
+   ]
+  ]
  },
  "guides/comment-faire-un-devis": {
   "requete": "comment faire un devis",
   "variantes": [],
   "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
   "pourquoi": "« comment faire un devis » : 1 000 à 10 000, en baisse (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Comment faire un devis pour un client ?",
+    "S : « comment faire un devis pour un client »"
+   ],
+   [
+    "Comment faire un devis sur Excel ?",
+    "S : « comment faire un devis sur excel »"
+   ],
+   [
+    "Comment faire un devis gratuit ?",
+    "S : « comment faire un devis gratuit »"
+   ],
+   [
+    "À quoi ressemble un devis, par exemple ?",
+    "S : « comment faire un devis exemple »"
+   ]
+  ]
  },
  "guides/autoliquidation-tva-sous-traitance": {
   "requete": "autoliquidation tva sous-traitance",
   "variantes": [],
   "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
   "pourquoi": "« autoliquidation tva sous-traitance » : 100 à 1 000 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quelle mention écrire sur la facture en autoliquidation de TVA ?",
+    "S : « autoliquidation tva sous traitance mention facture »"
+   ],
+   [
+    "Quel article du CGI prévoit l'autoliquidation en sous-traitance ?",
+    "S : « autoliquidation tva sous traitance article cgi »"
+   ],
+   [
+    "L'autoliquidation de TVA s'applique-t-elle dans le bâtiment ?",
+    "S : « autoliquidation tva sous traitance batiment »"
+   ]
+  ]
  },
  "guides/modele-devis-excel": {
   "requete": "modèle devis excel",
   "variantes": [],
   "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
   "pourquoi": "« modèle devis excel » : 100 à 1 000 (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Où télécharger un modèle de devis Excel ?",
+    "S : « modèle devis excel à télécharger »"
+   ],
+   [
+    "Existe-t-il un modèle de devis Excel bâtiment gratuit ?",
+    "S : « modèle devis excel bâtiment gratuit »"
+   ],
+   [
+    "Le modèle de devis Excel a-t-il des formules ?",
+    "S : « modèle devis excel avec formule »"
+   ],
+   [
+    "Ce modèle de devis Excel convient-il à un auto-entrepreneur ?",
+    "S : « modele devis excel auto entrepreneur »"
+   ]
+  ]
  },
  "comparatif/obat-avis": {
   "requete": "obat avis",
   "variantes": [],
   "intention": "Un artisan qui compare avant de choisir son logiciel.",
   "pourquoi": "« obat avis » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel est l'avis sur le logiciel Obat ?",
+    "S : « avis obat logiciel »"
+   ],
+   [
+    "Où lire les avis Google sur Obat ?",
+    "S : « obat avis google »"
+   ],
+   [
+    "Peut-on passer d'Obat à Kōv ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "comparatif/tolteck-avis": {
   "requete": "tolteck avis",
   "variantes": [],
   "intention": "Un artisan qui compare avant de choisir son logiciel.",
   "pourquoi": "« tolteck avis » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel est l'avis sur Tolteck ?",
+    "S : « tolteck avis »"
+   ],
+   [
+    "Quel est le prix de Tolteck ?",
+    "S : « tolteck prix »"
+   ],
+   [
+    "Tolteck fait-il la facture électronique ?",
+    "S : « tolteck facture électronique »"
+   ]
+  ]
  },
  "comparatif/costructor-avis": {
   "requete": "costructor avis",
   "variantes": [],
   "intention": "Un artisan qui compare avant de choisir son logiciel.",
   "pourquoi": "« costructor avis » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Costructor, c'est quel logiciel ?",
+    "S : « costructor logiciel »"
+   ],
+   [
+    "Costructor est-il vraiment gratuit ?",
+    "Objection d'achat"
+   ],
+   [
+    "Pourquoi payer 29 € si un logiciel gratuit existe ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "comparatif/batappli-avis": {
   "requete": "batappli avis",
   "variantes": [],
   "intention": "Un artisan qui compare avant de choisir son logiciel.",
   "pourquoi": "« batappli avis » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel est le prix de Batappli ?",
+    "S : « batappli prix »"
+   ],
+   [
+    "Batappli fait-il la facture électronique ?",
+    "S : « batappli facture electronique »"
+   ],
+   [
+    "Peut-on passer de Batappli à Kōv ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "comparatif/devis-excel": {
   "requete": "devis excel",
   "variantes": [],
   "intention": "Un artisan qui compare avant de choisir son logiciel.",
   "pourquoi": "« devis excel » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Existe-t-il un devis Excel gratuit ?",
+    "S : « devis excel gratuit »"
+   ],
+   [
+    "Où trouver un devis Excel à télécharger ?",
+    "S : « devis excel a telecharger »"
+   ],
+   [
+    "Quand quitter Excel ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "comparatif/logiciel-devis-gratuit": {
   "requete": "logiciel devis gratuit",
   "variantes": [],
   "intention": "Un artisan qui compare avant de choisir son logiciel.",
   "pourquoi": "« logiciel devis gratuit » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Existe-t-il un logiciel de devis gratuit pour le bâtiment ?",
+    "S : « logiciel devis gratuit batiment »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis gratuit sans inscription ?",
+    "S : « logiciel devis gratuit sans inscription »"
+   ],
+   [
+    "Kōv aura-t-il une formule gratuite ?",
+    "Objection d'achat"
+   ]
+  ]
  },
  "comparatif": {
   "requete": "meilleur logiciel devis bâtiment",
   "variantes": [],
   "intention": "Un artisan qui veut comparer les logiciels de devis du bâtiment.",
   "pourquoi": "« meilleur logiciel devis bâtiment » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel est le meilleur logiciel de devis bâtiment ?",
+    "S : « meilleur logiciel devis batiment »"
+   ],
+   [
+    "Quel est le meilleur logiciel de devis facture bâtiment gratuit ?",
+    "S : « meilleur logiciel devis facture bâtiment gratuit »"
+   ]
+  ]
  },
  "metiers": {
   "requete": "logiciel artisan bâtiment",
@@ -931,13 +1229,39 @@
   "variantes": [],
   "intention": "Un artisan sans logiciel, qui travaille sur Excel, Word ou papier.",
   "pourquoi": "« logiciel devis artisan » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Quel logiciel de devis pour un artisan du bâtiment ?",
+    "S : « logiciel devis artisan batiment »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis artisan gratuit ?",
+    "S : « logiciel devis artisan gratuit »"
+   ],
+   [
+    "Existe-t-il un logiciel de devis facture sans abonnement ?",
+    "S : « logiciel devis facture sans abonnement »"
+   ]
+  ]
  },
  "changer-de-logiciel": {
   "requete": "changer de logiciel de facturation",
   "variantes": [],
   "intention": "Un artisan équipé qui veut changer de logiciel.",
   "pourquoi": "« changer de logiciel de facturation » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
-  "questions": []
+  "questions": [
+   [
+    "Peut-on changer de logiciel de facturation en cours d'année ?",
+    "S : « peut on changer de logiciel de facturation en cours d année »"
+   ],
+   [
+    "Peut-on changer de logiciel de facturation électronique ?",
+    "S : « peut on changer de logiciel de facturation electronique »"
+   ],
+   [
+    "Qui fait la reprise des données ?",
+    "Objection d'achat"
+   ]
+  ]
  }
 }

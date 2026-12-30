@@ -15,8 +15,8 @@ sources:
 faq:
   - ["La facture d'acompte est-elle obligatoire ?", "Oui dès qu'un acompte est versé avant la fin de la prestation. L'article 289 du Code général des impôts prévoit une facture pour les acomptes."]
   - ["Faut-il mettre la TVA sur une facture d'acompte ?", "Oui si vous êtes assujetti à la TVA : elle est due dès l'encaissement de l'acompte. En franchise en base, vous portez la mention « TVA non applicable, article 293 B du CGI »."]
-  - ["Comment numéroter une facture d'acompte ?", "Dans la même série que vos autres factures, sans trou ni doublon."]
-  - ["Quelle différence entre acompte et arrhes ?", "L'acompte engage les deux parties : le client ne peut pas se dédire en l'abandonnant. Les arrhes, elles, peuvent être abandonnées par le client qui renonce."]
+  - ["Une facture d'acompte, c'est quoi ?", "C'est la facture d'une somme versée avant la fin des travaux. Elle constate qu'une partie du prix a été demandée et payée."]
+  - ["Comment relier la facture d'acompte et la facture de solde ?", "La facture de solde reprend le montant total, puis déduit chaque acompte déjà facturé, avec son numéro et sa date."]
 ---
 
 ## Quand faut-il une facture d'acompte ?

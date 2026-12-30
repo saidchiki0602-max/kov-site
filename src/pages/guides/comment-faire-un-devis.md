@@ -13,10 +13,10 @@ sources:
   - ["Service-public.gouv.fr — Devis obligatoire : activités concernées", "https://entreprendre.service-public.gouv.fr/vosdroits/F31144"]
   - ["Service-public.gouv.fr — Devis ou contrat avant des travaux dans son logement", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2533"]
 faq:
-  - ["Comment faire un devis simple ?", "Listez chaque prestation avec sa quantité, son unité et son prix unitaire, calculez les totaux HT et TTC, puis ajoutez les mentions obligatoires et une durée de validité."]
-  - ["Combien de temps un devis est-il valable ?", "Le temps que vous indiquez dessus. La durée de validité fait partie des mentions obligatoires."]
-  - ["Faut-il faire signer le devis ?", "Oui. Le devis daté et signé par le client, avec la mention « bon pour accord », vaut contrat."]
-  - ["Peut-on faire un devis sur Excel ?", "Oui. Un modèle suffit pour démarrer : voir le modèle de devis Excel. Ses limites apparaissent avec les acomptes, les situations et la facture électronique."]
+  - ["Comment faire un devis pour un client ?", "Listez chaque prestation avec sa quantité, son unité et son prix unitaire, calculez les totaux HT et TTC, puis ajoutez les mentions obligatoires et une durée de validité."]
+  - ["Comment faire un devis sur Excel ?", "Avec un modèle de devis Excel. Ses limites apparaissent avec les acomptes, les situations et la facture électronique."]
+  - ["Comment faire un devis gratuit ?", "Un devis de travaux est en général gratuit. S'il est payant, le client doit en être informé avant, et le devis doit l'indiquer."]
+  - ["À quoi ressemble un devis, par exemple ?", "Une ligne par prestation, avec la quantité, l'unité, le prix unitaire et le total, puis les totaux HT et TTC. Un exemple chiffré figure dans ce guide."]
 ---
 
 ## 1. Visiter et mesurer

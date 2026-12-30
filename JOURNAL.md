@@ -10,7 +10,9 @@
 - Tarifs : trois formules affichées (29, 59 et 99 € HT par mois, prix à l'ouverture) à la place de « un seul prix, annoncé à l'ouverture ». Accueil, questions et llms.txt alignés.
 - Menu : Fonctionnalités, Métiers, Comparatifs, Guides, Tarifs. « Notre histoire » reste dans le pied de page.
 - Modèle de devis Excel gratuit ajouté (public/modeles/modele-devis-batiment.xlsx) et lié depuis son guide.
-- Non fait : pages de détail des connexions (contenu à confirmer avec le produit), H1 et titres des pages déjà en ligne (inchangés), sources des questions des nouvelles pages dans seo.json.
+- Questions des 25 nouvelles pages réécrites à partir de suggestions Google réelles, chacune avec sa source dans seo.json (S = suggestion Google, « Objection d'achat » pour les autres).
+- Pages Standard et Connexions : titre, H1 et description reprennent maintenant leur requête visée (« standard téléphonique IA artisan », « logiciel bâtiment comptabilité »). Ce sont les deux seules pages existantes dont le titre et le H1 ont changé.
+- Non fait : pages de détail des connexions (contenu à confirmer avec le produit), H1 et titres des autres pages déjà en ligne (inchangés).
 
 ## 15/12/2026
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Devenir artisan pilote »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Barre masquée sur la page pilote elle-même.

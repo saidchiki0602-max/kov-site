@@ -14,10 +14,9 @@ sources:
   - ["CAPEB — Autoliquidation de la TVA", "https://www.capeb.fr/actualites/autoliquidation-de-la-tva"]
   - ["Justice.fr, fiche Entreprendre.Service-Public — Autoliquidation de la TVA en sous-traitance dans le BTP", "https://www.justice.fr/fiche/autoliquidation-tva-cas-traitance-btp"]
 faq:
-  - ["Quelle mention écrire sur une facture en autoliquidation ?", "Le mot « Autoliquidation ». Il est conseillé d'ajouter la référence au 2 nonies de l'article 283 du Code général des impôts."]
-  - ["Qui déclare la TVA en sous-traitance ?", "Le donneur d'ordre, c'est-à-dire l'entreprise qui vous a confié les travaux. Vous, sous-traitant, facturez hors taxes."]
-  - ["L'autoliquidation s'applique-t-elle quand je travaille pour un particulier ?", "Non. Elle ne vise que la sous-traitance pour le compte d'une entreprise assujettie à la TVA. Pour un client particulier, vous facturez la TVA normalement."]
-  - ["Et le sous-traitant de mon sous-traitant ?", "Il facture lui aussi hors taxes, avec la mention « Autoliquidation ». La règle vaut à chaque rang."]
+  - ["Quelle mention écrire sur la facture en autoliquidation de TVA ?", "Le mot « Autoliquidation ». Il est conseillé d'ajouter la référence au 2 nonies de l'article 283 du Code général des impôts."]
+  - ["Quel article du CGI prévoit l'autoliquidation en sous-traitance ?", "Le 2 nonies de l'article 283 du Code général des impôts, en vigueur depuis le 1er janvier 2014."]
+  - ["L'autoliquidation de TVA s'applique-t-elle dans le bâtiment ?", "Oui, pour les travaux de construction réalisés en sous-traitance pour une entreprise soumise à la TVA. Pas quand vous travaillez pour le client final."]
 ---
 
 ## Qui est concerné ?

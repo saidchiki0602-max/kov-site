@@ -7,9 +7,7 @@ import comparatifs from '../../data/comparatifs.json';
 const here = Astro.url.pathname;
 const lignes = [["Prix d'entrée par mois", "29 € HT, à l'ouverture", '32 € en micro, 49 € à la TVA', '25 €', 'Gratuit, puis 15 €', '39 €'], ['Essai', "30 jours, sans carte, à l'ouverture", 'Non relevé', '30 jours, sans carte', 'Formule gratuite', 'Non relevé'],
   ['Facture électronique', 'Comprise', 'Comprise', 'Comprise', 'Comprise', 'Comprise'], ['Mise en route par téléphone', 'Comprise', 'Non relevé', 'Non relevé', 'Non relevé', 'Non relevé']];
-const faq: [string, string][] = [["Quel est le meilleur logiciel de devis bâtiment ?", "Il n'y en a pas un seul. Compare le prix d'entrée, l'essai, la facture électronique et la façon dont on t'aide à démarrer. Le tableau donne les prix relevés sur chaque site."],
-  ["Quel est le moins cher ?", "Le 30 décembre 2026, Costructor affiche une formule gratuite et Tolteck est à 25 € par mois. Kōv Essentiel sera à 29 € HT à l'ouverture."],
-  ["Tous sont-ils prêts pour la facture électronique ?", "Les cinq l'annoncent comme comprise sur leur page tarifs."]];
+const faq: [string, string][] = [["Quel est le meilleur logiciel de devis bâtiment ?", "Il n'y en a pas un seul. Compare le prix d'entrée, l'essai, la facture électronique et la façon dont on t'aide à démarrer. Le tableau donne les prix relevés sur chaque site."], ["Quel est le meilleur logiciel de devis facture bâtiment gratuit ?", "Le 30 décembre 2026, Costructor affiche une formule gratuite. Tolteck est à 25 € par mois, et Kōv Essentiel sera à 29 € HT à l'ouverture."]];
 ---
 <Site title="Meilleur logiciel devis bâtiment : les prix comparés" description="Meilleur logiciel de devis bâtiment : les prix d'Obat, Tolteck, Costructor, Batappli et Kōv relevés sur leurs sites le 30 décembre 2026." path="/comparatif/">
   <header class="phero"><div class="wrap">

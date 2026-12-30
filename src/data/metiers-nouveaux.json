@@ -45,12 +45,12 @@
     "Un logiciel qui garde tes postes et tes prix, calcule le total quand tu changes une quantité et envoie le devis depuis le chantier."
    ],
    [
-    "Peut-on chiffrer au point ou au poste ?",
-    "Oui. Tu crées tes ouvrages comme tu les vends : au point, au poste, au mètre ou au forfait."
+    "Existe-t-il un logiciel de devis électricité gratuit ?",
+    "Oui, certains logiciels ont une formule gratuite. Kōv n'en aura pas : à l'ouverture, il s'essaiera 30 jours sans carte bancaire, puis coûtera 29 € HT par mois, sans engagement."
    ],
    [
-    "Kōv fait-il les schémas électriques ?",
-    "Non. Kōv fait les devis, les factures et le suivi des chantiers. Pas les schémas ni les notes de calcul."
+    "Kōv fait-il le devis et la facture de l'électricien ?",
+    "Oui. Le devis accepté devient la facture d'acompte, puis les situations et le solde, sans rien ressaisir."
    ]
   ],
   "guides": [
@@ -105,16 +105,16 @@
   "limites": "Kōv ne gère pas les contrats d'entretien annuels ni les attestations d'entretien. Pour ça, garde un outil d'intervention.",
   "faq": [
    [
-    "Quel logiciel pour un chauffagiste ?",
+    "Quel logiciel pour un plombier chauffagiste ?",
     "Un logiciel qui chiffre vite une installation, facture l'acompte avant la commande du matériel et contrôle la facture du fournisseur."
    ],
    [
-    "Peut-on facturer un acompte avant de commander ?",
-    "Oui. La facture d'acompte se crée depuis le devis accepté, au pourcentage que tu choisis."
+    "Existe-t-il un logiciel de facturation pour chauffagiste ?",
+    "Oui. Dans Kōv, la facture d'acompte se crée depuis le devis accepté, au pourcentage que tu choisis, puis vient le solde."
    ],
    [
-    "Kōv gère-t-il les contrats d'entretien ?",
-    "Non. Kōv fait les devis, les factures, les relances et le contrôle des achats."
+    "Kōv est-il un logiciel de gestion des contrats d'entretien ?",
+    "Non. Kōv fait les devis, les factures, les relances et le contrôle des achats. Pas les contrats d'entretien."
    ]
   ],
   "guides": [
@@ -169,16 +169,16 @@
   "limites": "",
   "faq": [
    [
-    "Quel logiciel de devis pour un menuisier ?",
+    "Quel logiciel de devis pour la menuiserie ?",
     "Un logiciel qui sépare fourniture et pose, garde tes prix et facture l'acompte avant la fabrication."
    ],
    [
-    "Peut-on chiffrer du sur-mesure ?",
-    "Oui. Tu ajoutes une ligne libre avec ta description et ton prix, à côté des ouvrages de ta bibliothèque."
+    "Existe-t-il un logiciel de devis menuiserie gratuit ?",
+    "Oui, certains logiciels ont une formule gratuite. Kōv n'en aura pas : à l'ouverture, il s'essaiera 30 jours sans carte bancaire, puis coûtera 29 € HT par mois, sans engagement."
    ],
    [
-    "Kōv fait-il les plans ou le débit ?",
-    "Non. Kōv fait les devis, les commandes, les factures et le suivi. Pas les plans ni l'optimisation de débit."
+    "Peut-on chiffrer des menuiseries PVC ou aluminium ?",
+    "Oui. Tu crées tes ouvrages avec leur matière, leurs dimensions et ton prix. Kōv ne fait pas la configuration technique du fabricant."
    ]
   ],
   "guides": [
@@ -234,11 +234,11 @@
   "faq": [
    [
     "Quel logiciel pour un peintre en bâtiment ?",
-    "Un logiciel qui chiffre au mètre carré, garde tes prix par prestation et envoie le devis depuis le chantier."
+    "Un logiciel qui garde tes prix par prestation, envoie le devis depuis le chantier et relance les factures en retard."
    ],
    [
-    "Peut-on chiffrer pièce par pièce ?",
-    "Oui. Tu ajoutes les lignes de chaque pièce, avec leur surface. Le total se met à jour."
+    "Quel logiciel de devis pour un peintre en bâtiment ?",
+    "Un logiciel qui chiffre au mètre carré, pièce par pièce : tu ajoutes les lignes de chaque pièce avec leur surface, le total se met à jour."
    ],
    [
     "Kōv calcule-t-il les surfaces à partir d'un plan ?",
@@ -292,16 +292,16 @@
   "limites": "",
   "faq": [
    [
-    "Quel logiciel de devis pour un maçon ?",
+    "Quel logiciel de devis pour la maçonnerie ?",
     "Un logiciel qui chiffre au mètre cube et au mètre carré, et qui calcule les situations de travaux depuis le devis."
    ],
    [
-    "Comment facturer à l'avancement ?",
-    "Tu indiques l'avancement de chaque poste. Kōv calcule la situation et déduit ce qui est déjà facturé. Le détail est dans le guide sur la situation de travaux."
+    "Existe-t-il un logiciel de devis maçonnerie gratuit ?",
+    "Oui, certains logiciels ont une formule gratuite. Kōv n'en aura pas : à l'ouverture, il s'essaiera 30 jours sans carte bancaire, puis coûtera 29 € HT par mois, sans engagement."
    ],
    [
-    "Kōv suit-il la retenue de garantie ?",
-    "Oui, elle est notée sur le chantier. Les règles sont dans le guide sur la retenue de garantie."
+    "Comment facturer un chantier de maçonnerie à l'avancement ?",
+    "Tu indiques l'avancement de chaque poste. Kōv calcule la situation et déduit ce qui est déjà facturé."
    ]
   ],
   "guides": [
@@ -356,16 +356,16 @@
   "limites": "",
   "faq": [
    [
-    "Quel logiciel pour un couvreur ?",
-    "Un logiciel qui chiffre au mètre carré et au mètre linéaire, facture l'acompte avant la commande et suit la marge du chantier."
+    "Quel est le meilleur logiciel pour un couvreur ?",
+    "Celui qui chiffre au mètre carré et au mètre linéaire, facture l'acompte avant la commande et suit la marge du chantier."
    ],
    [
-    "Peut-on faire un devis depuis le chantier ?",
-    "Oui. Kōv marche sur téléphone : tu saisis ton métré et le devis part."
+    "Quel logiciel de devis pour un couvreur ?",
+    "Un logiciel qui marche sur téléphone : tu saisis ton métré sur place et le devis part avant que tu redescendes."
    ],
    [
-    "Kōv calcule-t-il le métré de la toiture ?",
-    "Non. Tu saisis tes surfaces et tes longueurs. Kōv calcule les prix et les totaux."
+    "Existe-t-il un logiciel de facturation pour couvreur ?",
+    "Oui. Dans Kōv, l'acompte, les situations et le solde se facturent depuis le devis accepté."
    ]
   ],
   "guides": [
@@ -420,16 +420,16 @@
   "limites": "",
   "faq": [
    [
-    "Quel logiciel pour un carreleur ?",
+    "Quel logiciel de devis pour un carreleur ?",
     "Un logiciel qui chiffre au mètre carré, sépare fourniture et pose, et envoie le devis depuis le chantier."
    ],
    [
-    "Peut-on compter la chute dans la fourniture ?",
-    "Oui. La fourniture est une ligne à part : tu y mets la surface commandée, chute comprise."
+    "Kōv est-il un logiciel de carrelage 3D ?",
+    "Non. Kōv ne dessine pas les pièces et ne fait pas le calepinage. Il fait les devis, les commandes, les factures et le contrôle des livraisons."
    ],
    [
-    "Kōv fait-il le calepinage ?",
-    "Non. Kōv fait les devis, les commandes, les factures et le contrôle des livraisons."
+    "Existe-t-il un logiciel de carrelage gratuit ?",
+    "Des outils gratuits existent pour dessiner une pièce. Pour les devis et les factures, Kōv s'essaiera 30 jours sans carte bancaire à l'ouverture."
    ]
   ],
   "guides": [
@@ -485,20 +485,16 @@
   "limites": "",
   "faq": [
    [
-    "Je n'ai jamais utilisé de logiciel : c'est compliqué ?",
-    "Non. Quelqu'un de l'équipe t'appelle 30 minutes et règle Kōv avec toi. Tu fais ton premier devis pendant l'appel."
+    "Quel logiciel de devis pour un artisan du bâtiment ?",
+    "Un logiciel qui marche sur ton téléphone, garde tes prix et sera prêt pour la facture électronique. Dans Kōv, quelqu'un t'appelle 30 minutes pour le régler avec toi."
    ],
    [
-    "Je peux garder Excel pour le reste ?",
-    "Oui. Rien ne t'oblige à tout changer d'un coup. Commence par tes devis."
+    "Existe-t-il un logiciel de devis artisan gratuit ?",
+    "Oui, certains logiciels ont une formule gratuite. Kōv n'en aura pas : à l'ouverture, il s'essaiera 30 jours sans carte bancaire, puis coûtera 29 € HT par mois, sans engagement."
    ],
    [
-    "Combien coûte un logiciel de devis pour artisan ?",
-    "Kōv Essentiel coûte 29 € HT par mois, sans engagement. Certains logiciels ont une formule gratuite : la comparaison est sur la page Kōv ou un logiciel gratuit."
-   ],
-   [
-    "Faut-il un ordinateur ?",
-    "Non. Kōv marche sur ton téléphone. Un ordinateur est plus confortable au bureau, mais il n'est pas nécessaire."
+    "Existe-t-il un logiciel de devis facture sans abonnement ?",
+    "Kōv sera un abonnement au mois, sans engagement : tu arrêtes quand tu veux. Sans aucun abonnement, il reste le tableur et notre modèle de devis Excel."
    ]
   ],
   "guides": [
@@ -560,16 +556,12 @@
     "Oui. Tu dois garder une numérotation continue et conserver tes anciennes factures. Le plus simple est de démarrer une nouvelle série dans le nouveau logiciel."
    ],
    [
-    "Que deviennent mes anciennes factures ?",
-    "Elles restent valables. Garde-les dix ans, en PDF ou dans ton ancien logiciel."
+    "Peut-on changer de logiciel de facturation électronique ?",
+    "Oui. La facture électronique passe par une plateforme agréée : en changeant de logiciel, vérifie par quelle plateforme le nouveau transmet tes factures."
    ],
    [
     "Qui fait la reprise des données ?",
     "On la fait avec toi pendant l'appel de mise en route, à partir de l'export de ton logiciel actuel."
-   ],
-   [
-    "Et si mon logiciel ne permet pas d'export ?",
-    "On regarde ensemble ce qui est récupérable. Dans le pire des cas, tu ressaisis tes prix au fil de tes premiers devis."
    ]
   ],
   "guides": [

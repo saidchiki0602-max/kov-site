@@ -12,10 +12,10 @@ published: "2026-12-30"
 sources:
   - ["Service-public.gouv.fr — Devis obligatoire : activités concernées", "https://entreprendre.service-public.gouv.fr/vosdroits/F31144"]
 faq:
-  - ["Le modèle de devis Excel est-il gratuit ?", "Oui, sans inscription et sans limite de durée."]
-  - ["Peut-on l'ouvrir sans Excel ?", "Oui. Le fichier s'ouvre aussi dans Google Sheets, LibreOffice et Numbers."]
-  - ["Un devis fait sur Excel est-il valable ?", "Oui, s'il porte les mentions obligatoires et qu'il est daté et signé par le client."]
-  - ["Quand passer d'Excel à un logiciel ?", "Quand vous facturez des acomptes et des situations, quand vous relancez à la main, ou à l'approche de la facture électronique, que vous devrez émettre à partir du 1er septembre 2027."]
+  - ["Où télécharger un modèle de devis Excel ?", "Sur cette page : le fichier se télécharge sans inscription."]
+  - ["Existe-t-il un modèle de devis Excel bâtiment gratuit ?", "Oui, celui-ci. Il est gratuit, sans limite de durée."]
+  - ["Le modèle de devis Excel a-t-il des formules ?", "Oui. Les totaux hors taxes, la TVA par taux, le total TTC et l'acompte se calculent tout seuls."]
+  - ["Ce modèle de devis Excel convient-il à un auto-entrepreneur ?", "Oui. En franchise en base de TVA, laissez la colonne TVA vide et écrivez « TVA non applicable, article 293 B du CGI »."]
 ---
 
 **[Télécharger le modèle de devis Excel (fichier .xlsx)](/modeles/modele-devis-batiment.xlsx)**
