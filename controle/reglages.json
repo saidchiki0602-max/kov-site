@@ -1,0 +1,36 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. Les autres fichiers du dossier controle/ sont identiques sur tous les sites.",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": {},
+  "anciennesMarques": [],
+  "redirections": {},
+  "site": "https://kovapp.fr",
+  "nom": "Kōv",
+  "marque": "Kōv",
+  "liensAction": [
+    "/pilote/",
+    "#pilote"
+  ],
+  "pagesLegales": [
+    "404",
+    "mentions-legales",
+    "confidentialite"
+  ],
+  "pagesSansRecherche": [
+    "pilote",
+    "notre-histoire"
+  ],
+  "domaineEmail": "",
+  "reassurance": [
+    [
+      "qui est derrière",
+      "fondateur|Saïd|Kaërt"
+    ],
+    [
+      "comment vous joindre",
+      "contact@|href=\"tel:|mailto:"
+    ]
+  ],
+  "recherches": "src/data/seo.json"
+}

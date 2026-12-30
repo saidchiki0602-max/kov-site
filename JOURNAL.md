@@ -1,5 +1,10 @@
 # Journal des modifications — kovapp.fr
 
+## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
+- Petits textes bleus, verts et rouges un peu plus foncés pour être lisibles ; titres remis au bon niveau pour Google, sans changement visible.
+- Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.
+
 ## 15/12/2026
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Devenir artisan pilote »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Barre masquée sur la page pilote elle-même.
 - Référencement : 4 descriptions ramenées sous 155 caractères (devis bâtiment, rentabilité, contrôle des factures, plombier) pour que Google ne les coupe plus.
