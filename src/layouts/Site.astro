@@ -16,7 +16,7 @@ import { features } from '../data/features';
 interface Props { title: string; description: string; path?: string; noindex?: boolean; theme?: string; final?: boolean; finalTitle?: string; finalText?: string }
 const { title, description, path = '/', noindex = false, theme, final = true, finalTitle = 'Utilise Kōv avant tout le monde.', finalText = "Kōv ouvre prochainement. Deviens artisan pilote : tu l'essaies sur tes chantiers en premier, et tu nous dis ce qui manque." } = Astro.props;
 const here = Astro.url.pathname;
-const items: [string, string][] = [['/fonctionnalites/', 'Fonctionnalités'], ['/tarifs/', 'Tarifs'], ['/guides/', 'Guides'], ['/notre-histoire/', 'Notre histoire']];
+const items: [string, string][] = [['/fonctionnalites/', 'Fonctionnalités'], ['/metiers/', 'Métiers'], ['/comparatif/', 'Comparatifs'], ['/guides/', 'Guides'], ['/tarifs/', 'Tarifs']];
 const norm = here.replace(/\.html$/, '/');
 const cur = (p: string) => (norm.startsWith(p) || (p === '/fonctionnalites/' && features.some((f) => norm.startsWith('/' + f.slug)))) ? 'page' : undefined;
 const essai = L('/pilote/', here);
@@ -52,7 +52,7 @@ const essai = L('/pilote/', here);
 <footer>
   <div class="wrap cols">
     <div><a class="logo" href={L('/', here)} style="color:var(--ink)">Kōv<i></i></a><p style="margin-top:10px;max-width:30ch">Le logiciel de devis et factures des artisans du bâtiment. Un produit <a href="https://kaertgroupe.com/">Kaërt Groupe</a>, Bretagne.</p></div>
-    <div><h4>Le logiciel</h4><ul>{features.map((f) => <li><a href={L(`/${f.slug}/`, here)}>{f.menu}</a></li>)}<li><a href={L('/logiciel-plombier/', here)}>Pour les plombiers</a></li><li><a href={L('/tarifs/', here)}>Tarifs</a></li><li><a href={essai}>Devenir pilote</a></li></ul></div>
+    <div><h4>Le logiciel</h4><ul>{features.map((f) => <li><a href={L(`/${f.slug}/`, here)}>{f.menu}</a></li>)}<li><a href={L('/metiers/', here)}>Par métier</a></li><li><a href={L('/comparatif/', here)}>Comparatifs</a></li><li><a href={L('/tarifs/', here)}>Tarifs</a></li><li><a href={essai}>Devenir pilote</a></li></ul></div>
     <div><h4>Guides</h4><ul>{guides.map((g) => <li><a href={L(`/guides/${g.slug}/`, here)}>{g.short}</a></li>)}</ul></div>
     <div><h4>Kōv</h4><ul><li><a href={L('/notre-histoire/', here)}>Notre histoire</a></li><li><a href={L('/questions/', here)}>Questions</a></li><li><a href={'mailto:' + CONTACT}>Nous écrire</a></li></ul></div>
   </div>

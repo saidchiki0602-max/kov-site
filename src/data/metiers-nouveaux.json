@@ -441,5 +441,147 @@
   "h2jour": "Trois situations de carreleur",
   "h2besoins": "Ce qui sert le plus à un carreleur",
   "h2faq": "Questions de carreleurs"
+ },
+ {
+  "slug": "premier-logiciel-devis",
+  "label": "Ton premier logiciel",
+  "situation": true,
+  "title": "Logiciel devis artisan : installé avec toi en 30 min — Kōv",
+  "description": "Logiciel de devis pour artisan qui travaille encore sur Excel, Word ou papier : on l'installe avec toi par téléphone, en 30 minutes.",
+  "h1": "Logiciel de devis pour artisan",
+  "lead": "Un logiciel de devis pour artisan installé avec toi, par téléphone, en 30 minutes. Tu fais ton premier vrai devis pendant l'appel.",
+  "screen": "<div class=\"hd\"><span>Ton premier devis · M. Le Gall</span><small>exemple</small></div><table><thead><tr><th>Ligne</th><th>Qté</th><th>P.U. HT</th><th>Total HT</th></tr></thead><tbody><tr><td>Dépose de l'ancien carrelage</td><td>12 m²</td><td>18 €</td><td>216,00 €</td></tr><tr><td>Fourniture carrelage 60×60</td><td>13,2 m²</td><td>32 €</td><td>422,40 €</td></tr><tr><td>Pose carrelage 60×60</td><td>12 m²</td><td>55 €</td><td>660,00 €</td></tr><tr><td>Plinthes</td><td>14 ml</td><td>12 €</td><td>168,00 €</td></tr></tbody></table><div class=\"tot\"><span>Total HT</span><b class=\"n\">1 466,40 €</b></div><div class=\"oui\"><button class=\"y\" type=\"button\">OUI, envoyer</button><button class=\"n\" type=\"button\">Modifier</button></div>",
+  "jour": [
+   [
+    "Le devis du soir",
+    "Tes prix sont enregistrés une fois. Le devis se fait chez le client et les totaux sont justes."
+   ],
+   [
+    "La facture oubliée",
+    "L'acompte se facture depuis le devis. Les factures en retard remontent toutes seules."
+   ],
+   [
+    "Septembre 2027",
+    "Tes factures partent au bon format, par une plateforme agréée partenaire."
+   ]
+  ],
+  "besoins": [
+   [
+    "logiciel-devis-batiment",
+    "Tes prix, enregistrés une fois",
+    "Fini le copier-coller de ton ancien devis."
+   ],
+   [
+    "relation-client-artisan",
+    "Tes devis et leur état",
+    "Tu sais lesquels attendent une réponse."
+   ],
+   [
+    "relance-factures-impayees",
+    "L'argent qu'on te doit",
+    "Sans ouvrir un tableau."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Je n'ai jamais utilisé de logiciel : c'est compliqué ?",
+    "Non. Quelqu'un de l'équipe t'appelle 30 minutes et règle Kōv avec toi. Tu fais ton premier devis pendant l'appel."
+   ],
+   [
+    "Je peux garder Excel pour le reste ?",
+    "Oui. Rien ne t'oblige à tout changer d'un coup. Commence par tes devis."
+   ],
+   [
+    "Combien coûte un logiciel de devis pour artisan ?",
+    "Kōv Essentiel coûte 29 € HT par mois, sans engagement. Certains logiciels ont une formule gratuite : la comparaison est sur la page Kōv ou un logiciel gratuit."
+   ],
+   [
+    "Faut-il un ordinateur ?",
+    "Non. Kōv marche sur ton téléphone. Un ordinateur est plus confortable au bureau, mais il n'est pas nécessaire."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-electronique-obligatoire",
+   "facture-mentions-obligatoires"
+  ],
+  "numDevis": "Ton premier devis dans Kōv",
+  "h3Devis": "Fait pendant l'appel de mise en route.",
+  "h2jour": "Trois situations que tu connais",
+  "h2besoins": "Ce qui te sert dès la première semaine",
+  "h2faq": "Questions avant de te lancer",
+  "pDevis": "Quelqu'un de l'équipe t'appelle 30 minutes : ton logo, tes mentions, tes premiers prix. Tu fais un vrai devis pendant l'appel."
+ },
+ {
+  "slug": "changer-de-logiciel",
+  "label": "Changer de logiciel",
+  "situation": true,
+  "title": "Changer de logiciel de facturation sans tout ressaisir",
+  "description": "Changer de logiciel de facturation quand on est artisan : on reprend tes clients et tes prix avec toi, par téléphone.",
+  "h1": "Changer de logiciel de facturation",
+  "lead": "Changer de logiciel de facturation sans repartir de zéro : on reprend tes clients et tes prix avec toi, et tu gardes ta numérotation.",
+  "screen": "<div class=\"hd\"><span>Reprise de tes données</span><small>exemple</small></div><div class=\"li\"><div><b>Tes clients</b><span>repris depuis ton export</span></div><span class=\"st ok\">Repris</span></div><div class=\"li\"><div><b>Ta bibliothèque de prix</b><span>ouvrages, unités, prix</span></div><span class=\"st ok\">Reprise</span></div><div class=\"li\"><div><b>Ta numérotation</b><span>une nouvelle série, continue</span></div><span class=\"st ok\">Réglée</span></div><div class=\"li\"><div><b>Tes chantiers en cours</b><span>à finir de facturer dans l'ancien logiciel</span></div><span class=\"st b\">À décider</span></div>",
+  "jour": [
+   [
+    "Tu paies pour des fonctions que tu n'utilises pas",
+    "Trois formules claires, sans engagement. Tu changes de formule quand tu veux."
+   ],
+   [
+    "Ton logiciel ne contrôle pas tes achats",
+    "Commande, bon de livraison et facture sont comparés ligne par ligne."
+   ],
+   [
+    "Tu as peur de perdre ton historique",
+    "Tes clients et ta bibliothèque de prix sont repris pendant la mise en route."
+   ]
+  ],
+  "besoins": [
+   [
+    "relation-client-artisan",
+    "Ce qui est repris",
+    "Pendant la mise en route, avec toi."
+   ],
+   [
+    "logiciel-facturation-batiment",
+    "Ce qui reste dans l'ancien logiciel",
+    "Tes anciennes factures restent consultables là où elles ont été émises."
+   ],
+   [
+    "controle-factures-fournisseurs",
+    "Ce que tu gagnes en plus",
+    "Dès la formule Pro."
+   ]
+  ],
+  "limites": "",
+  "faq": [
+   [
+    "Peut-on changer de logiciel de facturation en cours d'année ?",
+    "Oui. Tu dois garder une numérotation continue et conserver tes anciennes factures. Le plus simple est de démarrer une nouvelle série dans le nouveau logiciel."
+   ],
+   [
+    "Que deviennent mes anciennes factures ?",
+    "Elles restent valables. Garde-les dix ans, en PDF ou dans ton ancien logiciel."
+   ],
+   [
+    "Qui fait la reprise des données ?",
+    "On la fait avec toi pendant l'appel de mise en route, à partir de l'export de ton logiciel actuel."
+   ],
+   [
+    "Et si mon logiciel ne permet pas d'export ?",
+    "On regarde ensemble ce qui est récupérable. Dans le pire des cas, tu ressaisis tes prix au fil de tes premiers devis."
+   ]
+  ],
+  "guides": [
+   "devis-travaux-mentions-obligatoires",
+   "facture-electronique-obligatoire",
+   "facture-mentions-obligatoires"
+  ],
+  "numDevis": "La reprise de tes données",
+  "h3Devis": "Faite avec toi, par téléphone.",
+  "h2jour": "Trois raisons de changer",
+  "h2besoins": "Ce qui change avec Kōv",
+  "h2faq": "Questions avant de te lancer",
+  "pDevis": "Tu exportes tes clients et tes prix de ton logiciel actuel. Pendant l'appel de mise en route, on les importe avec toi et on règle ta numérotation."
  }
 ]

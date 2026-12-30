@@ -18,6 +18,10 @@ faq:
   - ["Quand passer d'Excel à un logiciel ?", "Quand vous facturez des acomptes et des situations, quand vous relancez à la main, ou à l'approche de la facture électronique, que vous devrez émettre à partir du 1er septembre 2027."]
 ---
 
+**[Télécharger le modèle de devis Excel (fichier .xlsx)](/modeles/modele-devis-batiment.xlsx)**
+
+Le fichier s'ouvre dans Excel, Google Sheets, LibreOffice et Numbers. Les cases jaunes sont à remplir, les totaux se calculent.
+
 ## Ce que contient le modèle
 
 | Zone | Ce que vous y mettez |

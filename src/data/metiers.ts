@@ -1,6 +1,6 @@
 import neufs from './metiers-nouveaux.json';
 // Pages par métier : mêmes fonctions, exemples et vocabulaire du métier. Un contenu propre par page, jamais un copier-coller.
-export interface Metier { slug: string; label: string; title: string; description: string; h1: string; lead: string; screen: string; jour: [string, string][]; besoins: [string, string, string][]; limites: string; faq: [string, string][]; guides: string[]; numDevis?: string; h2jour?: string; h2besoins?: string; h2faq?: string }
+export interface Metier { slug: string; label: string; title: string; description: string; h1: string; lead: string; screen: string; jour: [string, string][]; besoins: [string, string, string][]; limites: string; faq: [string, string][]; guides: string[]; numDevis?: string; h3Devis?: string; pDevis?: string; situation?: boolean; h2jour?: string; h2besoins?: string; h2faq?: string }
 export const metiers: Metier[] = [
   {
     slug: 'logiciel-plombier', label: 'Plombiers et chauffagistes',

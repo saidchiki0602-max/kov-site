@@ -1,0 +1,26 @@
+---
+// Sommaire des métiers : une page par métier, et deux pages par situation.
+import Site from '../layouts/Site.astro';
+import { L } from '../lib/links';
+import { metiers } from '../data/metiers';
+const here = Astro.url.pathname;
+const m = metiers.filter((x) => !(x as any).situation);
+const s = metiers.filter((x) => (x as any).situation);
+---
+<Site title="Logiciel artisan bâtiment : Kōv, métier par métier" description="Logiciel pour artisan du bâtiment : plombier, électricien, chauffagiste, menuisier, peintre, maçon, couvreur, carreleur. Devis et factures avec tes unités." path="/metiers/">
+  <header class="phero"><div class="wrap">
+    <div class="crumbs"><a href={L('/', here)}>Accueil</a> › Métiers</div>
+    <span class="badge">Métiers</span>
+    <h1>Logiciel pour artisan du bâtiment</h1>
+    <p class="lead">Un logiciel pour artisan du bâtiment qui parle ton métier : le mètre carré du carreleur, le poste de l'électricien, la situation du maçon.</p>
+    <div class="cta"><a class="btn p ar" href={L('/pilote/', here)}>Devenir artisan pilote</a><a class="btn s" href={L('/tarifs/', here)}>Voir les tarifs</a></div>
+  </div></header>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Choisis ton métier</h2>
+    <div class="cards">{m.map((x) => <a class="card" href={L(`/${x.slug}/`, here)}><h3 style="margin-top:0">{x.label}</h3><p>{x.lead}</p><span class="go">Voir la page</span></a>)}</div>
+  </div></section>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Ou pars de ta situation</h2>
+    <div class="cards">{s.map((x) => <a class="card" href={L(`/${x.slug}/`, here)}><h3 style="margin-top:0">{x.label}</h3><p>{x.lead}</p><span class="go">Voir la page</span></a>)}</div>
+  </div></section>
+</Site>

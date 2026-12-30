@@ -1,0 +1,32 @@
+---
+// Sommaire des comparatifs : les prix relevés sur chaque site, et les liens vers chaque comparatif.
+import Site from '../../layouts/Site.astro';
+import Faq from '../../components/Faq.astro';
+import { L } from '../../lib/links';
+import comparatifs from '../../data/comparatifs.json';
+const here = Astro.url.pathname;
+const lignes = [["Prix d'entrée par mois", "29 € HT, à l'ouverture", '32 € en micro, 49 € à la TVA', '25 €', 'Gratuit, puis 15 €', '39 €'], ['Essai', "30 jours, sans carte, à l'ouverture", 'Non relevé', '30 jours, sans carte', 'Formule gratuite', 'Non relevé'],
+  ['Facture électronique', 'Comprise', 'Comprise', 'Comprise', 'Comprise', 'Comprise'], ['Mise en route par téléphone', 'Comprise', 'Non relevé', 'Non relevé', 'Non relevé', 'Non relevé']];
+const faq: [string, string][] = [["Quel est le meilleur logiciel de devis bâtiment ?", "Il n'y en a pas un seul. Compare le prix d'entrée, l'essai, la facture électronique et la façon dont on t'aide à démarrer. Le tableau donne les prix relevés sur chaque site."],
+  ["Quel est le moins cher ?", "Le 30 décembre 2026, Costructor affiche une formule gratuite et Tolteck est à 25 € par mois. Kōv Essentiel sera à 29 € HT à l'ouverture."],
+  ["Tous sont-ils prêts pour la facture électronique ?", "Les cinq l'annoncent comme comprise sur leur page tarifs."]];
+---
+<Site title="Meilleur logiciel devis bâtiment : les prix comparés" description="Meilleur logiciel de devis bâtiment : les prix d'Obat, Tolteck, Costructor, Batappli et Kōv relevés sur leurs sites le 30 décembre 2026." path="/comparatif/">
+  <header class="phero"><div class="wrap">
+    <div class="crumbs"><a href={L('/', here)}>Accueil</a> › Comparatifs</div>
+    <span class="badge">Comparatif du 30 décembre 2026</span>
+    <h1>Meilleur logiciel de devis bâtiment : comment choisir</h1>
+    <p class="lead">Le meilleur logiciel de devis bâtiment dépend de toi : ton prix, ta façon de démarrer, ce que tu veux contrôler. Voici les prix, relevés sur chaque site.</p>
+  </div></header>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Cinq logiciels de devis bâtiment, prix par prix</h2>
+    <div class="cmpt"><table style="min-width:820px"><thead><tr><th></th><th>Kōv</th><th>Obat</th><th>Tolteck</th><th>Costructor</th><th>Batappli</th></tr></thead>
+      <tbody>{lignes.map((l) => <tr><th scope="row">{l[0]}</th><td class="k">{l[1]}</td>{l.slice(2).map((x) => <td>{x}</td>)}</tr>)}</tbody></table></div>
+    <p class="note">Prix relevés le 30 décembre 2026 sur la page tarifs de chaque éditeur. « Non relevé » veut dire que nous ne l'avons pas vérifié, pas que la fonction manque. Les prix de Kōv sont hors taxes ; Kōv ouvre prochainement.</p>
+  </div></section>
+  <section class="sec" style="padding-top:8px"><div class="wrap">
+    <h2>Les comparatifs, un par un</h2>
+    <div class="cards">{comparatifs.map((x) => <a class="card" href={L(`/comparatif/${x.slug}/`, here)}><h3 style="margin-top:0">{x.court}</h3><p>{x.lead}</p><span class="go">Voir le comparatif</span></a>)}</div>
+  </div></section>
+  <Faq items={faq} title="Questions sur le choix d'un logiciel de devis bâtiment" />
+</Site>

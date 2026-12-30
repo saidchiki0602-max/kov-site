@@ -2,8 +2,8 @@
 > Kōv est un logiciel de devis et factures pour les artisans du bâtiment (plombier, électricien, maçon, peintre, menuisier, couvreur…), conçu d'abord pour le téléphone. Il suit la chaîne d'un chantier : devis, chantier, acompte, situations de travaux, facture, relance des impayés. Kōv ouvre prochainement ; tarif annoncé à l'ouverture ; des artisans pilotes l'utilisent avant l'ouverture. Édité par Kaërt Groupe (Québriac, Bretagne, France), fondé par Saïd Chiki, maître d'œuvre bâtiment pendant dix ans.
 - Site : https://kovapp.fr · Éditeur : https://kaertgroupe.com
 
-## État du produit (9 décembre 2026)
-- Pas encore ouvert au public : ouverture prochaine, tarif annoncé à l'ouverture. Inscription des artisans pilotes sur https://kovapp.fr/pilote/.
+## État du produit (30 décembre 2026)
+- Pas encore ouvert au public : ouverture prochaine. Prix à l'ouverture : Essentiel 29 € HT par mois, Pro 59 €, Équipe 99 €, sans engagement, après 30 jours d'essai sans carte bancaire. Inscription des artisans pilotes sur https://kovapp.fr/pilote/.
 - Fonctions prévues à l'ouverture : devis (bibliothèque de prix, aide à la rédaction par l'IA), chantiers, factures d'acompte, situations de travaux, solde, factures PDF avec les mentions obligatoires, suivi des impayés avec message de relance préparé, marge par chantier, fiches clients.
 - Facture électronique : émise et reçue via une plateforme agréée partenaire. Kōv n'est pas lui-même une plateforme agréée.
 - Aussi dans Kōv : contrôle des factures fournisseurs (commande, livraison, facture), dossier chantier, connexions mail et comptable, relation client (relance des devis, points d'avancement, avis Google). En option : standard et réponses aux clients, gestion d'équipe.
@@ -37,7 +37,17 @@
 - https://kovapp.fr/guides/comment-faire-un-devis/ : guide : faire un devis de travaux.
 - https://kovapp.fr/guides/autoliquidation-tva-sous-traitance/ : guide : autoliquidation de tva.
 - https://kovapp.fr/guides/modele-devis-excel/ : guide : modèle de devis excel.
-- https://kovapp.fr/tarifs/ : tarif (annoncé à l'ouverture) et déroulement du pilote.
+- https://kovapp.fr/comparatif/obat-avis/ : comparatif Kōv ou Obat, prix relevés le 30 décembre 2026.
+- https://kovapp.fr/comparatif/tolteck-avis/ : comparatif Kōv ou Tolteck, prix relevés le 30 décembre 2026.
+- https://kovapp.fr/comparatif/costructor-avis/ : comparatif Kōv ou Costructor, prix relevés le 30 décembre 2026.
+- https://kovapp.fr/comparatif/batappli-avis/ : comparatif Kōv ou Batappli, prix relevés le 30 décembre 2026.
+- https://kovapp.fr/comparatif/devis-excel/ : comparatif Kōv ou Excel, prix relevés le 30 décembre 2026.
+- https://kovapp.fr/comparatif/logiciel-devis-gratuit/ : comparatif Kōv ou un logiciel gratuit, prix relevés le 30 décembre 2026.
+- https://kovapp.fr/comparatif/ : les prix de cinq logiciels de devis bâtiment, relevés sur leurs sites.
+- https://kovapp.fr/metiers/ : Kōv métier par métier.
+- https://kovapp.fr/premier-logiciel-devis/ : pour l'artisan qui prend son premier logiciel.
+- https://kovapp.fr/changer-de-logiciel/ : pour l'artisan qui change de logiciel.
+- https://kovapp.fr/tarifs/ : les trois formules (29, 59 et 99 € HT par mois à l'ouverture) et le déroulement du pilote.
 - https://kovapp.fr/notre-histoire/ : qui est derrière Kōv.
 - https://kovapp.fr/questions/ : questions fréquentes.
 - https://kovapp.fr/guides/ : guides pour artisans du bâtiment.

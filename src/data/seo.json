@@ -45,7 +45,7 @@
   ]
  },
  "fonctionnalites": {
-  "requete": "logiciel artisan bâtiment",
+  "requete": "logiciel artisan",
   "variantes": [
    "logiciel pour artisan",
    "devis",
@@ -868,6 +868,76 @@
   "variantes": [],
   "intention": "Un artisan qui cherche la règle et un exemple avant de facturer.",
   "pourquoi": "« modèle devis excel » : 100 à 1 000 (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif/obat-avis": {
+  "requete": "obat avis",
+  "variantes": [],
+  "intention": "Un artisan qui compare avant de choisir son logiciel.",
+  "pourquoi": "« obat avis » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif/tolteck-avis": {
+  "requete": "tolteck avis",
+  "variantes": [],
+  "intention": "Un artisan qui compare avant de choisir son logiciel.",
+  "pourquoi": "« tolteck avis » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif/costructor-avis": {
+  "requete": "costructor avis",
+  "variantes": [],
+  "intention": "Un artisan qui compare avant de choisir son logiciel.",
+  "pourquoi": "« costructor avis » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif/batappli-avis": {
+  "requete": "batappli avis",
+  "variantes": [],
+  "intention": "Un artisan qui compare avant de choisir son logiciel.",
+  "pourquoi": "« batappli avis » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif/devis-excel": {
+  "requete": "devis excel",
+  "variantes": [],
+  "intention": "Un artisan qui compare avant de choisir son logiciel.",
+  "pourquoi": "« devis excel » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif/logiciel-devis-gratuit": {
+  "requete": "logiciel devis gratuit",
+  "variantes": [],
+  "intention": "Un artisan qui compare avant de choisir son logiciel.",
+  "pourquoi": "« logiciel devis gratuit » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "comparatif": {
+  "requete": "meilleur logiciel devis bâtiment",
+  "variantes": [],
+  "intention": "Un artisan qui veut comparer les logiciels de devis du bâtiment.",
+  "pourquoi": "« meilleur logiciel devis bâtiment » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "metiers": {
+  "requete": "logiciel artisan bâtiment",
+  "variantes": [],
+  "intention": "Un artisan qui cherche un logiciel pour son métier.",
+  "pourquoi": "« logiciel artisan bâtiment » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "premier-logiciel-devis": {
+  "requete": "logiciel devis artisan",
+  "variantes": [],
+  "intention": "Un artisan sans logiciel, qui travaille sur Excel, Word ou papier.",
+  "pourquoi": "« logiciel devis artisan » : 100 à 1 000 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
+  "questions": []
+ },
+ "changer-de-logiciel": {
+  "requete": "changer de logiciel de facturation",
+  "variantes": [],
+  "intention": "Un artisan équipé qui veut changer de logiciel.",
+  "pourquoi": "« changer de logiciel de facturation » : 10 à 100 recherches par mois (Google Ads, relevé du 30 décembre 2026).",
   "questions": []
  }
 }

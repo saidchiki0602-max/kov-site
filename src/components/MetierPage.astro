@@ -18,7 +18,7 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
 <Site title={m.title} description={m.description} path={path}>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
   <header class="phero"><div class="wrap">
-    <div class="crumbs"><a href={L('/', here)}>Accueil</a> › {m.label}</div>
+    <div class="crumbs"><a href={L('/', here)}>Accueil</a> › <a href={L('/metiers/', here)}>Métiers</a> › {m.label}</div>
     <span class="badge">{m.label}</span>
     <h1>{m.h1}</h1>
     <p class="lead">{m.lead}</p>
@@ -26,8 +26,8 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
     <p class="rass">Kōv ouvre prochainement · Inscription gratuite, sans engagement</p>
   </div></header>
   <section class="frow"><div class="wrap"><div class="row">
-    <div class="txt"><div class="num">{m.numDevis ?? 'Un devis de plomberie dans Kōv'}</div><h3>Chiffré chez le client, envoyé avant de repartir.</h3>
-      <p>Tes ouvrages et tes prix sont dans ta bibliothèque. Tu décris le chantier, les lignes se remplissent, tu ajustes les quantités et tu envoies.</p>
+    <div class="txt"><div class="num">{m.numDevis ?? 'Un devis de plomberie dans Kōv'}</div><h3>{(m as any).h3Devis ?? 'Chiffré chez le client, envoyé avant de repartir.'}</h3>
+      <p>{(m as any).pDevis ?? 'Tes ouvrages et tes prix sont dans ta bibliothèque. Tu décris le chantier, les lignes se remplissent, tu ajustes les quantités et tu envoies.'}</p>
       <ul><li>Fournitures et main-d'œuvre sur des lignes séparées</li><li>Prix repris de ta bibliothèque, jamais inventés</li><li>Devis accepté transformé en chantier</li></ul></div>
     <div class="scr" set:html={m.screen} />
   </div><p class="note" style="text-align:center">Écran d'exemple, avec des données fictives.</p></div></section>
